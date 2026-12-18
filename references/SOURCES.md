@@ -841,3 +841,16 @@ https://t.me/s/Alireza_baghestani?before=1188
 | PHD-COMP-ARCH-1399-KEY | ۱۳۹۹ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-konkur-doctora-memari-computer-1399(konkurcomputer.ir).pdf | PDF جداگانهٔ کلید آرشیوی، دو صفحه؛ سطح B1 تا زمان تطبیق اصل | آرشیو آن را به‌عنوان کلید آزمون معماری کامپیوتر ۱۳۹۹ معرفی می‌کند؛ فایل جداگانه هنوز از نظر محتوا/وضعیت نهایی بودن کلید تطبیق کامل نشده است. |
 
 جزئیات بررسی سؤال‌به‌سؤال در `subjects/circuits/question_mapping_phd_computer_1399.md` ثبت شده است.
+
+
+## AA. دکتری معماری کامپیوتر ۱۴۰۲ — دفترچهٔ ۴۵ سؤالی، بررسی جزئی
+
+| شناسه | سال | پیوند | نوع/سطح | وضعیت بررسی |
+|---|---:|---|---|---|
+| PHD-COMP-ARCH-1402-BOOKLET | ۱۴۰۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/Konkur-Doctora-Memari-Computer-1402(konkurcomputer.ir).pdf | PDF اسکن آرشیوی با جلد؛ A2 برای ساختار و بخش‌های مشاهده‌شده، میزبان ثانویه | جلد کد ۲۳۵۵، معماری سیستم‌های کامپیوتری، ۴۵ سؤال و ۱۳۵ دقیقه را نشان می‌دهد. تصاویر Q1–42 و Q45 در این نشست دیده شدند؛ صفحات Q43–44 و صفحهٔ انتهایی از دو مسیر وب باز نشدند. هیچ‌یک از سؤال‌های دیده‌شده متعلق به مدارهای الکتریکی کلاسیک ۱و۲ نبودند؛ اما تا مشاهدهٔ Q43–44، وضعیت کل دفترچه PARTIAL است. |
+| PHD-COMP-ARCH-1402-KEY | ۱۴۰۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-Konkur-Doctora-Memari-Computer-1402(konkurcomputer.ir).pdf | لینک PDF کلید آرشیوی، فایل در ابزار فعلی باز نشد | صفحهٔ آرشیو عنوان «کلید نهایی» دارد؛ خبرنامهٔ دانشجویان ایران در زمان انتشار آزمون، کلید را «کلید اولیه» معرفی کرده است. قبل از استفاده به‌عنوان پاسخ نهایی، باید خود فایل و نسخهٔ نهایی سازمان سنجش کنترل شود. |
+| PHD-1402-QUESTION-RELEASE | ۱۴۰۲ | https://iusnews.ir/fa/news-details/464094/کلید-اولیه-کنکور-دکتری-سال-۱۴۰۲-به-همراه-دفترچه-سوالات-منتشر-شد/ | گزارش انتشار ثانویه با ارجاع به سنجش | خبر می‌گوید دفترچهٔ سؤال و کلید اولیه در سایت سازمان سنجش منتشر شده و برای دریافت کلید بر اساس کدرشته امتحانی به سامانهٔ سنجش ارجاع می‌دهد. |
+
+**محتوای مشاهده‌شده:** Q1–10 منطق دیجیتال/مدار ترتیبی، Q11–16 معماری، Q17 تأخیر 4-CLA، Q18–35 معماری، Q36 decoder RAM، Q37 Carry-Select delay، Q38–42 فناوری/CMOS/VLSI و Q45 تأخیر critical-path در زنجیرهٔ nMOS. Q43–44 هنوز نامشخص‌اند.
+
+جزئیات: `subjects/circuits/question_mapping_phd_computer_1402.md`
