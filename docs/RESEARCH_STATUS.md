@@ -412,3 +412,19 @@ PDF مستقیم `Mohandesi92(konkurcomputer.ir)new.pdf` دوباره بررسی
 - [x] ماتریس دکتری کامپیوتر ۱۴۰۰ به CF ارتقا یافت.
 
 جزئیات: `subjects/circuits/question_mapping_phd_computer_1400.md`
+
+
+## ۲۶. تکمیل ممیزی تصویری دکتری معماری کامپیوتر ۱۴۰۲
+
+- [x] PDF مستقیم از لینک سال ۱۴۰۲ آرشیو دریافت محتوایی شد (۱۶ صفحه).
+- [x] صفحهٔ چاپی ۱۴ شامل Q43 و Q44 با screenshot مشاهده و بررسی شد.
+- [x] صفحهٔ چاپی ۱۵ شامل Q45 با screenshot مشاهده و بررسی شد.
+- [x] سؤال Q43 به‌عنوان CMOS multi-stage gate delay با ظرفیت سیم و گیت، DIGITAL_VLSI ثبت شد.
+- [x] سؤال Q44 به‌عنوان timing یک مسیر ترتیبی با latches، setup/hold و clock-to-Q، DIGITAL_LOGIC/DIGITAL_ARCHITECTURE ثبت شد.
+- [x] سؤال Q45 به‌عنوان critical path delay در زنجیرهٔ NMOS، DIGITAL_VLSI ثبت شد.
+- [x] دفترچهٔ کد ۲۳۵۵ / فرم ۵۳۱F اکنون Q1–Q45 کامل دیده شده است.
+- [x] هیچ سؤال کلاسیک مدار الکتریکی ۱ و ۲ در دفترچه مشاهده نشد.
+- [x] ماتریس به CF = FULL_SCAN_NO_CLASSICAL_CIRCUITS ارتقا یافت.
+- [ ] PDF کلید آرشیوی/نهایی سنجش به‌صورت جداگانه با سؤال‌ها تطبیق داده شود.
+
+جزئیات: subjects/circuits/question_mapping_phd_computer_1402.md. منبع PDF و صفحهٔ فهرست در بخش S فایل references/SOURCES.md ثبت شده است.
