@@ -209,3 +209,28 @@ https://konkurstudy.ir/subjects/ee-electric-circuits
 | PHD-1399 | دکتری ۱۳۹۹، همه رشته‌ها | https://konkur.in/83919/سوالات-و-پاسخ-آزمون-دکتری-99.html | صفحهٔ سالانه و فایل‌های سؤال/کلید |
 
 **نکتهٔ اجرایی:** برای دکتری، مجموعهٔ تخصصی برق ممکن است در دفترچهٔ جامع با کد/عنوان رشته امتحانی جداگانه آمده باشد. در تحلیل سؤال، باید بخش «مهندسی برق» و شماره سؤال‌های درس مدار را از خود دفترچه جدا کرد؛ شماره کل سؤال‌ها در دفترچهٔ عمومی را با شماره سؤال‌های درس اشتباه نگیریم.
+
+
+## N. دفترچه‌های اسکن‌شدهٔ ارشد مهندسی کامپیوتر، ۱۳۹۱ تا ۱۳۹۹
+
+**میزبان:** آرشیو کنکور کامپیوتر. این PDFها اسکن دفترچه‌های آزمون هستند و برای تعیین عنوان بلوک، شماره سؤال و محتوای تصویری استفاده شده‌اند. آن‌ها را با برچسب `PAST_EXAM_ARCHIVE_SCAN` نگهداری کنید؛ میزبان آرشیو سازمان سنجش نیست.
+
+| سال | پیوند مستقیم PDF | بخش‌های بررسی‌شده در این پژوهش | وضعیت |
+|---:|---|---|---|
+| ۱۳۹۱ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi91(konkurcomputer.ir).pdf | دفترچه ۲، معماری Q74–77 | چهار سؤال crossover مدار کلاسیک |
+| ۱۳۹۲ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi92(konkurcomputer.ir)new.pdf | دفترچه ۲، معماری Q74–77 | چهار سؤال crossover مدار کلاسیک |
+| ۱۳۹۳ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi93(konkurcomputer.ir)new.pdf | معماری Q74–77؛ هوش مصنوعی Q106–109 | هشت سؤال crossover |
+| ۱۳۹۴ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi94(konkurcomputer.ir)new.pdf | معماری Q74–77؛ Q83–85 از بلوک دیجیتال نیز نمونه‌برداری شده | چهار سؤال crossover؛ Q83–85 دیجیتال/VLSI |
+| ۱۳۹۵ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi95(konkurcomputer.ir)new.pdf | معماری Q74–80 | Q74–77 مدار کلاسیک/ترکیبی؛ Q78–80 عمدتاً دیجیتال/VLSI |
+| ۱۳۹۶ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi96(konkurcomputer.ir)new.pdf | معماری Q82–85 و بخشی از ادامهٔ بلوک | چهار سؤال crossover؛ ادامه عمدتاً دیجیتال/VLSI |
+| ۱۳۹۷ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi97(konkurcomputer.ir)new.pdf | معماری Q86–94 | عمدتاً CMOS/VLSI؛ Q89 Elmore delay |
+| ۱۳۹۸ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/daftarche%20soalat%20konkur%20arshad%20computer%2098%20(konkurcomputer.ir).pdf | معماری Q95–98 و بخش‌هایی از Q86–94 | digital/VLSI و signals/systems؛ مدار کلاسیک مستقل در نمونهٔ بررسی‌شده یافت نشد |
+| ۱۳۹۹ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/daftarche%20soalat%20konkur%20arshad%20computer%2099%20(konkurcomputer.ir).pdf | جلد و بخشی از دفترچه | عنوان مستقل مدار ۱و۲ در جلد نیست؛ کل بخش‌ها برای crossover کامل scan نشده‌اند |
+
+صفحهٔ فهرست سال‌های ۱۳۸۱ تا ۱۴۰۵ و توضیح تغییر قالب دفترچه‌ها:
+https://www.konkurcomputer.ir/computer-booklet.html
+
+### نکات استنادی
+- صفحهٔ فهرست می‌گوید آزمون‌های ۱۳۸۱ تا ۱۳۹۶ دو دفترچه داشته‌اند؛ ۱۳۹۷ و ۱۳۹۸ یک دفترچهٔ ۱۴۰ سؤالی با بلوک‌های گرایشی؛ ۱۳۹۹ یک دفترچهٔ ۱۵۰ سؤالی؛ و ۱۴۰۰ تا ۱۴۰۵ دفترچهٔ یکپارچه داشته‌اند.
+- همان صفحه در جدول تاریخچه، «VLSI و مدارهای الکتریکی» را در بخش‌های گرایشی بعضی سال‌ها (از جمله ۱۳۹۶، ۱۳۹۷ و ۱۳۹۹) ذکر می‌کند. این دسته‌بندی عمومی است و باید با صفحات واقعی همان دفترچه تطبیق داده شود؛ ممکن است برخی سؤال‌ها در عمل VLSI/الکترونیک دیجیتال باشند، نه مدار ۱ و ۲.
+- از سال ۱۴۰۰ به بعد، جدول ساختار آزمون کامپیوتر، بلوک «مدار منطقی، معماری کامپیوتر، الکترونیک دیجیتال» را نشان می‌دهد؛ این بلوک، درس مدار الکتریکی کلاسیک نیست.
