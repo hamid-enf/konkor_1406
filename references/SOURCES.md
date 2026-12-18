@@ -405,7 +405,7 @@ https://www.konkurcomputer.ir/computer-booklet.html
 | COMP-MSC-1387-SCAN | ۱۳۸۷ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi87(konkurcomputer.ir)new.pdf | cover + صفحهٔ چاپی ۱ تا ۴ بلوک معماری | Q1–5 مدار کلاسیک: AC، RC گذرا، پاسخ ضربه/LTI، شرایط اولیه، نردبان مقاومتی؛ از Q6 به بعد switching activity و CMOS/VLSI. |
 | COMP-MSC-1388-SCAN | ۱۳۸۸ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi88(konkurcomputer.ir)new.pdf | cover + صفحهٔ چاپی ۱ (Q1–5) | Q1–5 مدار کلاسیک: معادل شبکه/منابع وابسته، یک‌درگاهی خطی، فرکانس طبیعی RLC، پاسخ گذرا، AC ماندگار؛ ادامهٔ بلوک معماری شامل VLSI/دیجیتال است. |
 | COMP-MSC-1389-SCAN | ۱۳۸۹ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi89(konkurcomputer.ir)new.pdf | cover + صفحهٔ چاپی ۱–۲ (Q1–8) | Q1–5 مدار کلاسیک: شبکهٔ وابسته/معادل، یک‌درگاهی، فرکانس طبیعی، ثابت زمانی، AC ماندگار؛ Q6 به بعد metal interconnect، pipeline/CMOS، یعنی VLSI/دیجیتال. |
-| COMP-MSC-1390-SCAN | ۱۳۹۰ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi90(konkurcomputer.ir).pdf | cover C501 + صفحات چاپی ۲–۶ (Q1–15) | جلد C501: Q1–20 بلوک معماری شامل مدارهای الکتریکی، VLSI، الکترونیک دیجیتال و انتقال داده؛ Q1–5 مدار کلاسیک، Q6 به بعد Stick Diagram/CMOS/VLSI و سپس انتقال داده. |
+| COMP-MSC-1390-BOOKLET1-SCAN | ۱۳۹۰ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi90(konkurcomputer.ir).pdf | جلد و صفحات آغازین دفترچهٔ کد ۱۲۷۷؛ ۳۷ صفحه | جلد، ۸۰ سؤال و ساختار دفترچهٔ مشترک را نشان می‌دهد. در صفحات چاپی ۱۲–۱۳ که مجدداً بررسی شدند، سؤال‌های ریاضی/الگوریتم دیده می‌شود؛ این PDF به‌تنهایی دفترچهٔ تخصصی شمارهٔ ۲ یا منبع Q1–5 مدار نیست. |
 | COMP-MSC-1386-ARCHIVE-PDF | ۱۳۸۶ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi86(konkurcomputer.ir)new.pdf | لینک آرشیو شناسایی شد؛ ابزار نتوانست PDF را باز کند | محتوای سؤال‌ها بررسی نشده؛ وضعیت منبع پیدا شده، نه استخراج‌شده. |
 | COMP-MSC-1385-ARCHIVE-PDF | ۱۳۸۵ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi85(konkurcomputer.ir)new.pdf | لینک دفترچه از صفحهٔ سالانه شناسایی شد؛ دسترسی PDF ناموفق | فایل کلید نهایی ۱۳۸۵ جداگانه در آرشیو وجود دارد، اما خود دفترچه سؤال هنوز بازبینی نشده است. |
 
@@ -607,7 +607,7 @@ https://www.konkurcomputer.ir/computer-booklet.html
 
 | شناسه | سال | پیوند مستقیم PDF | صفحات/سؤال‌های بررسی‌شده | شاهد استخراج‌شده | کیفیت/محدودیت |
 |---|---:|---|---|---|---|
-| COMP-MSC-1390-SCAN | ۱۳۹۰ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi90(konkurcomputer.ir).pdf | جلد و بلوک تخصصی هوش مصنوعی؛ صفحات چاپی ۱۲–۱۳، Q41–48 | Q41–47 هفت سؤال تحلیل مدار کلاسیک در بخش «دروس تخصصی هوش مصنوعی C 501»؛ Q48 مسئلهٔ زمان‌بندی پردازش است و مدار نیست. | A2/B1 برای تصویر کامل در آرشیو ثانویه؛ جایگاه رسمی بلوک و فرم دفترچه باید با سنجش تطبیق شود. |
+| COMP-MSC-1390-C501-CLAIM-WITHDRAWN | ۱۳۹۰ | لینک پیشین: https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi90(konkurcomputer.ir).pdf | ادعای Q41–47 مدار در بلوک AI C501 | **پس‌گرفته/غیرقابل استناد:** بازبینی مجدد همین PDF نشان داد صفحات چاپی ۱۲–۱۳ به ریاضی/الگوریتم تعلق دارند، نه مدار. نگاشت قبلی Q41–47 از بانک حذف شده است؛ این PDF نمی‌تواند سند آن ادعا باشد. |
 | COMP-MSC-1391-SCAN | ۱۳۹۱ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi91(konkurcomputer.ir).pdf | جلد دفترچه ۲، کد ۱۲۷۷؛ صفحات چاپی ۲–۵، Q74–89 | دفترچهٔ دوم ۴۸ سؤال دارد؛ جدول، بلوک معماری را با عنوان «مدارهای الکترونیکی، VLSI، الکترونیک دیجیتال، انتقال داده» معرفی می‌کند. Q74–77 کلاسیک؛ Q78–85 CMOS/VLSI؛ Q86–89 انتقال داده/مخابرات. | A2/B1 برای اسکن کامل آرشیوی و تصاویر صفحات؛ شماره‌گذاری/جلد باید با فرم رسمی همان آزمون تطبیق شود. |
 | COMP-MSC-1387-COVER | ۱۳۸۷ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi87(konkurcomputer.ir)new.pdf | فقط جلد صفحهٔ اول | دفترچهٔ شمارهٔ ۱، کد ۱۲۷۷، ۳۰ سؤال عمومی زبان. | فقط جلد دیده شده؛ بخش تخصصی/دفترچهٔ دوم هنوز بررسی نشده است. |
 | COMP-MSC-1388-COVER | ۱۳۸۸ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi88(konkurcomputer.ir)new.pdf | فقط جلد صفحهٔ اول | دفترچهٔ B، کد ۱۲۷۷، ۳۰ سؤال زبان. | فقط جلد دیده شده؛ بخش‌های تخصصی و دفترچهٔ دیگر هنوز بررسی نشده‌اند. |
@@ -624,3 +624,16 @@ https://www.konkurcomputer.ir/computer-booklet.html
 - ۱۳۹۱: Q74–77 در بلوک معماری، **crossover تحلیل مدار کلاسیک** هستند.
 - ۱۳۹۱: Q78–85 از جنس CMOS/VLSI؛ به‌خصوص Q82 شبکه RC برای delay اتصالات است و نباید فقط به‌خاطر R و C در بانک کلاسیک مدار قرار گیرد.
 - سؤال‌های crossover در بانک تمرینی جدا نگهداری می‌شوند و در فراوانی رسمی «مدارهای الکتریکی ۱ و ۲» وارد نمی‌شوند.
+
+
+### دفترچهٔ شمارهٔ ۲ ارشد کامپیوتر ۱۳۹۰ — لینک پیدا شده، فایل هنوز بررسی‌نشده
+
+| شناسه | سال | پیوند | وضعیت |
+|---|---:|---|---|
+| COMP-MSC-1390-BOOKLET2-ARCHIVE | ۱۳۹۰ | http://www6.sanjesh.org/Download/zip/Arshad90-D2.zip | چند آرشیو هم‌دوره این URL را صریحاً با عنوان «دفترچه شماره ۲ کنکور کارشناسی ارشد ۹۰» معرفی می‌کنند. ابزار وب نتوانست فایل ZIP را باز کند و در این راند نیز دریافت آن موفق نبود. تا دریافت و بررسی PDFهای داخل ZIP، هیچ سؤال crossover برای بلوک تخصصی ۱۳۹۰ تأیید نمی‌شود. |
+
+منابع معرفی‌کنندهٔ لینک دفترچهٔ دوم:
+- https://mehrstudents.blogfa.com/post/48
+- https://eittcrobatic.blogfa.com/1390/03
+
+**قاعدهٔ ممیزی:** PDF اول/دفترچهٔ ۸۰ سؤالی کد ۱۲۷۷ با دفترچهٔ شمارهٔ ۲ تخصصی یکی فرض نشود. ادعاهای قبلی دربارهٔ Q1–5 معماری یا Q41–47 هوش مصنوعی در سال ۱۳۹۰، تا زمانی که از دفترچهٔ دوم صحیح دیده و تطبیق نشوند، در وضعیت UNKNOWN می‌مانند.
