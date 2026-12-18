@@ -114,3 +114,28 @@ Current user decisions:
 - Do not interpret research order as study order.
 - The user's stated larger weakness is Electrical Circuits; when the user reaches that subject, start with a diagnostic assessment rather than assuming which chapters are weak.
 - Repository files are the persistent project record. Update relevant trackers, decision log, sources, and research status when facts or decisions change.
+
+## Initial bank must precede technique extraction
+
+The user explicitly requires the primary historical exam bank to be completed honestly before we call the research phase complete or begin deriving broad exam techniques.
+
+1. Read `docs/INITIAL_BANK_STANDARD.md` and `subjects/circuits/BANK_COVERAGE_MATRIX.md`.
+2. Keep the four exam tracks separate: MSc EE, PhD EE, MSc Computer Engineering, PhD Computer Engineering.
+3. For each year, record whether the booklet exists, whether the relevant section was inspected, how many questions were mapped, and whether the key is official/final/secondary/missing.
+4. Never equate a located archive page with a downloaded/inspected booklet.
+5. Never classify digital logic, VLSI, CMOS, Elmore interconnect delay, or computer architecture as classic Electrical Circuits I & II merely because the question contains R/C or transistors.
+6. Keep crossover circuit-analysis questions from Computer Engineering in a separate set and exclude them from official course-frequency statistics.
+7. Do not mark the bank complete while any target year/path remains unexplained or unreviewed. Use UNKNOWN rather than inferring absence.
+8. Do not start large-scale technique extraction from a few samples before the bank-coverage criteria pass. Small diagnostic or methodology tests may be done only if clearly labeled as such.
+
+## User-provided PDFs are a separate second-stage corpus
+
+The user intends to upload personal PDF notes and نکته‌وتست booklets later. When supplied:
+- inventory the PDF, edition, author, page count, chapters and page ranges;
+- distinguish original past-exam questions reproduced inside the PDF from authored drills and notes;
+- match reproduced past-exam questions to existing bank IDs; do not create duplicates;
+- classify user-authored questions as `USER_MATERIAL` or `USER_MATERIAL_DERIVED`;
+- classify new model-created questions as `AI_GENERATED`;
+- never mix these source types in past-exam frequency, year-by-year counts or claims about the official exam;
+- check solutions and techniques independently; a solution printed in a booklet is not automatically correct;
+- cite page ranges and preserve the original PDF; do not overwrite or modify source uploads.
