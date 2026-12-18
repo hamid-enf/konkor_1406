@@ -815,3 +815,19 @@ https://t.me/s/Alireza_baghestani?before=1188
 | PHD-COMP-ARCH-INDEX-1391-1405 | ۱۳۹۱–۱۴۰۵ | https://www.konkurcomputer.ir/booklet-phd-memari.html | فهرست آرشیو سالانهٔ دکتری معماری کامپیوتر | لینک دفترچه‌ها و در سال‌های متعدد کلید را فهرست می‌کند؛ هر سال باید جداگانه اسکن شود. |
 
 جزئیات بررسی سؤال‌به‌سؤال در `subjects/circuits/question_mapping_phd_computer_1393.md` ثبت شده است.
+
+
+## Y. دفترچه‌های دکتری کامپیوتر ۱۳۹۵ و ۱۳۹۷ — PDF سؤال و کلید
+
+| شناسه | سال | پیوند دفترچه/سؤال | پیوند کلید جداگانه | نوع/سطح و نتیجه |
+|---|---:|---|---|---|
+| PHD-COMP-1395-2312-BOOKLET | ۱۳۹۵ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1395(konkurcomputer.ir).pdf | — | PDF آرشیوی با ۱۳ صفحه؛ Q1–40 در ۱۱ صفحهٔ سؤال مشاهده شد؛ جلد در PDF متن اصلی کامل render نشد ولی صفحهٔ کلید کد ۲۳۱۲، ۴۰ سؤال و ۱۲۰ دقیقه را نشان می‌دهد. سؤال‌های بخش‌های مختلف شامل الگوریتم، منطق/معماری، شبکه و سیستم‌عامل‌اند؛ سؤال کلاسیک مدار ۱و۲ مشاهده نشد. |
+| PHD-COMP-1395-2312-KEY | ۱۳۹۵ | — | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-doctora_memari_computer_1395(konkurcomputer.ir).pdf | PDF دوصفحه‌ای کلید منتسب به سنجش؛ جلد/جدول نشان می‌دهد «کلید اولیه» دفترچهٔ شمارهٔ ۱، نوع B، کد ۱۴۴B و گروه فنی و مهندسی است. پاسخ‌های ۱–۴۰ درج شده‌اند؛ این سند را کلید نهایی قطعی خطاب نکنید. |
+| PHD-COMP-ARCH-1397-BOOKLET | ۱۳۹۷ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1397(konkurcomputer.ir).pdf | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-doctora_memari_computer_1397(konkurcomputer.ir).pdf | PDF دفترچهٔ ۱۳ صفحه‌ای؛ جلد صریحاً کد ۲۳۵۵، معماری سیستم‌های کامپیوتری، کد کنترل ۳۳۱E، ۴۵ سؤال و ۱۵۰ دقیقه را نشان می‌دهد. Q1–45 و صفحهٔ کلید اولیه در انتهای دفترچه دیده شد. |
+| PHD-COMP-ARCH-1397-KEY | ۱۳۹۷ | — | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-doctora_memari_computer_1397(konkurcomputer.ir).pdf | PDF جداگانهٔ کلید؛ صفحهٔ اول سربرگ «کلید اولیه آزمون دکتری سال ۱۳۹۷» دارد، گروه فنی و مهندسی، دفترچه E، پاسخنامه ۱ و کد ۳۳۱E. با وجود نام فایل/عنوان آرشیو «کلید نهایی»، محتوای خود صفحه آن را «کلید اولیه» معرفی می‌کند؛ پیش از ادعای کلید نهایی، نسخهٔ رسمی را کنترل کنید. |
+
+**نتیجهٔ محتوایی:** در دفترچهٔ دکتری کامپیوتر ۱۳۹۵ (کد ۲۳۱۲، ۴۰ سؤال) و دکتری معماری کامپیوتر ۱۳۹۷ (کد ۲۳۵۵ / فرم ۳۳۱E، ۴۵ سؤال)، سؤال کلاسیک مدارهای الکتریکی ۱ و ۲ مشاهده نشد. سؤال‌های گیت/فلیپ‌فلاپ و CMOS/VLSI در دسته‌های دیجیتال و معماری باقی می‌مانند.
+
+جزئیات:
+- `subjects/circuits/question_mapping_phd_computer_1395.md`
+- `subjects/circuits/question_mapping_phd_computer_1397.md`
