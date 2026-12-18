@@ -1,0 +1,1 @@
+برای هر مبحث دیجیتال، یک فایل مستقل با شناسه DIG-xx و قالب ../../../../templates/TOPIC_STUDY.md بسازید. تکنیک‌های FSM، Counter، Hazard، Timing و Verilog در فایل‌های جدا و قابل بازاستفاده ثبت شوند.
