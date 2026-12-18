@@ -242,3 +242,18 @@ http://www6.sanjesh.org/Download/zip/Arshad90-D2.zip
 **وضعیت کلید:** صفحهٔ کلید داخل دفترچه عنوان «کلید اولیه» دارد؛ آرشیو یک فایل کلید جداگانه را با عنوان نهایی لینک می‌کند، اما نسخهٔ جدا باید با اصل سنجش کنترل شود.
 
 گزارش: [question_mapping_phd_computer_1397.md](question_mapping_phd_computer_1397.md).
+
+
+## ۱۲. ممیزی کامل دفترچهٔ دکتری معماری کامپیوتر ۱۳۹۹
+
+جلد PDF کد ۲۳۵۵، فرم ۳۲۹E، عنوان معماری سیستم‌های کامپیوتری، ۴۵ سؤال و زمان پاسخ‌گویی ۱۵۰ دقیقه را نشان می‌دهد. همهٔ صفحات سؤال ۱ تا ۴۵ مشاهده شدند.
+
+- Q1–10: شیفت‌رجیستر، prime implicant، MUX، منطق ترتیبی، state minimization و hazard.
+- Q11–35: micro-opcode، opcode، I/O، cache، datapath/adder، pipeline، شبکه‌های چندپردازنده و وابستگی دستورها.
+- Q36–45: SRAM، توان CMOS، layout، مشخصهٔ وارونگر، domino logic، clock skew، setup/hold، RC interconnect و sizing گیت.
+
+Q37 و Q39 تا Q44 در زمینهٔ توان/تأخیر/طراحی CMOS و VLSI هستند؛ مدل مقاومت و خازن در این مسائل به‌معنی سؤال کلاسیک مدار ۱و۲ نیست.
+
+**نتیجه:** ۴۵ سؤال کامل بررسی شد؛ هیچ سؤال کلاسیک مدارهای الکتریکی ۱ و ۲ مشاهده نشد. وضعیت `FULL_SCAN_NO_CLASSICAL_CIRCUITS` برای کد ۲۳۵۵ / فرم ۳۲۹E ثبت شد.
+
+گزارش: [question_mapping_phd_computer_1399.md](question_mapping_phd_computer_1399.md).
