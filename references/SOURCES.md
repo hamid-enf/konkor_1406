@@ -843,15 +843,17 @@ https://t.me/s/Alireza_baghestani?before=1188
 جزئیات بررسی سؤال‌به‌سؤال در `subjects/circuits/question_mapping_phd_computer_1399.md` ثبت شده است.
 
 
-## AA. دکتری معماری کامپیوتر ۱۴۰۲ — دفترچهٔ ۴۵ سؤالی، بررسی جزئی
+## AA. دکتری معماری کامپیوتر ۱۴۰۲ — دفترچهٔ ۴۵ سؤالی، بررسی کامل
 
 | شناسه | سال | پیوند | نوع/سطح | وضعیت بررسی |
 |---|---:|---|---|---|
-| PHD-COMP-ARCH-1402-BOOKLET | ۱۴۰۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/Konkur-Doctora-Memari-Computer-1402(konkurcomputer.ir).pdf | PDF اسکن آرشیوی با جلد؛ A2 برای ساختار و بخش‌های مشاهده‌شده، میزبان ثانویه | جلد کد ۲۳۵۵، معماری سیستم‌های کامپیوتری، ۴۵ سؤال و ۱۳۵ دقیقه را نشان می‌دهد. تصاویر Q1–42 و Q45 در این نشست دیده شدند؛ صفحات Q43–44 و صفحهٔ انتهایی از دو مسیر وب باز نشدند. هیچ‌یک از سؤال‌های دیده‌شده متعلق به مدارهای الکتریکی کلاسیک ۱و۲ نبودند؛ اما تا مشاهدهٔ Q43–44، وضعیت کل دفترچه PARTIAL است. |
-| PHD-COMP-ARCH-1402-KEY | ۱۴۰۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-Konkur-Doctora-Memari-Computer-1402(konkurcomputer.ir).pdf | لینک PDF کلید آرشیوی، فایل در ابزار فعلی باز نشد | صفحهٔ آرشیو عنوان «کلید نهایی» دارد؛ خبرنامهٔ دانشجویان ایران در زمان انتشار آزمون، کلید را «کلید اولیه» معرفی کرده است. قبل از استفاده به‌عنوان پاسخ نهایی، باید خود فایل و نسخهٔ نهایی سازمان سنجش کنترل شود. |
+| PHD-COMP-ARCH-1402-BOOKLET | ۱۴۰۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/Konkur-Doctora-Memari-Computer-1402(konkurcomputer.ir).pdf | PDF اسکن آرشیوی کامل؛ A2 برای مشاهدهٔ همهٔ صفحات سؤال، میزبان ثانویه | جلد کد ۲۳۵۵، معماری سیستم‌های کامپیوتری، ۴۵ سؤال و ۱۳۵ دقیقه را نشان می‌دهد. Q1–Q45 از روی تصویر بررسی شدند؛ Q43 CMOS gate delay، Q44 setup/hold و clock-to-Q، Q45 critical-path NMOS/VLSI است. هیچ سؤال مدار کلاسیک ۱و۲ دیده نشد. |
+| PHD-COMP-ARCH-1402-KEY | ۱۴۰۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-Konkur-Doctora-Memari-Computer-1402(konkurcomputer.ir).pdf | صفحهٔ کلید آرشیوی در PDF ۱۶ صفحه‌ای دفترچه دیده شد؛ B1/A2 برای key page از میزبان ثانویه | صفحهٔ پایانیِ کلید برای دفترچهٔ F / کد کنترل ۵۳۱F، کلید Q43=2، Q44=1 و Q45=1 را نشان می‌دهد. صفحهٔ آرشیو آن را کلید نهایی معرفی می‌کند؛ فایل مستقیم سازمان سنجش هنوز در مخزن نیست، پس برچسب «کلید نهایی بازنشرشده در آرشیو» حفظ می‌شود. |
 | PHD-1402-QUESTION-RELEASE | ۱۴۰۲ | https://iusnews.ir/fa/news-details/464094/کلید-اولیه-کنکور-دکتری-سال-۱۴۰۲-به-همراه-دفترچه-سوالات-منتشر-شد/ | گزارش انتشار ثانویه با ارجاع به سنجش | خبر می‌گوید دفترچهٔ سؤال و کلید اولیه در سایت سازمان سنجش منتشر شده و برای دریافت کلید بر اساس کدرشته امتحانی به سامانهٔ سنجش ارجاع می‌دهد. |
 
-**محتوای مشاهده‌شده:** Q1–10 منطق دیجیتال/مدار ترتیبی، Q11–16 معماری، Q17 تأخیر 4-CLA، Q18–35 معماری، Q36 decoder RAM، Q37 Carry-Select delay، Q38–42 فناوری/CMOS/VLSI و Q45 تأخیر critical-path در زنجیرهٔ nMOS. Q43–44 هنوز نامشخص‌اند.
+**محتوای مشاهده‌شده:** Q1–10 منطق دیجیتال/مدار ترتیبی، Q11–16 معماری، Q17 تأخیر 4-CLA، Q18–35 معماری، Q36 decoder RAM، Q37 Carry-Select delay، Q38–43 فناوری/CMOS/VLSI، Q44 زمان‌بندی مسیر ترتیبی با setup/hold و clock-to-Q، Q45 تأخیر critical-path در زنجیرهٔ nMOS. تمام ۴۵ سؤال بررسی شدند و هیچ سؤال کلاسیک مدار ۱و۲ مشاهده نشد.
+
+**کلید صفحهٔ ۱۶:** Q43=2، Q44=1، Q45=1 (کلید نهایی بازنشرشده در آرشیو؛ تطبیق با فایل مستقیم سنجش همچنان باز است).
 
 جزئیات: `subjects/circuits/question_mapping_phd_computer_1402.md`
 
