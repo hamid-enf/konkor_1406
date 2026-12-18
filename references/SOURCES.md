@@ -886,3 +886,46 @@ https://t.me/s/Alireza_baghestani?before=1188
 | PHD-COMP-ARCH-1400-KEY | ۱۴۰۰ | آخرین صفحهٔ PDF دفترچهٔ بالا | تصویر کلید آرشیوی؛ B1 تا زمان تطبیق | صفحهٔ آخر صریحاً «کلید اولیه آزمون دکتری سال ۱۴۰۰» را نشان می‌دهد؛ دفترچه A، شمارهٔ پاسخنامه ۱، کد ۵۲۷A، گروه مهندسی و فنی. به‌علت عبارت «کلید اولیه»، آن را کلید نهایی قطعی نمی‌نامیم. |
 
 جزئیات بررسی سؤال‌به‌سؤال در `subjects/circuits/question_mapping_phd_computer_1400.md` ثبت شده است.
+
+
+## S. دکتری مهندسی کامپیوتر — اسکن دفترچه‌های معماری ۱۳۹۱ تا ۱۴۰۵
+
+**صفحهٔ فهرست آرشیو:** https://www.konkurcomputer.ir/booklet-phd-memari.html  
+آرشیو، PDFهای دفترچهٔ دکتری معماری کامپیوتر ۱۳۹۱ تا ۱۴۰۲ و ساختار دفترچهٔ مشترک ۱۴۰۳ تا ۱۴۰۵ را فهرست می‌کند. فایل‌ها اسکن دفترچه‌های دارای سربرگ سازمان سنجش‌اند، ولی میزبان آرشیو ثانویه است.
+
+| سال | پیوند مستقیم PDF سؤال | پیوند کلید | شواهد بررسی‌شده |
+|---:|---|---|---|
+| ۱۳۹۱ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1391(konkurcomputer.ir).pdf | در آرشیو کلید ندارد | جلد اسکن‌شده: کد ۲۳۵۵، ۴۵ سؤال، ۱۵۰ دقیقه؛ مدار منطقی/معماری و معماری پیشرفته/VLSI پیشرفته. |
+| ۱۳۹۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1392(konkurcomputer.ir).pdf | در آرشیو کلید ندارد | فایل ۱۹ صفحه معرفی شده؛ محتوای جلد در این نشست قابل خواندن نبود. |
+| ۱۳۹۳ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1393(konkurcomputer.ir).pdf | کلید در PDF همان آرشیو | جلد اسکن‌شده: کد ۲۳۵۵، ۴۵ سؤال؛ مدار منطقی/معماری، معماری پیشرفته/VLSI. |
+| ۱۳۹۴ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1394(konkurcomputer.ir).pdf | کلید در PDF همان آرشیو | جلد اسکن‌شده: کد ۲۳۵۵، ۴۵ سؤال؛ معماری کامپیوتر، مدار منطقی و VLSI. |
+| ۱۳۹۵ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1395(konkurcomputer.ir).pdf | کلید در PDF همان آرشیو | جلد اسکن‌شده: کد ۲۳۱۲، ۴۰ سؤال؛ ساختمان داده/الگوریتم، معماری، شبکه و سیستم‌عامل؛ مدار کلاسیک ندارد. |
+| ۱۳۹۶ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1396(konkurcomputer.ir).pdf | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-doctora_memari_computer_1396(konkurcomputer.ir).pdf | PDF ۱۳ صفحه؛ جلد کد ۲۳۵۵، ۴۵ سؤال؛ نمونه صفحات داخلی منطق، فلیپ‌فلاپ، CMOS و معماری دیجیتال؛ کلید اولیه/نهایی آرشیوی. |
+| ۱۳۹۷ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1397(konkurcomputer.ir).pdf | کلید در PDF همان آرشیو | PDF ۱۳ صفحه؛ جلد کد ۲۳۵۵، ۴۵ سؤال؛ کلید اولیه در صفحات پایانی. |
+| ۱۳۹۸ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1398(konkurcomputer.ir).pdf | کلید در PDF همان آرشیو | PDF ۱۶ صفحه؛ جلد کد ۲۳۵۵، ۴۵ سؤال؛ کلید اولیه در صفحات پایانی. |
+| ۱۳۹۹ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/konkur-doctora-memari-computer-1399(konkurcomputer.ir).pdf | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-konkur-doctora-memari-computer-1399(konkurcomputer.ir).pdf | PDF ۱۳ صفحه؛ جلد کد ۲۳۵۵، ۴۵ سؤال؛ مواد معماری/مدار منطقی/VLSI. |
+| ۱۴۰۰ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/Konkur-Doctora-Memari-Computer-1400(konkurcomputer.ir).pdf | در صفحهٔ آرشیو کلید نهایی فهرست نشده | PDF ۱۵ صفحه معرفی شده؛ screenshot جلد در ابزار خطا داد؛ فقط به‌عنوان فایل شناسایی‌شده ثبت شود. |
+| ۱۴۰۱ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/Konkur-Doctora-Memari-Computer-1401(konkurcomputer.ir).pdf | در صفحهٔ آرشیو کلید نهایی درج شده | جلد اسکن‌شده: کد ۲۳۵۵، ۴۵ سؤال؛ مدار منطقی/معماری و معماری پیشرفته/VLSI پیشرفته. |
+| ۱۴۰۲ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/Konkur-Doctora-Memari-Computer-1402(konkurcomputer.ir).pdf | در صفحهٔ آرشیو کلید نهایی درج شده | جلد اسکن‌شده: کد ۲۳۵۵، ۴۵ سؤال؛ مدار منطقی/معماری و معماری پیشرفته/VLSI پیشرفته. |
+| ۱۴۰۳ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/Konkur-Doctora-Computer-1403(konkurcomputer.ir).pdf | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/kelid-nahaei-sanjesh-Konkur-Doctora-Computer-1403(konkurcomputer.ir).pdf | از ۱۴۰۳ گرایش معماری دفترچهٔ مستقل ندارد؛ صفحهٔ آرشیو بخش‌های معماری را در دفترچهٔ مشترک کد ۲۳۵۴ مشخص می‌کند. |
+| ۱۴۰۴ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/phd-exam-1404-computer-engineering.pdf | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/kelid-nahaei-sanjesh-phd-exam-1404-computer-engineering.pdf | PDF کلید نهایی دو صفحه‌ای باز شد؛ صفحهٔ آرشیو می‌گوید معماری در دفترچهٔ مشترک کد ۲۳۵۴ است. |
+| ۱۴۰۵ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/phd-exam-1405-computer-engineering.pdf | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/kelid-nahaei-sanjesh-phd-exam-1405-computer-engineering.pdf | صفحهٔ آرشیو دفترچه و کلید نهایی را فهرست می‌کند؛ فایل دفترچه در این نشست باز نشد. |
+
+**مبنای ساختار ۱۴۰۳ تا ۱۴۰۵:** صفحهٔ آرشیو تصریح می‌کند از ۱۴۰۳ گرایش معماری دفترچهٔ جدا ندارد؛ سؤال‌های مدار منطقی/معماری در بازهٔ ۲۱–۴۰ و معماری پیشرفته/VLSI پیشرفته در بازهٔ ۱۰۱–۱۲۵ دفترچهٔ مشترک کد ۲۳۵۴ است.
+
+## T. ارشد برق — مجموعهٔ حل ویدئویی ۱۳۹۴ تا ۱۳۹۸ و دکتری ۱۳۹۵ تا ۱۳۹۸
+
+| شناسه | دامنه | پیوند | شاهد موجود | محدودیت |
+|---|---|---|---|---|
+| MSC-CIR-VIDEO-94-98 | ارشد برق مدار ۱۳۹۴ تا ۱۳۹۸ | https://t.me/s/Alireza_baghestani?before=1188 | کانال مدرس، ویدئوهای حل سؤال‌ها را برای تمام سال‌های زیر فهرست می‌کند: ۱۳۹۴ Q43–54، ۱۳۹۵ Q43–54، ۱۳۹۶ Q46–60، ۱۳۹۷ Q46–60، ۱۳۹۸ Q46–60. برای ۱۳۹۶ تا ۱۳۹۸ گروه‌بندی قطعه‌های ویدئو به تفکیک شماره سؤال نیز درج شده است. | وجود حل و پوشش شماره‌ها تأیید شده؛ محتوای دقیق تک‌تک سؤال‌ها و کلید رسمی در این فایل هنوز بازکدگذاری نشده است. |
+| PHD-CIR-VIDEO-95-98 | دکتری برق مدار ۱۳۹۵ تا ۱۳۹۸ | https://t.me/s/Alireza_baghestani?before=1188 | همان کانال، قطعه‌های حل را برای دکتری ۱۳۹۵ Q21–40، دکتری ۱۳۹۶ Q16–30، دکتری ۱۳۹۷ Q16–30 و دکتری ۱۳۹۸ Q16–30 فهرست می‌کند. | منبع ویدئویی ثانویه؛ شماره‌گذاری و موضوع هر سؤال باید با PDF اصلی/کلید تطبیق شود. |
+| MSC-CIR-1398-FULL-VIDEO | ارشد برق ۱۳۹۸، Q46–60 | https://www.youtube.com/watch?v=0flJu2NH248 | ویدئوی حل سؤال‌های ۱ تا ۱۵ درس مدار ارشد برق ۱۳۹۸ را معرفی می‌کند. | شرح موضوعی هر تست در توضیح بازیابی‌شده کامل نبود. |
+| MSC-CIR-1394-VIDEO | ارشد برق ۱۳۹۴، سؤال‌های درس مدار | https://www.youtube.com/watch?v=JwO6GR0DlrA | ویدئوی حل سؤال‌های ۱ تا ۱۲ درس مدار ارشد برق ۱۳۹۴ را معرفی می‌کند. | شماره‌های محلی ویدئو نیازمند تطبیق با شماره رسمی دفترچه است. |
+| MSC-CIR-1395-VIDEO | ارشد برق ۱۳۹۵ | https://s6.picofile.com/file/8250535576/madar_95_arshadebargh.mp4.html | صفحهٔ مدرس وجود ویدئوی حل ویدئویی مدار ارشد برق ۹۵ را اعلام می‌کند. | محتوای ویدئو/فهرست تست‌ها در این نشست بررسی نشد. |
+
+## U. تحلیل موضوعی دکتری کامپیوتر — نمونهٔ واقعی دفترچهٔ ۱۳۹۶
+
+| شناسه | سال | پیوند | شاهد | محدودیت |
+|---|---:|---|---|---|
+| PHD-COMP-ARCH-1396 | ۱۳۹۶ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/doctora_memari_computer_1396(konkurcomputer.ir).pdf | PDF ۱۳ صفحه؛ جلد رسمی اسکن‌شدهٔ کد ۲۳۵۵، ۴۵ سؤال، ۱۵۰ دقیقه؛ صفحه‌های سؤال ۱–۱۰ شامل majority gate، full adder، مکمل دو، XOR و مدارهای منطقی؛ صفحات پایانی شامل CMOS و معماری دیجیتال؛ کلید سؤال‌های ۱–۴۵ در صفحهٔ پایانی. | نمونهٔ بررسی‌شده، درس منطق/معماری است و سؤال مدار کلاسیک ندارد. این مدرک برای جداسازی حوزه‌هاست، نه برای بانک مدار ۱و۲. |
+
