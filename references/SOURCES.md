@@ -831,3 +831,13 @@ https://t.me/s/Alireza_baghestani?before=1188
 جزئیات:
 - `subjects/circuits/question_mapping_phd_computer_1395.md`
 - `subjects/circuits/question_mapping_phd_computer_1397.md`
+
+
+## Z. دفترچهٔ دکتری معماری کامپیوتر ۱۳۹۹ — PDF کامل بازبینی‌شده
+
+| شناسه | سال | پیوند | نوع/سطح | بررسی انجام‌شده |
+|---|---:|---|---|---|
+| PHD-COMP-ARCH-1399-BOOKLET | ۱۳۹۹ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/konkur-doctora-memari-computer-1399(konkurcomputer.ir).pdf | PDF اسکن آرشیوی با جلد و ۴۵ سؤال؛ A2 برای محتوای تصویری، میزبان ثانویه | جلد: کد ۲۳۵۵، فرم ۳۲۹E، معماری سیستم‌های کامپیوتری، ۴۵ سؤال، ۱۵۰ دقیقه. همهٔ Q1–45 بازبینی شدند؛ Q1–10 منطق دیجیتال، Q11–35 معماری، Q36–45 CMOS/VLSI؛ سؤال کلاسیک مدار ۱و۲ مشاهده نشد. |
+| PHD-COMP-ARCH-1399-KEY | ۱۳۹۹ | https://storage.konkurcomputer.ir/dl/booklet/phd/computer/memari/kelid-nahaei-sanjesh-konkur-doctora-memari-computer-1399(konkurcomputer.ir).pdf | PDF جداگانهٔ کلید آرشیوی، دو صفحه؛ سطح B1 تا زمان تطبیق اصل | آرشیو آن را به‌عنوان کلید آزمون معماری کامپیوتر ۱۳۹۹ معرفی می‌کند؛ فایل جداگانه هنوز از نظر محتوا/وضعیت نهایی بودن کلید تطبیق کامل نشده است. |
+
+جزئیات بررسی سؤال‌به‌سؤال در `subjects/circuits/question_mapping_phd_computer_1399.md` ثبت شده است.
