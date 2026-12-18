@@ -101,3 +101,16 @@
 - تا وقتی سند رسمی تفصیلی خلاف آن را نشان نداده، «حذف قطعی» اعلام نکن.
 - ضرایب به کد ضریب/گرایش وابسته‌اند؛ ضریب یک گرایش را به تمام گرایش‌ها تعمیم نده.
 - وضعیت نهایی دفترچهٔ راهنمای ثبت‌نام باید با آخرین نسخهٔ منتشرشدهٔ سازمان سنجش تطبیق داده شود.
+
+
+## Study-sequence and research-round context
+
+Read `docs/USER_STUDY_CONTEXT.md` before proposing the next lesson or research task.
+
+Current user decisions:
+- Actual study starts with Digital Logic / Digital Systems because the user currently expects it to be a more accessible entry point.
+- The active research round is Electrical Circuits 1 & 2, covering 1385–1405 and separating MSc EE, PhD EE, MSc Computer Engineering, and PhD Computer Engineering.
+- Electronics 1 & 2 research is a later round.
+- Do not interpret research order as study order.
+- The user's stated larger weakness is Electrical Circuits; when the user reaches that subject, start with a diagnostic assessment rather than assuming which chapters are weak.
+- Repository files are the persistent project record. Update relevant trackers, decision log, sources, and research status when facts or decisions change.
