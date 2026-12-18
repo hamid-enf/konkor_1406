@@ -14,6 +14,7 @@
 |---|---|
 | [syllabus.md](syllabus.md) | نقشهٔ سرفصل‌ها و اولویت پیشنهادی |
 | [historical_questions_1400_1405.md](historical_questions_1400_1405.md) | استخراج موضوعی سؤال‌های ۱۴۰۰ تا ۱۴۰۵ |
+| [historical_questions_1395_1399.md](historical_questions_1395_1399.md) | شواهد ناقص و فهرست کارهای باز ۱۳۹۵ تا ۱۳۹۹ |
 | [trend_and_1406_scenarios.md](trend_and_1406_scenarios.md) | دو سناریوی پیش‌بینی ۱۴۰۶ |
 | [tracker.md](tracker.md) | وضعیت واقعی مطالعه و تسلط |
 | [منابع](../../references/SOURCES.md) | فهرست منابع و درجهٔ اعتبار |
