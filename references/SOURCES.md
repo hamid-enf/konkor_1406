@@ -218,7 +218,7 @@ https://konkurstudy.ir/subjects/ee-electric-circuits
 | سال | پیوند مستقیم PDF | بخش‌های بررسی‌شده در این پژوهش | وضعیت |
 |---:|---|---|---|
 | ۱۳۹۱ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi91(konkurcomputer.ir).pdf | دفترچه ۲، معماری Q74–77 | چهار سؤال crossover مدار کلاسیک |
-| ۱۳۹۲ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi92(konkurcomputer.ir)new.pdf | دفترچه ۲، معماری Q74–77 | چهار سؤال crossover مدار کلاسیک |
+| ۱۳۹۲ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi92(konkurcomputer.ir)new.pdf | جلد دفترچهٔ شمارهٔ ۱، کد ۱۲۷۷، ۷۲ سؤال | این فایل منبع سؤال‌های Q74–77 دفترچهٔ دوم نیست؛ نگاشت قبلی Q74–77 پس گرفته شد. |
 | ۱۳۹۳ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi93(konkurcomputer.ir)new.pdf | معماری Q74–77؛ هوش مصنوعی Q106–109 | هشت سؤال crossover |
 | ۱۳۹۴ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi94(konkurcomputer.ir)new.pdf | معماری Q74–77؛ Q83–85 از بلوک دیجیتال نیز نمونه‌برداری شده | چهار سؤال crossover؛ Q83–85 دیجیتال/VLSI |
 | ۱۳۹۵ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi95(konkurcomputer.ir)new.pdf | معماری Q74–80 | Q74–77 مدار کلاسیک/ترکیبی؛ Q78–80 عمدتاً دیجیتال/VLSI |
@@ -706,3 +706,14 @@ https://www.konkurcomputer.ir/computer-booklet.html
 | MSC-EE-1390-ARCHIVE-FILE | ۱۳۹۰ | https://up.redownload.ir/do.php?filename=arshad-sarasari-1390%5Bwww-redownload-ir%5D.zip | صفحهٔ آرشیو حجم فایل سال ۱۳۹۰ را ۱٫۵۳ MB معرفی می‌کند. | B1 برای وجود لینک؛ با دفترچهٔ ۱۲۵۱/فرم‌های فنی‌ومهندسی و منابع کلید/حل Q46–60 تطبیق شود. |
 
 **محدودیت کل آرشیو:** صفحهٔ معرفی ادعا می‌کند مجموعه شامل پاسخنامه است، اما برای این پروژه هر PDF و کلید باید جداگانه دریافت، hash/نسخه‌بندی و از لحاظ سال، مجموعه، فرم و شماره سؤال کنترل شود. لینک‌های موجود به‌تنهایی سؤال‌به‌سؤال را تکمیل نمی‌کنند.
+
+
+### ممیزی دفترچهٔ دوم ارشد کامپیوتر ۱۳۹۲
+
+| شناسه | سال | پیوند | وضعیت |
+|---|---:|---|---|
+| COMP-MSC-1392-BOOKLET1-SCAN | ۱۳۹۲ | https://storage.konkurcomputer.ir/dl/booklet/arshad/computer/Mohandesi92(konkurcomputer.ir)new.pdf | PDF بررسی‌شده، جلد دفترچهٔ شمارهٔ ۱ کد ۱۲۷۷، ۷۲ سؤال؛ این نسخه نمی‌تواند سؤال‌های Q74–77 دفترچهٔ دوم را اثبات کند. |
+| COMP-MSC-1392-BOOKLET2-LINK | ۱۳۹۲ | https://www.phdazmoon.net/pdf-download/ARSHAD-93-94/1251_2.pdf | صفحهٔ آرشیو ATRGreen، این پیوند را در ردیف «دفترچه شمارهٔ ۲ — کد ۱۲۷۷ مجموعه مهندسی کامپیوتر» می‌دهد. ابزار وب فایل را باز نکرد. نام فایل 1251_2.pdf با کد ردیف ۱۲۷۷ هم‌خوان نیست؛ پیش از استفاده باید جلد PDF و کد مجموعه کنترل شود. |
+| COMP-MSC-1392-BOOKLET2-ARCHIVE-PAGE | ۱۳۹۲ | https://atrgreen.blogfa.com/post/266 | صفحهٔ آرشیو، لینک دفترچهٔ شمارهٔ ۱ و ۲ را جداگانه به ردیف کد ۱۲۷۷ مجموعه مهندسی کامپیوتر وصل می‌کند. | منبع ثانویه برای وجود لینک؛ محتوای فایل دوم هنوز بررسی نشده است. |
+
+**تصمیم:** در بانک crossover، سال ۱۳۹۲ فعلاً UNKNOWN است؛ چهار سؤال Q74–77 تا دریافت/بررسی دفترچهٔ دوم شمرده نمی‌شوند.
