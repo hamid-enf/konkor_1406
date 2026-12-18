@@ -111,3 +111,19 @@
 | CIR-MSC-1404 | دفترچه و شرح سؤال‌های ارشد برق ۱۴۰۴ | https://konkurstudy.ir/konkurs/electrical-engineering/1404 | آرشیو آموزشی ثانویه با تصاویر سؤال | ۱۵ سؤال مدار. |
 | CIR-MSC-1405 | دفترچه و شرح سؤال‌های ارشد برق ۱۴۰۵ | https://konkurstudy.ir/konkurs/electrical-engineering/1405 | آرشیو آموزشی ثانویه با تصاویر سؤال | ۱۵ سؤال مدار. |
 | CIR-TAXONOMY | بانک موضوعی مدارهای الکتریکی ۱ و ۲ | https://konkurstudy.ir/subjects/ee-electric-circuits | taxonomy آموزشی ثانویه | شمارش ۹۰ سؤال ۱۴۰۰–۱۴۰۵ در دسته‌های موضوعی؛ برای تحلیل روند به‌عنوان دادهٔ کمکی استفاده شود، نه آمار رسمی. |
+
+
+### لینک‌های مستقیم آرشیو قدیمی ۱۳۸۵ تا ۱۳۹۰
+
+این پیوندها در صفحهٔ آرشیو به‌عنوان فایل فشردهٔ جداگانهٔ هر سال معرفی شده‌اند. در این نشست، میزبان فایل برای دریافت مستقیم در دسترس ابزار پژوهش نبود؛ بنابراین فایل‌ها هنوز در `resources/past_papers/` ذخیره نشده‌اند.
+
+| سال | پیوند فایل فشرده |
+|---:|---|
+| ۱۳۸۵ | https://up.redownload.ir/do.php?filename=arshad-sarasari-1385%5Bwww-redownload-ir%5D.zip |
+| ۱۳۸۶ | https://up.redownload.ir/do.php?filename=arshad-sarasari-1386%5Bwww-redownload-ir%5D.zip |
+| ۱۳۸۷ | https://up.redownload.ir/do.php?filename=arshad-sarasari-1387%5Bwww-redownload-ir%5D.zip |
+| ۱۳۸۸ | https://up.redownload.ir/do.php?filename=arshad-sarasari-1388%5Bwww-redownload-ir%5D.zip |
+| ۱۳۸۹ | https://up.redownload.ir/do.php?filename=arshad-sarasari-1389%5Bwww-redownload-ir%5D.zip |
+| ۱۳۹۰ | https://up.redownload.ir/do.php?filename=arshad-sarasari-1390%5Bwww-redownload-ir%5D.zip |
+
+صفحهٔ معرفی آرشیو: https://hmrelec.blogfa.com/post/37
