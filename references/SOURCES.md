@@ -1433,3 +1433,72 @@ https://www.mtaghavi.ir/كنكورهاي-دكتری-برق/
 2. کلید رسمی/نهایی همان کد و فرم جداگانه ثبت شود.
 3. حل مدرس فقط به‌عنوان راه‌حل ثانویه نگهداری شود.
 4. اختلاف پاسخ، حذف سؤال یا اصلاحیه فقط با سند رسمی سازمان سنجش قطعی شود.
+
+
+## U. URLهای مستقیمِ استخراج‌شده از لینک‌های دکتری برق ۱۳۹۳، ۱۳۹۴، ۱۳۹۶، ۱۳۹۷ و ۱۳۹۸
+
+این لینک‌ها با دنبال‌کردن پیوندهای صفحهٔ آرشیو خانهٔ برق استخراج شده‌اند. بازکردن PDFها در ابزار وب به خطای دسترسی انجامید؛ بنابراین وجود URL و انتساب عنوان از پیوند آرشیو تأیید شده، اما محتوای فایل‌ها هنوز مشاهده نشده است.
+
+### دکتری برق ۱۳۹۳
+
+| عنوان لینک در آرشیو | URL |
+|---|---|
+| الکترونیک، کد ۲۳۰۱ | https://www6.sanjesh.org/Download/Doctora93Q/2301.pdf |
+| بیوالکتریک، کد ۲۳۴۷ | https://www6.sanjesh.org/Download/Doctora93Q/2347.pdf |
+| کنترل، کد ۲۳۰۵ | https://www6.sanjesh.org/Download/Doctora93Q/2305.pdf |
+| قدرت، کد ۲۳۰۴ | https://www6.sanjesh.org/Download/Doctora93Q/2304.pdf |
+| مخابرات میدان، کد ۲۳۰۲ | https://www6.sanjesh.org/Download/Doctora93Q/2302.pdf |
+| مخابرات سیستم، کد ۲۳۰۳ | https://www6.sanjesh.org/Download/Doctora93Q/2303.pdf |
+| هوش مصنوعی و رباتیک، کد ۲۳۰۶ | https://www6.sanjesh.org/Download/Doctora93Q/2306.pdf |
+
+**اصلاح مهم:** آرشیو در عمل هفت پیوند منتشر می‌کند، نه فقط شش پیوند؛ بیوالکتریک با کد ۲۳۴۷ جداست.
+
+### دکتری برق ۱۳۹۴
+
+| عنوان لینک در آرشیو | URL |
+|---|---|
+| الکترونیک | https://www6.sanjesh.org/download/PHD94Q/243-F.pdf |
+| بیوالکتریک | https://www6.sanjesh.org/download/PHD94Q/286-F.pdf |
+| کنترل | https://www6.sanjesh.org/download/PHD94Q/247-F.pdf |
+| قدرت | https://www6.sanjesh.org/download/PHD94Q/246-d.pdf |
+| مخابرات سیستم | https://www6.sanjesh.org/download/PHD94Q/245-F.pdf |
+| مخابرات میدان | https://www6.sanjesh.org/download/PHD94Q/244-F.pdf |
+| هوش و رباتیک | https://www6.sanjesh.org/download/PHD94Q/248-F.pdf |
+
+### دکتری برق ۱۳۹۶
+
+| عنوان لینک در آرشیو | URL |
+|---|---|
+| الکترونیک | https://www6.sanjesh.org/download/phd96/question/285-F.pdf |
+| بیوالکتریک | https://www6.sanjesh.org/download/phd96/question/322-F.pdf |
+| کنترل | https://www6.sanjesh.org/download/phd96/question/288-F.pdf |
+| قدرت | https://www6.sanjesh.org/download/phd96/question/287-D.pdf |
+| مخابرات | https://www6.sanjesh.org/download/phd96/question/286-F.pdf |
+
+### دکتری برق ۱۳۹۷
+
+| عنوان لینک در آرشیو | URL |
+|---|---|
+| الکترونیک | https://www6.sanjesh.org/download/phd97/quesion/287-E.pdf |
+| بیوالکتریک | https://www6.sanjesh.org/download/phd97/quesion/324-E.pdf |
+| کنترل | https://www6.sanjesh.org/download/phd97/quesion/290-E.pdf |
+| قدرت | https://www6.sanjesh.org/download/phd97/quesion/289-E.pdf |
+| مخابرات | https://www6.sanjesh.org/download/phd97/quesion/288-E.pdf |
+
+### دکتری برق ۱۳۹۸
+
+| عنوان لینک در آرشیو | URL |
+|---|---|
+| عمومی (استعداد و زبان) | https://www6.sanjesh.org/download/phd98/question/812-c.pdf |
+| الکترونیک | https://www6.sanjesh.org/download/phd98/question/686-A.pdf |
+| بیوالکتریک | https://www6.sanjesh.org/download/phd98/question/723-A.pdf |
+| کنترل | https://www6.sanjesh.org/download/phd98/question/689-A.pdf |
+| قدرت | https://www6.sanjesh.org/download/phd98/question/688-A.pdf |
+| مخابرات | https://www6.sanjesh.org/download/phd98/question/687-A.pdf |
+
+### وضعیت استخراج
+
+در همهٔ موارد بالا:
+- URL از پیوند واقعی صفحهٔ آرشیو استخراج شده است؛ آدرس‌ها حدس زده نشده‌اند.
+- PDFها در ابزار وب باز نشدند؛ پس هنوز سؤال‌ها، سربرگ دقیق دفترچه، شمار سؤال‌های مدار یا کلید رسمی از روی PDF مشاهده نشده است.
+- این URLها باید در مرحلهٔ تکمیل بانک از طریق دریافت مستقیم PDF یا نسخهٔ آرشیویِ قابل‌خواندن بررسی شوند.
