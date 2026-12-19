@@ -128,7 +128,7 @@ s^2=0
 - دفترچه: https://iranmoshavere.com/wp-content/uploads/2018/06/Masters-of-Electrical-Engineering-Entrance-Examination-97.pdf
 - کلید اولیهٔ فرم B: https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-Masters-in-Electrical-Engineering-97.pdf
 - اعتراض مدرس: https://t.me/Hamed_Shirinabadi/669
-- پیام اعلام کلید نهایی: https://t.me/Hamed_Shirinabadi/686
+- پیام اعلام کلید نهایی: https://t.me/Hamed_Shirinabadi/684
 - توضیح هم‌دوره دربارهٔ اولیه‌بودن کلید: https://nasircontrol.blogfa.com/1397/02
 
 
