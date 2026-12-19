@@ -139,3 +139,19 @@ The user intends to upload personal PDF notes and نکته‌وتست booklets l
 - never mix these source types in past-exam frequency, year-by-year counts or claims about the official exam;
 - check solutions and techniques independently; a solution printed in a booklet is not automatically correct;
 - cite page ranges and preserve the original PDF; do not overwrite or modify source uploads.
+
+
+## Computer Engineering grouped-course evidence
+
+For historical MSc Computer Engineering booklets, distinguish:
+- `PAST_EXAM_GROUPED_COMPONENT`: the actual booklet's heading or same-year official materials explicitly include Electrical Circuits among the subjects in a multi-course specialization block; classic-circuit questions in that block belong to this component.
+- `CROSSOVER_CIRCUIT_ANALYSIS`: a classic-circuit-like question appears in a block whose formal heading/materials do not list Electrical Circuits.
+- `DIGITAL_VLSI` / `LOGIC_ARCHITECTURE` / `SIGNALS_SYSTEMS`: do not count as classical Electrical Circuits merely because R/C/MOS devices appear.
+
+Current verified MSc Computer Engineering evidence:
+- 1394–1398: grouped classical-circuit components mapped in the relevant architecture block (1394 Q74–77; 1395 Q74–77; 1396–1398 Q81–85).
+- 1391 and 1393: classical circuit questions mapped as crossover unless the exact same-year formal heading proves the grouped course.
+- 1392: prior Q74–77 mapping was withdrawn because the PDF examined was booklet 1, not booklet 2. Keep UNKNOWN until booklet 2 is actually inspected.
+- 1399: the full 150-question booklet, code 1277 form 534B, was scanned; no classical Circuits I/II question was found. See `subjects/circuits/question_mapping_computer_1399.md`.
+
+Keep these counts separate from the independent MSc EE circuit exam count. Do not copy an old label or mapping without reconciling it against the current coverage matrix.
