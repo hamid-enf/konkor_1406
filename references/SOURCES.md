@@ -1303,3 +1303,37 @@ https://sedayemoshaveran.com/wp-content/uploads/2018/11/دفترچه-ثبت-نا
 - برای ۱۴۰۳، فایل بازیابی‌شدهٔ NOETCSphd1403 مربوط به انتخاب رشته است؛ تا پیدا شدن راهنمای ثبت‌نام، خانهٔ مواد امتحانی آن سال باید UNKNOWN بماند.
 - صفحهٔ آرشیو دفترچه‌های سؤال ۱۳۹۱–۱۴۰۳ را فهرست می‌کند؛ لینک PDFهای ۱۴۰۰–۱۴۰۳ در این راند باز نشدند. پس وجود لینک، معادل بررسی سؤال‌ها نیست.
 - سؤال‌های CMOS، Elmore delay، clock skew و مدارهای RC در VLSI باید با برچسب DIGITAL_VLSI بمانند، مگر صورت مسئله صریحاً تحلیل مدار فیزیکی کلاسیک را بخواهد.
+
+
+## S. اسکن مستقیم دفترچه و کلید ارشد برق، ۱۳۹۳ تا ۱۳۹۹ — بررسی تصویری تکمیلی
+
+**میزبان:** IranMoshavere؛ آرشیو ثانویه، نه دامنهٔ سازمان سنجش.  
+**نحوهٔ استفاده:** صفحات موردنیاز از PDF باز و screenshot شدند؛ شماره‌ها، عنوان بلوک درس و محتوای خلاصه‌شده در فایل نگاشت درج شده‌اند. کلیدها در PDFهای بازنشرشده‌اند؛ هرجا عنوان «اولیه» آمده، نباید آن را کلید نهایی تلقی کرد.
+
+| شناسه | سال | PDF دفترچه | PDF کلید | شواهد تصویری/یادداشت |
+|---|---:|---|---|---|
+| IRM-MSC-1393-Q | ۱۳۹۳ | https://iranmoshavere.com/wp-content/uploads/2018/06/Masters-of-Electrical-Engineering-Entrance-Examination-93.pdf | — | PDF اسکن ۶۵ صفحه است. صفحهٔ چاپی ۱۳ تا ۱۷ شامل عنوان مدار و Q45–54 است. صفحهٔ چاپی بعدی دفترچهٔ شمارهٔ ۲ را آغاز می‌کند؛ بنابراین Q43–44 در تحلیل ثانویه موجودند ولی تصویر دو سؤال در این راند قابل مشاهده نشد. |
+| IRM-MSC-1393-K | ۱۳۹۳ | — | https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-Masters-in-Electrical-Engineering-93.pdf | PDF کلید دوصفحه‌ای؛ در صفحهٔ منبع به‌عنوان کلید اولیه/آرشیوی معرفی شده؛ پاسخ Q43–54 باید با فرم A دفترچه تطبیق داده شود. |
+| IRM-MSC-1394-Q | ۱۳۹۴ | https://iranmoshavere.com/wp-content/uploads/2018/06/Masters-of-Electrical-Engineering-Entrance-Examination-94.pdf | — | PDF اسکن ۵۲ صفحه؛ صفحهٔ چاپی ۱۰ عنوان مدار و Q43 را نشان می‌دهد؛ Q43–54 در صفحات بعدی دیده و هر ۱۲ تست موضوع‌گذاری شده‌اند. |
+| IRM-MSC-1394-K | ۱۳۹۴ | — | https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-Masters-in-Electrical-Engineering-94.pdf | کلید آرشیوی دوصفحه‌ای؛ گزینه‌های Q43–54 در نگاشت سؤال‌به‌سؤال ثبت شده‌اند؛ کلید رسمی نهایی هنوز مستقل تطبیق نشده است. |
+| IRM-MSC-1395-Q | ۱۳۹۵ | https://iranmoshavere.com/wp-content/uploads/2018/06/Masters-of-Electrical-Engineering-Entrance-Examination-95.pdf | — | PDF اسکن ۵۲ صفحه؛ صفحات چاپی ۱۱ تا ۱۶ بلوک مدار Q43–54 را نشان می‌دهند؛ ۱۲ سؤال مستقل از روی تصویر موضوع‌گذاری شده‌اند. |
+| IRM-MSC-1395-K | ۱۳۹۵ | — | https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-Masters-in-Electrical-Engineering-95.pdf | کلید آرشیوی یک‌صفحه‌ای؛ گزینه‌های Q43–54 در نگاشت ثبت شده‌اند. شایعات/اعتراض‌های مربوط به سؤال یا کلید باید جداگانه با سند رسمی بررسی شوند. |
+| IRM-MSC-1396-Q | ۱۳۹۶ | https://iranmoshavere.com/wp-content/uploads/2018/06/Masters-of-Electrical-Engineering-Entrance-Examination-96.pdf | — | PDF اسکن ۴۴ صفحه؛ صفحات چاپی ۱۱ تا ۱۴ بلوک Q46–60 را نشان می‌دهند؛ ۱۵ سؤال موضوع‌گذاری شده‌اند. |
+| IRM-MSC-1396-K | ۱۳۹۶ | — | https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-Masters-in-Electrical-Engineering-96.pdf | کلید آرشیوی یک‌صفحه‌ای؛ Q46–60 در فایل نگاشت ثبت شده‌اند. |
+| IRM-MSC-1397-Q | ۱۳۹۷ | https://iranmoshavere.com/wp-content/uploads/2018/06/Masters-of-Electrical-Engineering-Entrance-Examination-97.pdf | — | PDF اسکن ۴۰ صفحه؛ صفحه‌های بخش مدار برای بازبینی مستقل مکمل PDF تحلیل تصویری کد B هستند. |
+| IRM-MSC-1397-K | ۱۳۹۷ | — | https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-Masters-in-Electrical-Engineering-97.pdf | کلید آرشیوی دوصفحه‌ای؛ گزینه‌های Q46–60 ثبت شده‌اند؛ تحلیل ثانویهٔ موجود چند مورد ابهام دارد. |
+| IRM-MSC-1398-Q | ۱۳۹۸ | https://iranmoshavere.com/wp-content/uploads/2018/06/Masters-of-Electrical-Engineering-Entrance-Examination-98.pdf | — | PDF اسکن ۴۴ صفحه؛ Q46–60 در بلوک مدار قرار دارند؛ Q46–Q59 در screenshot بررسی شدند، Q60 از PDF تحلیل تصویری ثانویه استخراج شده است. |
+| IRM-MSC-1398-K | ۱۳۹۸ | — | https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-Masters-in-Electrical-Engineering-98.pdf | کلید آرشیوی دوصفحه‌ای؛ کلید Q46–60 ثبت شده؛ اختلاف پاسخ Q46/Q52 با تحلیل‌گر باید حفظ شود. |
+| IRM-MSC-1399-Q | ۱۳۹۹ | https://iranmoshavere.com/wp-content/uploads/2020/02/Electrical-Engineering-Questionnaire.pdf | — | PDF اسکن ۳۹ صفحه؛ صفحهٔ چاپی ۱۰ عنوان «مدارهای الکتریکی ۱ و ۲» را پیش از Q46 نشان می‌دهد و صفحهٔ چاپی ۱۴ درس بعدی «الکترونیک (۱ و ۲) و سیستم‌های دیجیتال» را از Q61 آغاز می‌کند؛ بلوک مدار دقیقاً Q46–60 است. |
+| IRM-MSC-1399-K | ۱۳۹۹ | — | https://iranmoshavere.com/wp-content/uploads/2020/02/Key-questions-in-electrical-engineering.pdf | PDF کلید دوصفحه‌ای؛ متن PDF به صفحهٔ کلید اولیهٔ result2.sanjesh.org ارجاع می‌دهد. Q46–60 در نگاشت ثبت شده‌اند؛ با این حال وضعیت «کلید اولیهٔ بازنشرشده» حفظ می‌شود. |
+
+### محدودیت و درجهٔ اعتبار
+
+- IranMoshavere میزبان آرشیوی است؛ این PDFها را A1 یا «فایل مستقیم سنجش» نام‌گذاری نکنید.
+- تصاویر سؤال‌ها از اسکن دفترچه خوانده شده‌اند؛ پاسخ‌نامه‌ها بازنشر کلیدند و باید با نسخهٔ رسمی نهایی و شناسهٔ فرم دفترچه تطبیق داده شوند.
+- ۱۳۹۳: Q45–Q54 از روی تصویر دیده شد؛ Q43–Q44 از تحلیل ثانویه وارد شده‌اند. پس نگاشت تمام Q43–54، از نظر نوع مدرک ترکیبی است.
+- ۱۳۹۴: ۱۲ سؤال Q43–54 از روی صفحات PDF بازبینی شدند.
+- ۱۳۹۵: ۱۲ سؤال Q43–54 از روی صفحات PDF بازبینی شدند؛ مقالهٔ ثانویه‌ای که متن ۱۳۹۳ را تکرار می‌کند در شمارش مستقل استفاده نشده است.
+- ۱۳۹۶: ۱۵ سؤال Q46–60 از روی صفحات PDF بازبینی شدند.
+- ۱۳۹۷/۱۳۹۸: PDF آرشیو برای تطبیق مستقل در دسترس است؛ نگاشت تفصیلی سؤال‌ها در تحلیل تصویری مدرس ثبت شده و باید با این اسکن‌ها موردبه‌مورد کنترل شود.
+- ۱۳۹۹: ۱۵ سؤال Q46–60 از روی صفحات PDF بازبینی شدند؛ کلید بازنشرشده با عنوان اولیه معرفی شده است.
