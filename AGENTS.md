@@ -155,3 +155,13 @@ Current verified MSc Computer Engineering evidence:
 - 1399: the full 150-question booklet, code 1277 form 534B, was scanned; no classical Circuits I/II question was found. See `subjects/circuits/question_mapping_computer_1399.md`.
 
 Keep these counts separate from the independent MSc EE circuit exam count. Do not copy an old label or mapping without reconciling it against the current coverage matrix.
+
+## External-agent handoff protocol
+
+For the current large historical exam-bank research round, read and follow [docs/EXTERNAL_AGENT_MASTER_PROMPT.md](docs/EXTERNAL_AGENT_MASTER_PROMPT.md) in addition to this file and the bank standard.
+
+- The active research scope remains Electrical Circuits I & II across the four exam tracks and year ranges defined in docs/INITIAL_BANK_STANDARD.md.
+- The external agent must begin from the latest main, create an isolated working branch, preserve existing evidence, and submit a reviewable Pull Request. Do not merge automatically.
+- Tool installation is permitted only when needed and should be isolated to the agent workspace/virtual environment; keep credentials and caches out of Git.
+- User-facing progress must distinguish found sources, downloaded files, visually inspected questions, mapped questions, and answers matched to an official key.
+- The external prompt does not relax evidence thresholds or the completion gate. Do not start broad technique extraction before the initial bank passes its documented criteria.
