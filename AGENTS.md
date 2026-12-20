@@ -109,7 +109,7 @@ Read `docs/USER_STUDY_CONTEXT.md` before proposing the next lesson or research t
 
 Current user decisions:
 - Actual study starts with Digital Logic / Digital Systems because the user currently expects it to be a more accessible entry point.
-- The active research round is Electrical Circuits 1 & 2, covering 1385–1405 and separating MSc EE, PhD EE, MSc Computer Engineering, and PhD Computer Engineering.
+- The active research round is Electrical Circuits 1 & 2, covering 1395–1405 inclusive (11 years × 4 tracks = 44 track-year cells): MSc EE, PhD EE, MSc Computer Engineering, and PhD Computer Engineering. Pre-1395 material is retained as a supplementary archive and excluded from active coverage counts.
 - Electronics 1 & 2 research is a later round.
 - Do not interpret research order as study order.
 - The user's stated larger weakness is Electrical Circuits; when the user reaches that subject, start with a diagnostic assessment rather than assuming which chapters are weak.
@@ -160,7 +160,7 @@ Keep these counts separate from the independent MSc EE circuit exam count. Do no
 
 For the current large historical exam-bank research round, read and follow [docs/EXTERNAL_AGENT_MASTER_PROMPT.md](docs/EXTERNAL_AGENT_MASTER_PROMPT.md) in addition to this file and the bank standard.
 
-- The active research scope remains Electrical Circuits I & II across the four exam tracks and year ranges defined in docs/INITIAL_BANK_STANDARD.md.
+- The active research scope is Electrical Circuits I & II across the four exam tracks for 1395–1405 inclusive, as defined in docs/RESEARCH_SCOPE.md and docs/INITIAL_BANK_STANDARD.md. Do not count pre-1395 archive material toward active completion.
 - The external agent must begin from the latest main, create an isolated working branch, preserve existing evidence, and submit a reviewable Pull Request. Do not merge automatically.
 - Tool installation is permitted only when needed and should be isolated to the agent workspace/virtual environment; keep credentials and caches out of Git.
 - User-facing progress must distinguish found sources, downloaded files, visually inspected questions, mapped questions, and answers matched to an official key.
