@@ -29,7 +29,7 @@
 - شاخهٔ فعال: arena/6e2aa0f6-konkor-1406
 - مبنای مقایسه: main در commit برابر 5c83fa5ace0c9d82c6335f858a48d362b79f8f6c
 - PR #1 با عنوان به‌روزشدهٔ «ممیزی مرحله‌ای بانک مدارهای الکتریکی — ادامهٔ پژوهش و پروندهٔ ۱۴۰۵» باز و Draft است؛ ادغام نشده است.
-- آخرین مقایسهٔ شاخه با main پیش از این commit: ۵۸ commit جلوتر، صفر commit عقب‌تر؛ merge-base همان main است.
+- آخرین مقایسهٔ شاخه با main: شاخه جلوتر است، صفر commit عقب‌تر است و merge-base همان main است؛ شمار دقیق ahead به‌صورت زنده در GitHub compare قابل مشاهده است.
 - آخرین پاسخ REST مستقیم GitHub برای PR پس از به‌روزرسانی توضیحات: mergeable=true و mergeable_state=clean؛ PR همچنان Draft و merged=false است.
 - هیچ تغییری روی main انجام نشده است.
 
