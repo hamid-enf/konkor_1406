@@ -150,3 +150,13 @@ Q42 از شرح متنی به‌صورت مستقل حل شد. تابع تبدی
 - وضعیت بانک فعال همچنان `NOT PASS` است؛ هنوز ۴۴ خانه ممیزی کامل نشده‌اند.
 
 مرجع: [docs/RESEARCH_SCOPE.md](RESEARCH_SCOPE.md).
+
+
+## Batch 13 — احراز مسیر مستقیم منتسب به سنجش برای دفترچهٔ دکتری برق ۱۳۹۵
+
+- یک مقالهٔ هم‌زمان مورخ ۲۶ مرداد ۱۳۹۵ برای مجموعهٔ سؤالات دکتری برق ۹۵–۹۶، پیوند مستقیم `https://www6.sanjesh.org/download/phd95q/133-d.pdf` را ارائه می‌کند.
+- این URL به‌عنوان مسیر مستقیم منتسب به سازمان سنجش ثبت شد و با نام فایل `133-d.pdf` در آرشیو MHM20 تطبیق اسمی دارد.
+- بازکردن URL در مرورگر پژوهش با خطای دسترسی مواجه شد؛ دانلود باینری، hash، شمارش صفحات و رندر انجام نشد.
+- این batch فقط provenance لینک را بهبود داد؛ هیچ سؤال تازه‌ای از PDF استخراج یا بصری بررسی نشد و کلید تصویری هنوز رسمی/نهایی یا form-matched نیست.
+- فایل‌های تغییرکرده: `references/SOURCES.md`، `subjects/circuits/BANK_COVERAGE_MATRIX.md`، `subjects/circuits/historical_phd_ee_1390_1405.md`، `docs/RESEARCH_STATUS.md`، `docs/AGENT_EXECUTION_REPORT.md` و `docs/CIRCUITS_BANK_PROGRESS.md`.
+- امتیاز دکتری برق ۱۳۹۵: ۵۵٪ (بدون تغییر). بانک فعال: ۵۸٫۵٪ (بدون تغییر). Gate: NOT PASS.
