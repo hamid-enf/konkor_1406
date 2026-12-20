@@ -397,3 +397,14 @@ Q42 از شرح متنی به‌صورت مستقل حل شد. تابع تبدی
 - PDFها از mirror در مرورگر باز/تصویری بررسی شدند، اما دانلود محلی و hash ممکن نشد؛ یکسانی باینری با endpoint رسمی سنجش نیز اثبات نشده است. سایر سؤال‌های ۱ تا ۱۵ و ۳۱ تا ۴۵ دفترچه‌ها full-scan نشده‌اند.
 - طبق rubric، امتیاز خانهٔ EE PhD 1398 از ۳۵٪ به ۷۵٪ تغییر کرد (question-by-question mapping کامل از منبع ثانویه، با تطبیق باینری/کلید رسمی نهایی باز). میانگین دکتری برق **۴۴٫۵٪** و میانگین کل **۵۹٫۴٪** شد؛ ۶ خانهٔ ۱۰۰٪ ثابت؛ Gate **NOT PASS**.
 - فایل‌های تغییرکرده: `references/SOURCES.md`، `subjects/circuits/structure_phd_1398_four_tracks.md`، `subjects/circuits/question_mapping_phd_1398_four_tracks.md`، `subjects/circuits/BANK_COVERAGE_MATRIX.md`، `docs/RESEARCH_STATUS.md`، `docs/AGENT_EXECUTION_REPORT.md`، `docs/CIRCUITS_BANK_PROGRESS.md`.
+
+
+## Batch 38 — رونویسی کلید ثانویهٔ بلوک مدار چهار کدرشتهٔ دکتری برق ۱۳۹۸
+
+- چهار JPG کلید PhDTest برای کدهای ۲۳۰۱/۲۳۰۲/۲۳۰۴/۲۳۰۵ باز شدند و پاسخ‌های بلوک مدار به‌صورت دستی از روی تصویر خوانده شدند.
+- ۲۳۰۱ Q16–Q30: `3, 4, 3, 1, 2, 2, 4, 1, 4, 3, 1, 2, 4, 2, 3`.
+- ۲۳۰۲/۲۳۰۴/۲۳۰۵، هرکدام Q16–Q25: `2, 4, 1, 4, 3, 1, 2, 4, 2, 3`.
+- سه کدرشتهٔ اخیر در ۱۰ پاسخ همسانی کامل دارند؛ این فقط ویژگی این JPGهای ثانویه است و نباید به‌عنوان اثبات یکسانی دفترچه یا کلید رسمی تعبیر شود.
+- گزینه‌ها در سند `subjects/circuits/question_mapping_phd_1398_four_tracks.md`، بخش ۸، و منابع تصویری در SOURCES بخش DE4 ثبت شدند.
+- هیچ ادعایی دربارهٔ نهایی بودن کلید، نتیجهٔ اعتراض یا پاسخ درست علمی مطرح نمی‌شود؛ کلید رسمی اولیه/نهایی هنوز قابل تطبیق نیست. امتیازها ثابت: ۱۳۹۸ دکتری برق ۷۵٪، میانگین دکتری برق ۴۴٫۵٪، میانگین کل ۵۹٫۴٪، ۶ خانهٔ ۱۰۰٪؛ Gate NOT PASS.
+- فایل‌های تغییرکرده در Batch 38: `references/SOURCES.md`، `subjects/circuits/structure_phd_1398_four_tracks.md`، `subjects/circuits/question_mapping_phd_1398_four_tracks.md`، `subjects/circuits/BANK_COVERAGE_MATRIX.md`، `docs/RESEARCH_STATUS.md`، `docs/AGENT_EXECUTION_REPORT.md`، `docs/CIRCUITS_BANK_PROGRESS.md`.
