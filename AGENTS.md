@@ -103,6 +103,16 @@
 - وضعیت نهایی دفترچهٔ راهنمای ثبت‌نام باید با آخرین نسخهٔ منتشرشدهٔ سازمان سنجش تطبیق داده شود.
 
 
+## Mandatory circuits-bank progress tracking
+
+Before every continuation of Electrical Circuits I & II research, read `docs/CIRCUITS_BANK_PROGRESS.md` and the live `subjects/circuits/BANK_COVERAGE_MATRIX.md`.
+
+- The progress dashboard is the persistent checkpoint for future conversations. At the start of a resumed session, report the overall percentage, the four track percentages, completed 100% cells, and the next open task.
+- Keep the rubric in `docs/CIRCUITS_BANK_PROGRESS.md` fixed. Change a cell score only when its evidence status materially changes; never inflate percentages for activity that did not produce verifiable evidence. Scores may decrease if earlier evidence is corrected.
+- After each meaningful research batch, update the coverage matrix, progress dashboard, `references/SOURCES.md`, and `docs/RESEARCH_STATUS.md` consistently.
+- The user explicitly wants this assistant to carry out the research directly. Do not hand the active work off to an external agent unless the user later asks for delegation.
+- Preserve the active branch and Draft PR instructions; do not merge to `main` without explicit user authorization.
+
 ## Study-sequence and research-round context
 
 Read `docs/USER_STUDY_CONTEXT.md` before proposing the next lesson or research task.
