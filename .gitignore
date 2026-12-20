@@ -1,0 +1,17 @@
+# Private source PDFs supplied by the user
+/resources/user_materials/inbox/*
+!/resources/user_materials/inbox/README.md
+# Full-text extraction and copyrighted/private material
+/data/user_materials/private/
+/data/user_materials/work/
+# Temporary OCR, page renders, caches and local tooling
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.cache/
+**/.venv/
+**/venv/
+*.tmp
+*.part
+*.log
