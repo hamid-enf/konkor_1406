@@ -175,3 +175,17 @@ For the current large historical exam-bank research round, read and follow [docs
 - Tool installation is permitted only when needed and should be isolated to the agent workspace/virtual environment; keep credentials and caches out of Git.
 - User-facing progress must distinguish found sources, downloaded files, visually inspected questions, mapped questions, and answers matched to an official key.
 - The external prompt does not relax evidence thresholds or the completion gate. Do not start broad technique extraction before the initial bank passes its documented criteria.
+
+
+## PDFهای شخصی کاربر و خط لولهٔ استخراج
+
+- پیش از پردازش هر جزوه، §docs/USER_PDF_EXTRACTION_PIPELINE.md§ و پرامپت تخصصی §docs/USER_PDF_EXTRACTION_AGENT_PROMPT.md§ را بخوان.
+- مخزن فعلی **Public** است. فایل PDF شخصی/دارای حق نشر، متن کامل سؤال و پاسخ تشریحی، تصویر کامل صفحات و خروجی وفادارانهٔ آن‌ها را در این مخزن commit نکن؛ حتی اگر فایل PDF از طرف کاربر در اختیار عامل قرار گرفته باشد.
+- ورودی محلی در §resources/user_materials/inbox/§ قرار می‌گیرد و با §.gitignore§ از Git خارج است. اگر فایل از طریق attachment یا مسیر جداگانه به عامل داده شده، همان فایل را ورودی بگیر و یک نسخهٔ عمومی نساز.
+- خروجی کامل و خصوصی در §data/user_materials/private/<subject>/<source_id>/§ ذخیره شود؛ این مسیر نیز از Git مستثناست. در پایان، بستهٔ خروجی خصوصی را به‌عنوان artifact قابل تحویل به کاربر تولید کن، نه commit عمومی.
+- در مخزن عمومی فقط manifest حداقلی، شناسه و هش منبع، تعداد صفحه/سؤال، برچسب‌های موضوعی غیرنقلی، گزارش کیفیت و وضعیت پردازش مجاز است؛ اطلاعات شخصی/نام‌های حساس را نیز حذف کن.
+- سه کد موضوعی ثابت: §circuits§، §electronics§، §digital_logic§. سؤال‌ها و مثال‌های منابع کاربر باید با نوع §USER_MATERIAL§ یا §USER_MATERIAL_DERIVED§ ثبت شوند و هرگز به آمار تاریخی کنکور اضافه نشوند.
+- اگر کاربر ترتیب فایل‌های چندگانه را از مهم به کم‌اهمیت مشخص کرده، §user_priority_rank§ و ترتیب اصلی تحویل را دقیقاً حفظ کن. این اولویت کاربر است، نه شاهد فراوانی یا اهمیت رسمی آزمون؛ عامل حق مرتب‌سازی خودسرانه ندارد.
+- متن سؤال، گزینه، فرمول، شکل و حل را حدس نزن یا اصلاح خاموش نکن. ابهام‌ها را با صفحه/بازه و برچسب §NEEDS_VISUAL_REVIEW§ ثبت کن.
+- پوشش صفحه‌به‌صفحه، تعداد سؤال/مثال، رکوردهای فاقد پاسخ، OCR و کنترل فرمول‌ها را گزارش کن. هیچ صفحه‌ای را بی‌صدا رد نکن.
+- استخراج از جزوه، درصد بانک تاریخی ۱۳۹۵–۱۴۰۵ و ماتریس ۴۴ خانه‌ای مدار را تغییر نمی‌دهد. برای تغییر آن‌ها باید سؤال با دفترچهٔ معتبر کنکور و سال/مسیر مشخص تطبیق داده شود.
