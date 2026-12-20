@@ -471,3 +471,12 @@ Q42 از شرح متنی به‌صورت مستقل حل شد. تابع تبدی
 - آلفامشاور سرنخ حل مدار دکتری ۱۴۰۰ را نیز ثبت کرده؛ این مورد باید در سال ۱۴۰۰ پیگیری شود، نه خانهٔ ۱۳۹۹.
 - هیچ باینری یا سؤال واقعی از این منابع بررسی نشد؛ امتیاز دکتری برق ۱۳۹۹ ۳۵٪، میانگین دکتری برق ۴۴٫۵٪، میانگین کل ۵۹٫۴٪، ۶ خانهٔ ۱۰۰٪ و Gate NOT PASS ثابت است.
 - فایل‌های تغییرکرده: references/SOURCES.md، subjects/circuits/structure_phd_1399_four_tracks.md، subjects/circuits/BANK_COVERAGE_MATRIX.md، docs/CIRCUITS_BANK_PROGRESS.md، docs/RESEARCH_STATUS.md، docs/AGENT_EXECUTION_REPORT.md.
+
+## Batch 46 — resolve مستقیم مجموعهٔ چهارساله و فایل نامزد سال‌دار باغستانی
+
+- فایل `madar 97.pdf` با حجم ۶٫۴ MB به پیام مستقیم 2315 resolve شد؛ caption آن صریحاً حل مدار دکتری برای سال‌های ۱۳۹۷، ۱۳۹۸، ۱۳۹۹ و ۱۴۰۰ را اعلام می‌کند.
+- در همان توالی، فایل‌های سال‌دار `madar 98.pdf` (۶٫۳ MB، پیام 2316)، `madar 99.pdf` (۵٫۴ MB، پیام 2317) و `madar 1400.pdf` (۵٫۶ MB، پیام 2318) مشاهده شدند. برای فایل ۵٫۴ MB caption مستقل قابل مشاهده نیست، پس فقط candidate ثبت شد.
+- این منابع باید از فایل اختصاصی ۸٫۶ MB دکتری ۱۳۹۹ پست 1379 و فایل ۷٫۳ MB مدار ارشد ۹۹ جدا نگه داشته شوند؛ تا بررسی باینری و hash، هم‌پوشانی/استقلال نامعلوم است.
+- کلیک روی attachmentها فقط Embed تلگرام را باز کرد؛ باینری، SHA-256، صفحه‌شماری، کد/فرم یا محتوای سؤال و حل در دسترس نیامد. هیچ سؤال جدیدی topic-map نشد.
+- امتیاز دکتری برق ۱۳۹۹ **۳۵٪**، میانگین دکتری برق **۴۴٫۵٪**، میانگین کل **۵۹٫۴٪**، ۶ خانهٔ ۱۰۰٪ و Gate **NOT PASS** ثابت است.
+- فایل‌های تغییرکرده در Batch 46: references/SOURCES.md، subjects/circuits/structure_phd_1399_four_tracks.md، subjects/circuits/structure_phd_1398_four_tracks.md، subjects/circuits/BANK_COVERAGE_MATRIX.md، docs/CIRCUITS_BANK_PROGRESS.md، docs/RESEARCH_STATUS.md، docs/AGENT_EXECUTION_REPORT.md.
