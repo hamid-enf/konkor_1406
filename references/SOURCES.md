@@ -3673,3 +3673,17 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | PHD-EE-1402-BOOKLET-RELEASE | Sanjesh release notice mirrored by Moshavere Bargh | https://old.sanjesh.org/fullstory.aspx?gid=2&id=8287 | Confirms release of the 1402 PhD examination booklet | PDF itself has not yet been downloaded/visually inspected in this work batch |
 
 The four question IDs above are secondary evidence only. Do not count them as fully extracted questions or infer the total Electronics question count from them.
+
+
+## Active electronics research — direct doctoral 1402 solution posts (2026-12-23)
+
+| ID | Direct source | Verified evidence | Unresolved |
+|---|---|---|---|
+| PHD-ELE-1402-Q43-SOLUTION | https://t.me/Hamed_Shirinabadi/1481 | Video title: solution to doctoral Electronics 1402 Q43; runtime 4:04 | Media not retrieved/inspected; question diagram/text not yet mapped |
+| PHD-ELE-1402-Q35-SOLUTION | https://t.me/Hamed_Shirinabadi/1484 | Video title: solution to doctoral Electronics 1402 Q35; runtime 2:55 | Media not retrieved/inspected; question diagram/text not yet mapped |
+| PHD-ELE-1402-Q38-SOLUTION | https://t.me/Hamed_Shirinabadi/1486 | Video title: solution to doctoral Electronics 1402 Q38; runtime 6:13 | Media not retrieved/inspected; question diagram/text not yet mapped |
+| PHD-ELE-1402-Q45-TOPIC | https://t.me/s/Alireza_baghestani?before=2375 | Teacher identifies Q45 as a Class-A power amplifier, asking average power in R1; claims it matches MSc EE 1400 Q68 | Original diagram/data must be checked before using the transferred numeric result |
+| PHD-EE-1402-BOOKLET-RELEASE | https://old.sanjesh.org/fullstory.aspx?gid=2&id=8287 | Sanjesh announcement says the 1402 PhD booklet was released | Original question PDF not successfully retrieved/visually inspected |
+| PHD-EE-1402-STRUCTURE-2301 | https://irantahsil.org/wp-content/uploads/2022/04/Daftarche-Sabtenam-PhD-1402-PhDTest.pdf#page=52 | The 1402 registration guide lists Engineering Mathematics, Electrical Circuits I & II, and Electronics I & II under specialization code 2301 | Does not define question numbers or exact booklet page boundaries for Electronics |
+
+The three video posts are SOLUTION-VIDEO-LEAD only, not question extraction or independent solutions.
