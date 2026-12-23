@@ -3753,3 +3753,17 @@ The PhD 1405 booklet itself is publicly listed by the institute as a 19.9 MB cod
 | Instructor's Q45 key objection | https://t.me/Alireza_baghestani/1936 | Public post says the initial key's option 3 ignored a zero at zero frequency in the low-cutoff calculation. | Secondary claim only; circuit, H(s), and final official key remain unverified. |
 
 Do not promote this batch to QUESTION-MAPPED or INDEPENDENTLY-SOLVED until the official PDF pages and diagram are visually inspected.
+
+ 
+## PhD Electronics 1401 — source collection audit (2026-12-23)
+
+| Item | Source | Verified from public page | Retrieval state |
+|---|---|---|---|
+| Official 2301/Electronics booklet | https://www8.sanjesh.org/download/1401/phdq/288-f.pdf | PhDTalent lists the link as the Sanjesh download for PhD EE Electronics 1401. | URL identified; direct browser/HTTP retrieval unsuccessful. |
+| Binesh mirror | https://t.me/arshadebargheBINESH/3547 | Telegram public page lists `288-fمهندسي برق - الكترونيك.pdf`, 1.8 MB, labelled PhD 1401 Electronics track. | Attachment listed; Telegram web view does not expose downloadable binary to this runtime. |
+| Baghestani solution | https://t.me/Alireza_baghestani/1927 | Public Telegram page lists `electronic phd 1401-baghestani.pdf`, 2.6 MB, as PhD Electronics 1401 detailed solutions. | Attachment listed; binary not retrieved. |
+| Official preliminary answer key | https://result2.sanjesh.org/Keys/phd1401/ | PhDInfo reports that Sanjesh published the PhD 1401 official key at this endpoint and users select their exam code. | Official key service located; 2301-specific key not extracted. |
+| Alternative combined solved archive | https://t.me/arshadebargh/10004 | Public channel lists `الکترونیک دکتری.pdf`, 36.9 MB, describes it as PhD Electronics questions with worked solutions, and states password `@arshadebargh`. | Years covered not specified; 1401 coverage unconfirmed; file not retrieved. |
+| Secondary 2301 index | https://azmoonkadeh.blogfa.com/category/1 | Lists exam code 2301 as PhD EE Electronics. | Index only; linked product host inaccessible. |
+
+No PDF bytes were retrieved in this batch. Do not mark the booklet as downloaded, any page as visually inspected, or Q37/Q45 as question-mapped. The 45-question figure reported for the technical-group booklet is not an Electronics-only count.
