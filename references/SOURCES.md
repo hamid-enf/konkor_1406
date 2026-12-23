@@ -3687,3 +3687,15 @@ The four question IDs above are secondary evidence only. Do not count them as fu
 | PHD-EE-1402-STRUCTURE-2301 | https://irantahsil.org/wp-content/uploads/2022/04/Daftarche-Sabtenam-PhD-1402-PhDTest.pdf#page=52 | The 1402 registration guide lists Engineering Mathematics, Electrical Circuits I & II, and Electronics I & II under specialization code 2301 | Does not define question numbers or exact booklet page boundaries for Electronics |
 
 The three video posts are SOLUTION-VIDEO-LEAD only, not question extraction or independent solutions.
+
+
+## Active electronics research — PhD 1403 frequency-response cluster
+
+| ID | Source | Verified description | Limitation |
+|---|---|---|---|
+| PHD-ELE-1403-Q50 | https://www.youtube.com/watch?v=JwAclhkUPO8 | BJT differential amplifier; low cutoff and ωx/ωp are requested according to the video description | No original circuit image/values or answer independently checked |
+| PHD-ELE-1403-Q51 | https://www.youtube.com/watch?v=JwAclhkUPO8 | Two-stage FET amplifier with two capacitors; one capacitor is treated as infinite/ineffective at low cutoff, so the effective capacitor is analyzed using resistance seen across its terminals | No original circuit image/values or answer independently checked |
+| PHD-ELE-1403-Q52 | https://www.youtube.com/watch?v=JwAclhkUPO8 | BJT common-emitter amplifier with single-capacitor feedback; asks for low cutoff ωL | No original circuit image/values or answer independently checked |
+| MSC-ELE-1403-Q63-CROSSREF | https://www.youtube.com/watch?v=JwAclhkUPO8 | BJT common-base amplifier with one capacitor; asks for low cutoff | MSc cross-reference only; not counted as PhD question |
+
+Video timestamps in the description: MSc Q63 at 00:28; PhD Q50 at 02:11; PhD Q51 at 05:57; PhD Q52 at 10:00. This is secondary topic evidence only.
