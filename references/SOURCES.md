@@ -3699,3 +3699,15 @@ The three video posts are SOLUTION-VIDEO-LEAD only, not question extraction or i
 | MSC-ELE-1403-Q63-CROSSREF | https://www.youtube.com/watch?v=JwAclhkUPO8 | BJT common-base amplifier with one capacitor; asks for low cutoff | MSc cross-reference only; not counted as PhD question |
 
 Video timestamps in the description: MSc Q63 at 00:28; PhD Q50 at 02:11; PhD Q51 at 05:57; PhD Q52 at 10:00. This is secondary topic evidence only.
+
+
+## Active electronics research — PhD 1403 BJT AC cluster
+
+| ID | Source | Verified description | Timestamp | Limitation |
+|---|---|---|---:|---|
+| PHD-ELE-1403-Q43 | https://www.youtube.com/watch?v=VAIMzEsnPjI | Single-stage BJT feedback amplifier, AC analysis | 04:29 | Video itself and original question image not inspected |
+| PHD-ELE-1403-Q44 | https://www.youtube.com/watch?v=VAIMzEsnPjI | Single-stage common-base BJT amplifier | 06:45 | Video itself and original question image not inspected |
+| PHD-ELE-1403-Q53 | https://www.youtube.com/watch?v=VAIMzEsnPjI | Two-stage BJT feedback amplifier, AC analysis; teacher says the question issue was corrected in the solution | 08:20 | Teacher statement only; original booklet/correction and final key not checked |
+| MSC-ELE-1403-Q59-CROSSREF | https://www.youtube.com/watch?v=VAIMzEsnPjI | Single-stage BJT amplifier; video description says overall gain is obtained from gain at a point | 00:50 | MSc cross-reference only; not counted as PhD |
+
+These three additional PhD question IDs complement Q50–Q52 from the low-frequency video. All six remain secondary IDs/topic leads until the original PDF/video content is visually inspected and the circuit data are transcribed.
