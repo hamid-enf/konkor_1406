@@ -3582,3 +3582,14 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 **قید ساختاری:** برای شمارش سؤال‌های خود درس الکترونیک، باید دفترچهٔ مسیر را صفحه‌به‌صفحه بررسی و سؤال‌های ریاضی/مدار/الکترونیک را جدا کرد. نام کدرشته یا فایل به‌تنهایی کافی نیست.
 
 **تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
+
+
+## O. سؤال‌های MOSFET تکمیلی — ۱۴۰۲/۶۱، ۱۴۰۴/۶۲ و ۱۴۰۵/۶۲
+
+| شناسه | سؤال/موضوع | پیوند | شاهد/محدودیت |
+|---|---|---|---|
+| MSC-ELE-1402-Q61-MOS | NMOS common-source با کاسکود، شاخهٔ دیودی متصل به منبع جریان ایده‌آل و بار PMOS دیودمتصل | https://konkurstudy.ir/questions/eeel-0033-cascode-with-ideal-current-source-branch | دادهٔ gm1=20mS، gm2=gm3=10mS، gm4=1mS و پاسخ 20؛ تحلیل AC با بازمدار منبع جریان |
+| MSC-ELE-1404-Q62-MOS | OTA پنج‌ترانزیستوری NMOS/PMOS با فیدبک سری-شنت | https://konkurstudy.ir/questions/eeel-0016-five-transistor-ota-with-series-shunt-re | Ib=0.4mA، VOV=0.25V، λ=0.1، مقسم 450kΩ/50kΩ و پاسخ 8 |
+| MSC-ELE-1405-Q62-MOS | تقویت‌کنندهٔ تفاضلی MOS چندشاخه با دو زوج ورودی موازی، cascode و current mirror | https://konkurstudy.ir/questions/eeel-0007-differential-amplifier-differential-gain | gmهای 20mS و 10mS، RL=10kΩ، λ=γ=0 و پاسخ Ad=300 |
+
+**تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
