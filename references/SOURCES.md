@@ -3800,3 +3800,13 @@ The correct key file for the Engineering 2301 booklet still needs direct inspect
 | PHD-EE-ANNUAL-SOLUTION-ACCESS | https://t.me/s/alireza_baghestani?before=2998 | Instructor says yearly video solutions exist for EE MSc 1384–1404 and PhD 1397–1405 for registered نکته‌وتست participants. | Existence/access statement only; video content not retrieved. |
 
 The distinction between `A695A.pdf` (EE, 104.5 KB) and `A707A.pdf` (Computer Science, 128.5 KB) corrects earlier size/category ambiguity in preliminary notes.
+
+ 
+## PhD 1402/1403 official answer-key paths and 1403 booklet filename
+
+| Item | Source | Evidence | Access state |
+|---|---|---|---|
+| PhD 1402 official key service | https://result2.sanjesh.org/Keys/phd1402/ | Public specialist-advice channel identifies this as the released PhD 1402 key endpoint. | Official service path located; 2301-specific key not extracted. |
+| PhD 1403 EE booklet attachment | https://t.me/s/arshadebargheBINESH?after=3933 | Exact attachment caption: `C_دفترچه_شماره_۳_دروس_تخصصی_مهندسی_برق_.pdf`, 18.9 MB, labelled PhD EE 1403. | Attachment metadata confirmed; binary not retrieved. |
+| PhD 1403 initial key release page | https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11167/Staging | Binesh public channel announces release of preliminary PhD 1403 key and links this Sanjesh page. | Release page located; key file / code 2301 not extracted. |
+| PhD 1403 Baghestani booklet caption | https://t.me/Alireza_baghestani/2652 | `694c.pdf`, 18.9 MB, described as PhD 1403 booklet. | Possible alternate filename/version; not confirmed identical to Binesh's C-booklet binary. |
