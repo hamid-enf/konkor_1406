@@ -3711,3 +3711,14 @@ Video timestamps in the description: MSc Q63 at 00:28; PhD Q50 at 02:11; PhD Q51
 | MSC-ELE-1403-Q59-CROSSREF | https://www.youtube.com/watch?v=VAIMzEsnPjI | Single-stage BJT amplifier; video description says overall gain is obtained from gain at a point | 00:50 | MSc cross-reference only; not counted as PhD |
 
 These three additional PhD question IDs complement Q50–Q52 from the low-frequency video. All six remain secondary IDs/topic leads until the original PDF/video content is visually inspected and the circuit data are transcribed.
+
+
+## Active electronics research — Class-A power and average resistor power cross-reference
+
+| ID | Source | Verified information | Limitation |
+|---|---|---|---|
+| MSC-ELE-1400-Q68 | https://konkurstudy.ir/questions/eeel-0053-emitter-follower-output-swing-current-so | NPN emitter follower, +12V/-12V rails, R1=10Ω, RL=100Ω, Ib=100mA, sinusoidal Vin amplitude 8V, VBE=0.7V; asks maximum Vout (published answer 5.7V) | Secondary question page; not the official Sanjesh PDF |
+| PHD-ELE-1402-Q45 | https://t.me/s/Alireza_baghestani?before=2375 | Teacher says this is the same circuit as MSc 1400 Q68 and asks average power in R1 | Doctoral original diagram/data not inspected; 97.93mW remains conditional |
+| PHD-ELE-1400-CLASS-A-TOPIC | https://t.me/s/Alireza_baghestani?before=2375 | Teacher says a Class-A power amplifier was also examined in PhD 1400 | Exact question number and circuit unknown |
+
+Independent KCL derivation for MSc 1400 Q68 gives (i_{R1}=84.545mA+72.727mAsin(omega t)) and conditional average (P_{R1}approx97.93mW) for the reported PhD 1402 variant. Full derivation and operating-region check: topics/CLASS_A_POWER_R1_1400_1402.md.
