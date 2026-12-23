@@ -3462,3 +3462,37 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | PHD-EE-1399-EXAM-HELD-AND-BOOKLETS-RELEASED-9MORDAD | برگزاری آزمون و انتشار دفترچه‌ها | [خبرنامه دانشجویان ایران، ۹ مرداد ۱۳۹۹، ساعت ۲۱:۲۴](https://iusnews.ir/fa/amp/365595/%D8%AF%D9%81%D8%AA%D8%B1%DA%86%D9%87-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C-%DB%B9%DB%B9-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF/) | به نقل از سخنگوی سازمان سنجش: آزمون دکتری ۱۳۹۹ صبح پنجشنبه ۹ مرداد برگزار و دفترچه‌های سؤال همان روز در سایت سنجش منتشر شده‌اند. | B1 برای روز/تاریخ برگزاری و انتشار دفترچه؛ گزارش هم‌زمان در روز رویداد. این منبع جای خود PDF کدرشته‌ای یا تطبیق کد/فرم را نمی‌گیرد. |
 
 **نتیجهٔ زمانی برای Blogfa:** پست [دکترا۲۰، ۲۱ تیر ۱۳۹۹](https://doktora20.blogfa.com/1399/04) پنج روز پیش از تاریخ برنامه‌ریزی‌شدهٔ قبلیِ ۲۶ تیر و دو روز پیش از اعلام تغییر تاریخ در ۲۳ تیر منتشر شده است؛ بنابراین از نظر chronology نمی‌تواند به‌تنهایی شاهدی باشد که پس از برگزاری آزمون ۹ مرداد، PDF واقعی E288 را منتشر کرده است. فایل 8upload همچنان صرفاً lead متعارض است و باید از روی باینری/جلد احراز شود.
+
+
+## H. الکترونیک ارشد برق — ۱۴۰۰ تا ۱۴۰۵
+
+| شناسه | منبع | پیوند | وضعیت/محدودیت |
+|---|---|---|---|
+| ELE-MSC-1400 | آرشیو سؤال‌های ارشد برق ۱۴۰۰ | https://konkurstudy.ir/konkurs/electrical-engineering/1400 | منبع ثانویهٔ تصویرمحور؛ ۹ سؤال آنالوگ نمایه شده |
+| ELE-MSC-1401 | آرشیو سؤال‌های ارشد برق ۱۴۰۱ | https://konkurstudy.ir/konkurs/electrical-engineering/1401 | منبع ثانویه؛ ۹ سؤال آنالوگ |
+| ELE-MSC-1402 | آرشیو سؤال‌های ارشد برق ۱۴۰۲ | https://konkurstudy.ir/konkurs/electrical-engineering/1402 | منبع ثانویه؛ برچسب Q58 نیازمند بازبینی |
+| ELE-MSC-1403 | آرشیو سؤال‌های ارشد برق ۱۴۰۳ | https://konkurstudy.ir/konkurs/electrical-engineering/1403 | منبع ثانویه؛ ۹ سؤال آنالوگ |
+| ELE-MSC-1404 | آرشیو سؤال‌های ارشد برق ۱۴۰۴ | https://konkurstudy.ir/konkurs/electrical-engineering/1404 | منبع ثانویه؛ ۹ سؤال آنالوگ |
+| ELE-MSC-1405 | آرشیو سؤال‌های ارشد برق ۱۴۰۵ | https://konkurstudy.ir/konkurs/electrical-engineering/1405 | منبع ثانویه؛ ۹ سؤال آنالوگ |
+| ELE-MSC-TAXONOMY | بانک موضوعی الکترونیک ارشد | https://konkurstudy.ir/subjects/ee-electronics | نمایهٔ ثانویه؛ توزیع گزارش‌شده: دیود ۷، MOSFET ۱۱، OpAmp ۳، فرکانس ۴، فیدبک ۶، تفاضلی/چندطبقه ۹، BJT ۱۴ |
+| ELE-MOSFET-TAXONOMY | صفحهٔ تقویت‌کننده‌های MOSFET | https://konkurstudy.ir/topics/eeel-mosfet-amplifiers | ۱۱ سؤال در نمایهٔ ثانویه؛ صورت‌ها باید با PDF اصلی کنترل شوند |
+| ELE-DIODE-TAXONOMY | صفحهٔ مدارهای دیودی | https://konkurstudy.ir/topics/eeel-diode-circuits | نمایهٔ موضوعی ثانویه |
+| ELE-OPAMP-TAXONOMY | صفحهٔ مدارهای آپ‌امپ | https://konkurstudy.ir/topics/eeel-opamp-circuits | نمایهٔ موضوعی ثانویه |
+| ELE-FEEDBACK-TAXONOMY | تقویت‌کننده‌های فیدبک‌دار | https://konkurstudy.ir/topics/eeel-feedback-amplifiers | نمایهٔ موضوعی ثانویه |
+| ELE-BJT-TAXONOMY | مدارهای BJT | https://konkurstudy.ir/topics/eeel-bjt-circuits | نمایهٔ موضوعی ثانویه |
+
+## I. الکترونیک دکتری برق — ۱۴۰۰ تا ۱۴۰۵
+
+| شناسه | منبع | پیوند | وضعیت/محدودیت |
+|---|---|---|---|
+| PHD-ELE-1400 | آرشیو دکتری برق با لینک عنوان الکترونیک | https://rezaei-borojerdi.blogfa.com/post/25 | سرنخ ثانویه؛ PDF دریافت/بررسی نشده |
+| PHD-ELE-1401 | فهرست آرشیو سؤال‌های دکتری برق ۱۳۹۶ تا ۱۴۰۴ | https://ketab-khoob.4kia.ir/info/834444 | فقط فهرست؛ فایل خام بررسی نشده |
+| PHD-ELE-1402 | اطلاعیهٔ انتشار دفترچه دکتری | https://t.me/s/moshaverebargh?before=13568 | اطلاعیه؛ PDF کد ۲۳۰۱ دریافت نشده |
+| PHD-ELE-1403 | اطلاعیهٔ انتشار دفترچه دکتری | https://t.me/s/moshaverebargh/14397 | اطلاعیه؛ PDF خام دریافت نشده |
+| PHD-ELE-1404 | پست فایل Q894A (2).pdf با حجم ۲۱٫۳ MB | https://t.me/s/nasirbargh/3530 | سرنخ فایل؛ محتوای الکترونیک بررسی نشده |
+| PHD-ELE-1405 | پست فایل مهندسی برق.pdf با حجم ۱۹٫۹ MB، کد ۲۳۰۱ | https://t.me/s/Alireza_baghestani/2930 | سرنخ فایل؛ محتوای الکترونیک بررسی نشده |
+| PHD-EE-1404-GUIDE | راهنمای ثبت‌نام دکتری ۱۴۰۴، بخش مهندسی برق | https://www.tahsilatali.ir/wp-content/uploads/2023/11/Phd1404NOTE_v1.pdf | سند راهنما؛ وجود درس الکترونیک ۱ و ۲ را نشان می‌دهد، نه تعداد سؤال |
+
+**قید:** هیچ‌یک از سرنخ‌های بالا به‌تنهایی اثبات نمی‌کند که PDF دکتری بازرسی و سؤال‌های الکترونیک آن استخراج شده‌اند. شمارش دکتری تا دریافت و بررسی PDFها UNKNOWN است.
+
+**تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
