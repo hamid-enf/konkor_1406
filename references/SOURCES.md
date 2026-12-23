@@ -3767,3 +3767,14 @@ Do not promote this batch to QUESTION-MAPPED or INDEPENDENTLY-SOLVED until the o
 | Secondary 2301 index | https://azmoonkadeh.blogfa.com/category/1 | Lists exam code 2301 as PhD EE Electronics. | Index only; linked product host inaccessible. |
 
 No PDF bytes were retrieved in this batch. Do not mark the booklet as downloaded, any page as visually inspected, or Q37/Q45 as question-mapped. The 45-question figure reported for the technical-group booklet is not an Electronics-only count.
+
+
+## MSc Electronics 1400 — instructor's solution PDF and key correction note
+
+| Source | Evidence | Access state |
+|---|---|---|
+| https://t.me/s/Alireza_baghestani?before=1740 | Public channel lists `4_5800756703691541211.pdf`, 1.8 MB, as detailed MSc EE Electronics 1400 solutions based on booklet C; the instructor explicitly says Q67 was corrected and Q69's key is wrong. | PDF located but not downloaded/inspected; post text is secondary evidence. |
+| https://t.me/s/Alireza_baghestani?before=1740 | The same channel lists the original 1400 MSc EE booklet `file.pdf`, 5.7 MB, and notes its exam date. | Booklet attachment listed, not downloaded/inspected. |
+| http://sanjesh.org/FullStory.aspx?gid=2&id=7196 | Binesh forwarded the Sanjesh release notice for the MSc 1400 booklet. | Official release notice link located; the PDF itself has not been visually inspected in this work batch. |
+
+Do not treat the teacher's brief correction notice as the actual corrected derivation; the 1.8 MB PDF still needs retrieval and visual review.
