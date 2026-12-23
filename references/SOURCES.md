@@ -3842,3 +3842,15 @@ The new IDs increase the count of publicly identified question-number leads, not
 |---|---|---|
 | https://t.me/s/Alireza_baghestani?before=2398 | Public post caption: «سوال ۲۵۳ جزوه اول الکترونیک (دکتری ۱۴۰۱)». | 253 is the exercise number in the instructor's booklet, not the original PhD exam question number. Do not add PHD-ELE-1401-Q253 to the exam bank. |
 | https://t.me/s/Alireza_baghestani?before=2375 | Public post explicitly says «سوال ۴۵ دکتری الکترونیک ۱۴۰۲» and identifies it as Class-A power amplifier, asking average power in R1. | PHD-ELE-1402-Q45; distinct from PhD 1401 Q45 low-frequency-cutoff dispute. |
+
+
+## PhD 1403 archive attachment disambiguation — post 2652
+
+The public Telegram post https://t.me/s/Alireza_baghestani/2652 lists these distinct files:
+| File | Size | Exam / subject | Use in active PhD Electronics bank |
+|---|---:|---|---|
+| `694c.pdf` | 18.9 MB | PhD 1403 specialist booklet | Primary booklet lead; binary not downloaded/inspected. |
+| `الکترونیک ارشد 1403 باغستانی melt.pdf` | 1.5 MB | MSc EE 1403 Electronics detailed answers | Not a PhD source; must not be used as PhD 1403 answer key. |
+| `madar phd 1403_baghestani_melt.pdf` | 2.5 MB | PhD 1403 Electrical Circuits detailed answers | Not an Electronics solution file. |
+
+No independent PhD 1403 Electronics answer PDF is listed in this public post window. This is a bounded observation about this archive segment, not proof that no such solution exists elsewhere. The source post's visible page text identifies the file captions; none of these binaries was downloaded in this batch.
