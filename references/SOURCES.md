@@ -3788,3 +3788,15 @@ Do not treat the teacher's brief correction notice as the actual corrected deriv
 | https://t.me/s/alireza_baghestani?before=2970 | Instructor's Q47 objection: option 1, arguing the referenced resistors carry no current so a (1/g_m) voltage-divider calculation is invalid. | Secondary instructor claim only; not a substitute for official PDF key or the question diagram. |
 
 The correct key file for the Engineering 2301 booklet still needs direct inspection before any Q47 key-crosscheck.
+
+ 
+## PhD 1403 booklet and PhD 1405 key — exact Telegram post/file audit
+
+| ID | Public post | File and verified caption | Research status |
+|---|---|---|---|
+| PHD-EE-1403-BOOKLET-694C | https://t.me/Alireza_baghestani/2652 | `694c.pdf`, 18.9 MB; caption: PhD 1403 booklet. | Attachment metadata confirmed from public archive; binary not downloaded/visually inspected. |
+| PHD-EE-1405-KEY-A695A | https://t.me/Alireza_baghestani/2941 | `A695A.pdf`, 104.5 KB; caption: preliminary key for PhD EE 1405. | Correct Engineering key file identified; binary not downloaded or key answers extracted. |
+| PHD-CS-1405-KEY-A707A | same channel archive, adjacent post | `A707A.pdf`, 128.5 KB; caption identifies Engineering/Computer Science. | Computer-science key, not the EE 2301 key. Keep separate from A695A. |
+| PHD-EE-ANNUAL-SOLUTION-ACCESS | https://t.me/s/alireza_baghestani?before=2998 | Instructor says yearly video solutions exist for EE MSc 1384–1404 and PhD 1397–1405 for registered نکته‌وتست participants. | Existence/access statement only; video content not retrieved. |
+
+The distinction between `A695A.pdf` (EE, 104.5 KB) and `A707A.pdf` (Computer Science, 128.5 KB) corrects earlier size/category ambiguity in preliminary notes.
