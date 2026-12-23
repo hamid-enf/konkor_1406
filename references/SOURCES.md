@@ -3553,3 +3553,32 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | MSC-ELE-1400-BOOKLET | دفترچهٔ ارشد برق ۱۴۰۰، file.pdf، 5.7MB و پیوند انتشار سنجش | https://t.me/s/Alireza_baghestani?before=1740 | وجود پست فایل و پیوند سنجش؛ فایل خام در این راند باز نشد |
 
 **تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
+
+
+## M. بازبینی دستگاه‌محور MOSFET و سؤال‌های BiCMOS — ارشد ۱۴۰۰ تا ۱۴۰۳
+
+| شناسه | سؤال/موضوع | پیوند | شاهد و محدودیت |
+|---|---|---|---|
+| MSC-ELE-1401-Q65-MOS | شبکهٔ دو NMOS با منابع جریان ایده‌آل؛ بهرهٔ واحد | https://konkurstudy.ir/questions/eeel-0041-ideal-current-source-bias-unity-gain-lev | شرح کامل اتصالات، دادهٔ VOV=0.2V و پاسخ منتشرشده Av=1 |
+| MSC-ELE-1401-Q67-MOS | دوطبقهٔ NMOS با فیدبک مقاومتی | https://konkurstudy.ir/questions/eeel-0043-series-shunt-feedback-two-stage-mosfet-g | gm1=1mS، gm2=10mS، مقاومت‌ها و پاسخ Av=15؛ KCL مستقل در پروندهٔ MOSFET |
+| MSC-ELE-1401-Q68-PMOS | زوج تفاضلی PMOS با مقاومت بین سورس‌ها و بار آینهٔ جریان NMOS | https://konkurstudy.ir/questions/eeel-0044-source-degenerated-differential-pair-cur | داده‌های β، λ، RS و پاسخ تقریبی 90؛ محاسبهٔ نیم‌مدار در پروندهٔ MOSFET |
+| MSC-ELE-1402-Q58-BICMOS | PMOS با بار مقاومتی، دنبال‌کنندهٔ امیتر NPN | https://konkurstudy.ir/questions/eeel-0030-bicmos-dc-bias-emitter-follower-zero-out | صورت/اتصالات و حل کامل قابل مشاهده؛ مورد BiCMOS مرزی و خارج از شمار MOS خالص |
+| MSC-ELE-1402-Q60-MOS | گیت مشترک NMOS، PMOS و ترارزیستانس | https://konkurstudy.ir/questions/eeel-0032-transresistance-gain-mos-common-gate-plu | gm1=gm2=1mS، سه R=1kΩ، پاسخ 1.5kΩ؛ مستقل با KCL بازسازی شد |
+| MSC-ELE-1402-Q63-MOS | تقویت‌کنندهٔ تفاضلی PMOS/NMOS چندشاخه و بار شناور | https://konkurstudy.ir/questions/eeel-0035-differential-gain-parallel-input-devices | داده‌های gm، RL=10kΩ و پاسخ Ad=75؛ نیم‌مدار و RL/2 |
+| MSC-ELE-1402-Q64-MOS | CS با ترانزیستور MOS دوم و بهرهٔ هدف | https://konkurstudy.ir/questions/eeel-0036-degenerated-cs-gain-with-transconductanc | RS=100Ω، R1=25Ω، RL=1kΩ، VOV=0.2V، Ib1=4mA و پاسخ Ib2=2mA |
+| MSC-ELE-1403-Q58-MOS | آینهٔ جریان با مقاومت سورس | https://konkurstudy.ir/questions/eeel-0021-current-mirror-source-degeneration | قانون مربعی، VOV1=0.25V، VOV2=0.2V و RS=25Ω |
+| MSC-ELE-1403-Q60-MOS | سورس مشترک با source degeneration و MOS بارگذار | https://konkurstudy.ir/questions/eeel-0023-common-source-with-source-degeneration-v | gm1=10mS، gm2=5mS، RS=100Ω، RL=1kΩ، پاسخ |Av|=5 |
+
+## N. منابع دکتری برق ـ الکترونیک و تفکیک دفترچهٔ مسیر از درس — ۱۴۰۰ تا ۱۴۰۴
+
+| شناسه | منبع | پیوند | شاهد/محدودیت |
+|---|---|---|---|
+| PHD-EE-1400-TRACK-BOOKLETS | آرشیو دفترچه‌های دکتری برق ۱۴۰۰ | https://rezaei-borojerdi.blogfa.com/post/25/دفترچه-سوالات-آزمون-های-دکتری-مهندسی-برق-قدرت-کنترل-الکترونیک-مخابرات-سال-1400 | پنج پیوند جدا برای دفترچه‌های تخصصی قدرت/کنترل/الکترونیک/مخابرات و عمومی؛ پیوند مستقیم الکترونیک به uupload می‌رود و در این نشست قابل بازشدن نبود |
+| PHD-EE-1400-BOOKLET-DIRECT | فایل گزارش‌شدهٔ الکترونیک.pdf | https://uupload.ir/view/rmnw_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9.pdf/ | میزبان فایل در ابزار قابل دسترسی نبود؛ وضعیت NOT-DOWNLOADED |
+| PHD-EE-1400-SPECIALTY-STRUCTURE | شرح هم‌دورهٔ ساختار آزمون کد ۲۳۰۱ | https://eternity.blogfa.com/1400/01 | ۴۵ سؤال تخصصی در دفترچهٔ ۱ از سه درس ریاضیات مهندسی، مدار ۱و۲ و الکترونیک ۱و۲ گزارش شده است؛ منبع هم‌دوره و ثانویه، نه PDF رسمی |
+| PHD-ELE-1396-1404-CATALOG | فهرست تجاری کتاب/دفترچه/پاسخ‌های الکترونیک دکتری | https://ketab-khoob.4kia.ir/info/834444/ | فهرست محصولات سال‌های ۱۳۹۶ تا ۱۴۰۴؛ منبع پولی/تجاری، هیچ فایل آن در این batch دریافت یا بررسی نشده است |
+| PHD-ELE-1401-BOOKLET-CLARIFICATION | فایل 288-f مهندسی برق - الکترونیک.pdf | https://telegram.me/s/arshadebargheBINESH?before=3556 | عنوان دفترچهٔ مسیر/گرایش الکترونیک دکتری ۱۴۰۱؛ به‌تنهایی ثابت نمی‌کند همهٔ سؤال‌های آن درس Electronics هستند |
+
+**قید ساختاری:** برای شمارش سؤال‌های خود درس الکترونیک، باید دفترچهٔ مسیر را صفحه‌به‌صفحه بررسی و سؤال‌های ریاضی/مدار/الکترونیک را جدا کرد. نام کدرشته یا فایل به‌تنهایی کافی نیست.
+
+**تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
