@@ -3741,3 +3741,15 @@ Independent KCL derivation for MSc 1400 Q68 gives (i_{R1}=84.545mA+72.727mAsin(o
 | PHD-ELE-1405-ANNUAL-SOLUTION-ACCESS | https://t.me/s/alireza_baghestani?before=2979 | Teacher says doctoral Electronics annual solutions from 1397 to 1405 are available to registered course participants | Restricted course access; no public solution content extracted |
 
 The PhD 1405 booklet itself is publicly listed by the institute as a 19.9 MB code-2301 PDF. The course-video corpus is only a retrieval lead and must not be counted as inspected questions.
+
+
+## PhD Electronics 1401 — official booklet link discovered (2026-12-23)
+
+| Record | URL | Evidence | Access status |
+|---|---|---|---|
+| PhD 1401 Electronics booklet — official Sanjesh host | https://www8.sanjesh.org/download/1401/phdq/288-f.pdf | The PhDTalent 1401 question index labels its link as the PhD Engineering Electrical Engineering–Electronics question booklet; following that link resolves to the Sanjesh host. | SOURCE-LOCATED only; PDF endpoint was inaccessible to the research browser and the binary was not downloaded or visually inspected. |
+| PhDTalent source index | https://phdtalent.ir/1645817341613/سوالات-آزمون-دکتری-1401/ | Lists a direct Sanjesh link for the Electronics specialty and states that technical-group booklets for codes 2301–2372 (except 2339) contain 45 questions / 150 minutes. This is the total technical booklet size, not the Electronics-only question count or its numbering range. | Page text inspected; aggregator, not the primary exam source. |
+| Instructor's 1401 Electronics solution PDF | https://t.me/Alireza_baghestani/1927 | Public Telegram post names `electronic phd 1401-baghestani.pdf`, 2.6 MB, as the detailed solution for PhD Electronics 1401. | File listed, not downloaded/inspected. |
+| Instructor's Q45 key objection | https://t.me/Alireza_baghestani/1936 | Public post says the initial key's option 3 ignored a zero at zero frequency in the low-cutoff calculation. | Secondary claim only; circuit, H(s), and final official key remain unverified. |
+
+Do not promote this batch to QUESTION-MAPPED or INDEPENDENTLY-SOLVED until the official PDF pages and diagram are visually inspected.
