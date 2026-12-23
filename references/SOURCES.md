@@ -3639,3 +3639,13 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | MSC-ELE-1405-Q63-MOS-LF | NMOS common-source با فیدبک shunt-shunt، ورودی و خروجی کوپلاژشده | https://konkurstudy.ir/questions/eeel-0008-low-frequency-3db-cutoff-coupling-caps | gm=20mS، Rs=100Ω، Rf=2kΩ، RL=2kΩ، C1=C2=2µF، پاسخ منتشرشده 2.5 krad/s؛ تابع انتقال دقیق با KCL بازسازی شد |
 
 **تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۳.
+
+
+## T. بازبینی نهایی تابع انتقال دو سؤال پاسخ فرکانسی MOSFET
+
+| شناسه | منبع | پیوند | شاهد/محدودیت |
+|---|---|---|---|
+| MSC-ELE-1404-Q61-MOS-LF-EXACT | سؤال ۶۱ ارشد برق ۱۴۰۴ | https://konkurstudy.ir/questions/eeel-0015-low-frequency-cutoff-short-circuit-time- | کاسکود دوطبقهٔ NMOS؛ پاسخ منتشرشده 110 rad/s. تابع انتقال بازسازی‌شده: \(H(s)=-100s^2(s+10)/((s+110)(2s+1)(2s+25))\)، \(\omega_L=110.51\,rad/s\). |
+| MSC-ELE-1405-Q63-MOS-LF-EXACT | سؤال ۶۳ ارشد برق ۱۴۰۵ | https://konkurstudy.ir/questions/eeel-0008-low-frequency-3db-cutoff-coupling-caps | NMOS common-source با فیدبک شنت–شنت؛ تابع انتقال \(H(s)=-1.56e-5s^2/(1.62e-6s^2+0.0044s+1)\)، \(\omega_L=2490.74\,rad/s\)، پاسخ منتشرشده 2.5 krad/s. |
+
+**تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۳.
