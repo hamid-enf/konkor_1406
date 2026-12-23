@@ -3823,3 +3823,14 @@ The distinction between `A695A.pdf` (EE, 104.5 KB) and `A707A.pdf` (Computer Sci
 | Item | Source | Evidence | Retrieval state |
 |---|---|---|---|
 | Electronics PhD 1400 solution | https://t.me/s/Alireza_baghestani?after=1658 | Attachment `phd 99 haleh elec melt.pdf`, 2.2 MB, explicitly labelled detailed solutions for PhD Electronics 1400 (Esfand 99). | Attachment metadata confirmed; binary not downloaded/inspected. |
+
+
+## PhD Electronics 1403 and 1404 — additional public solution-video IDs
+
+| Year | Question | Public post | Direct video | Verified from public page | Status |
+|---|---:|---|---|---|---|
+| 1403 | Q41 | https://t.me/s/Hamed_Shirinabadi?before=1571 | https://www.aparat.com/v/ybqve4d | Post labels it «حل تست شماره ۴۱» under `#کنکور_دکتری_۱۴۰۳_الکترونیک`. | SECONDARY-QUESTION-ID + SOLUTION-VIDEO-LEAD; video not visually inspected. |
+| 1403 | Q44 | https://t.me/s/Hamed_Shirinabadi?before=1571 | https://www.aparat.com/v/ttsh12k | Post labels it «حل تست شماره ۴۴» under `#کنکور_دکتری_۱۴۰۳_الکترونیک`; Q44 was already in the six-ID cluster. | SECONDARY-QUESTION-ID + SOLUTION-VIDEO-LEAD; video not visually inspected. |
+| 1404 | Q38 | https://telegram.me/s/Hamed_Shirinabadi?before=1615 | https://www.aparat.com/v/kqb614u | Telegram post labels it `#کنکور_دکتری_۱۴۰۴_الکترونیک`, solution test 38. Aparat page title is «تست شماره 38 درس الکترونیک آزمون دکتری برق سال 1404». | SECONDARY-QUESTION-ID + SOLUTION-VIDEO-LEAD; video page exposes title/category, not circuit/question contents. |
+
+The new IDs increase the count of publicly identified question-number leads, not the number of question-mapped or independently solved PhD questions.
