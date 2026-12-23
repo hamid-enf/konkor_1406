@@ -3778,3 +3778,13 @@ No PDF bytes were retrieved in this batch. Do not mark the booklet as downloaded
 | http://sanjesh.org/FullStory.aspx?gid=2&id=7196 | Binesh forwarded the Sanjesh release notice for the MSc 1400 booklet. | Official release notice link located; the PDF itself has not been visually inspected in this work batch. |
 
 Do not treat the teacher's brief correction notice as the actual corrected derivation; the 1.8 MB PDF still needs retrieval and visual review.
+
+
+## PhD Electronics 1405 — official preliminary key lead
+
+| Source | Evidence | Access state |
+|---|---|---|
+| https://t.me/s/Alireza_baghestani?before=2951 | Public channel lists `A695A.pdf`, 128.5 KB, as the preliminary key for PhD 1405; a distinct `A707A.pdf` is listed for Engineering/Computer Science. | Key PDF identified; not downloaded or checked for form/code 2301. |
+| https://t.me/s/alireza_baghestani?before=2970 | Instructor's Q47 objection: option 1, arguing the referenced resistors carry no current so a (1/g_m) voltage-divider calculation is invalid. | Secondary instructor claim only; not a substitute for official PDF key or the question diagram. |
+
+The correct key file for the Engineering 2301 booklet still needs direct inspection before any Q47 key-crosscheck.
