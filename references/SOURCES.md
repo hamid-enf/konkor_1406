@@ -3660,3 +3660,16 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | MSC-ELE-1400-VIDEO-ZIP-116MB | Elec 1400_ baghestani.zip، کانال علیرضا باغستانی | https://t.me/s/alireza_baghestani?before=2028 | حجم ۱۱۶٫۵MB؛ حل تصویری **ارشد** الکترونیک ۱۴۰۰، بر اساس دفترچه C؛ خارج از corpus دکتری |
 
 **تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۳.
+
+
+## Active electronics research update — Doctoral 1402 (2026-12-23)
+
+| ID | Source | Link | Verified information | Limitation |
+|---|---|---|---|---|
+| PHD-ELE-1402-Q35 | Hamed Shirinabadi Telegram channel | https://t.me/s/Hamed_Shirinabadi?before=1503 | Explicitly labelled doctoral Electronics 1402 Q35; solution video listed, runtime 2:55 | Full question image/content unavailable on public page; not yet mapped from original booklet |
+| PHD-ELE-1402-Q38 | Hamed Shirinabadi Telegram channel | https://t.me/s/Hamed_Shirinabadi?before=1503 | Explicitly labelled doctoral Electronics 1402 Q38; solution video listed, runtime 6:13 | Full question image/content unavailable on public page; not yet mapped from original booklet |
+| PHD-ELE-1402-Q43 | Hamed Shirinabadi Telegram channel | https://t.me/s/Hamed_Shirinabadi?before=1503 | Explicitly labelled doctoral Electronics 1402 Q43; solution video listed, runtime 4:04 | Full question image/content unavailable on public page; not yet mapped from original booklet |
+| PHD-ELE-1402-Q45 | Alireza Baghestani Telegram channel | https://t.me/s/Alireza_baghestani?before=2375 | Explicitly labelled doctoral Electronics 1402 Q45; topic described as Class-A power amplifier and average power in R1; teacher reports similarity to MSc EE 1400 Q68 | Similarity and transferred numerical result remain conditional until the doctoral booklet diagram/data are checked |
+| PHD-EE-1402-BOOKLET-RELEASE | Sanjesh release notice mirrored by Moshavere Bargh | https://old.sanjesh.org/fullstory.aspx?gid=2&id=8287 | Confirms release of the 1402 PhD examination booklet | PDF itself has not yet been downloaded/visually inspected in this work batch |
+
+The four question IDs above are secondary evidence only. Do not count them as fully extracted questions or infer the total Electronics question count from them.
