@@ -3722,3 +3722,22 @@ These three additional PhD question IDs complement Q50–Q52 from the low-freque
 | PHD-ELE-1400-CLASS-A-TOPIC | https://t.me/s/Alireza_baghestani?before=2375 | Teacher says a Class-A power amplifier was also examined in PhD 1400 | Exact question number and circuit unknown |
 
 Independent KCL derivation for MSc 1400 Q68 gives (i_{R1}=84.545mA+72.727mAsin(omega t)) and conditional average (P_{R1}approx97.93mW) for the reported PhD 1402 variant. Full derivation and operating-region check: topics/CLASS_A_POWER_R1_1400_1402.md.
+
+
+## Active electronics research — additional doctoral sources and question leads (2026-12-23)
+
+| ID | Source | Verified information | Limitation |
+|---|---|---|---|
+| PHD-ELE-1400-BOOKLET-LEAD | https://rezaei-borojerdi.blogfa.com/post/25 | Dedicated link titled PhD EE Electronics 1400 booklet; UUpload file name indicates electronics.pdf | UUpload link failed to open; booklet not downloaded/inspected |
+| PHD-ELE-1400-SOLUTION-VIDEO | https://t.me/Alireza_baghestani/1867 | Full visual solution for doctoral Electronics I & II 1400 is listed; runtime 1:35:17 | Channel describes annual solution videos as registrant access; media not retrieved/inspected |
+| PHD-ELE-1401-BOOKLET-288F | https://t.me/arshadebargheBINESH/3547 | 288-f مهندسی برق - الکترونیک.pdf, 1.8 MB, explicitly labelled PhD 1401 Electronics track | Secondary institute mirror; binary not downloaded/inspected |
+| PHD-ELE-1401-SOLUTION-PDF | https://t.me/Alireza_baghestani/1927 | electronic phd 1401-baghestani.pdf, 2.6 MB, described as detailed solution for PhD Electronics 1401 | PDF not downloaded/inspected |
+| PHD-ELE-1401-Q37 | https://t.me/s/alireza_baghestani?after=1922 | Teacher reports strong similarity to an authored guide question | Exact topic and question image unavailable in public text |
+| PHD-ELE-1401-Q45 | https://t.me/Alireza_baghestani/1936 | Teacher disputes initial key option 3, stating low-frequency cutoff calculation ignored a zero at zero frequency | Circuit and H(s) not seen; teacher analysis not verified against final key |
+| PHD-ELE-1405-BOOKLET-2301 | https://t.me/s/Alireza_baghestani?before=2951 | مهندسی برق.pdf, 19.9 MB, specialist booklet code 2301 | Binary not downloaded/inspected |
+| PHD-ELE-1405-Q42 | https://t.me/Alireza_baghestani/2955 | Teacher says draw transistor equivalent and calculate output resistance; reported answer option 1 | Original circuit and derivation not inspected |
+| PHD-ELE-1405-Q47 | https://t.me/s/alireza_baghestani?before=2970 | Teacher says option 1; objects to voltage division across 1/gm because the referenced resistors carry no current | Original circuit and independent solution not inspected |
+| PHD-ELE-1405-Q47-OBJECTION-SOLUTION | https://t.me/Alireza_baghestani/2961 | A cleaner written solution for the Q47 key objection was posted | Image not visually inspected in this work batch |
+| PHD-ELE-1405-ANNUAL-SOLUTION-ACCESS | https://t.me/s/alireza_baghestani?before=2979 | Teacher says doctoral Electronics annual solutions from 1397 to 1405 are available to registered course participants | Restricted course access; no public solution content extracted |
+
+The PhD 1405 booklet itself is publicly listed by the institute as a 19.9 MB code-2301 PDF. The course-video corpus is only a retrieval lead and must not be counted as inspected questions.
