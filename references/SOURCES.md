@@ -3854,3 +3854,10 @@ The public Telegram post https://t.me/s/Alireza_baghestani/2652 lists these dist
 | `madar phd 1403_baghestani_melt.pdf` | 2.5 MB | PhD 1403 Electrical Circuits detailed answers | Not an Electronics solution file. |
 
 No independent PhD 1403 Electronics answer PDF is listed in this public post window. This is a bounded observation about this archive segment, not proof that no such solution exists elsewhere. The source post's visible page text identifies the file captions; none of these binaries was downloaded in this batch.
+
+
+## Source scope boundary — KonkurStudy
+
+| Source | Explicit scope statement | Research use |
+|---|---|---|
+| https://konkurstudy.ir/about | The site's own About page describes KonkurStudy as an M.Sc. entrance-exam question bank and lists M.Sc. رشته/code collections. | Use for the M.Sc EE 1400–1405 question-page corpus; do not treat it as a PhD question archive. |
