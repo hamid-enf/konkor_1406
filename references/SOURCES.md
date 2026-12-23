@@ -3629,3 +3629,13 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | PHD-ELE-1400-CLASS-A-TOPIC | کانال علیرضا باغستانی | https://t.me/s/Alireza_baghestani?before=2375 | مدرس می‌گوید تقویت‌کنندهٔ توان کلاس A در دکتری ۱۴۰۰ و ارشد ۱۴۰۰ نیز مطرح شده است؛ شمارهٔ دکتری ۱۴۰۰ از متن قابل استخراج نیست. |
 
 **تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
+
+
+## T. سؤال‌های MOSFET پنهان در پاسخ فرکانسی — ارشد ۱۴۰۴/۶۱ و ۱۴۰۵/۶۳
+
+| شناسه | سؤال/موضوع | پیوند | شاهد/محدودیت |
+|---|---|---|---|
+| MSC-ELE-1404-Q61-MOS-LF | کاسکود دوطبقهٔ NMOS، چهار خازن کوپلاژ/بای‌پس و تعیین فرکانس قطع پایین | https://konkurstudy.ir/questions/eeel-0015-low-frequency-cutoff-short-circuit-time- | شرح منبع: gm=10mS، Rsig=20kΩ، C1=2µF، Rs=1kΩ، C2=100µF، C3=1µF، C4=100µF، تقسیم‌کننده‌های گیت و RD=RL=10kΩ؛ پاسخ رسمی منتشرشدهٔ سایت گزینهٔ 110 rad/s؛ بازسازی SCTC در فایل MOSFET |
+| MSC-ELE-1405-Q63-MOS-LF | NMOS common-source با فیدبک shunt-shunt، ورودی و خروجی کوپلاژشده | https://konkurstudy.ir/questions/eeel-0008-low-frequency-3db-cutoff-coupling-caps | gm=20mS، Rs=100Ω، Rf=2kΩ، RL=2kΩ، C1=C2=2µF، پاسخ منتشرشده 2.5 krad/s؛ تابع انتقال دقیق با KCL بازسازی شد |
+
+**تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۳.

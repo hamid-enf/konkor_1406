@@ -42,7 +42,7 @@
 
 - [فهرست ۵۴ سؤال الکترونیک آنالوگ ارشد برق](question_bank/MSC_EE_1400_1405_INDEX.md)
 - [وضعیت منابع سؤال‌های دکتری برق](question_bank/PHD_EE_1400_1405_SOURCE_STATUS.md)
-- [تحلیل ۱۷ سؤال خالص MOSFET و یک مورد BiCMOS مرزی در سال‌های ۱۴۰۰ تا ۱۴۰۵](topics/MOSFET_EXAM_QUESTIONS_1400_1405.md)
+- [تحلیل ۱۹ سؤال خالص MOSFET و یک مورد BiCMOS مرزی در سال‌های ۱۴۰۰ تا ۱۴۰۵](topics/MOSFET_EXAM_QUESTIONS_1400_1405.md)
 - [تحلیل سؤال‌های الکترونیک ارشد ۱۴۰۰، سؤال‌های ۶۱ تا ۶۹](topics/MSC_EE_1400_QUESTION_ANALYSIS.md)
 - [سرنخ تکنیک‌های دکتری الکترونیک](topics/PHD_EE_1401_1405_TECHNIQUE_LEADS.md)
 
