@@ -3810,3 +3810,16 @@ The distinction between `A695A.pdf` (EE, 104.5 KB) and `A707A.pdf` (Computer Sci
 | PhD 1403 EE booklet attachment | https://t.me/s/arshadebargheBINESH?after=3933 | Exact attachment caption: `C_دفترچه_شماره_۳_دروس_تخصصی_مهندسی_برق_.pdf`, 18.9 MB, labelled PhD EE 1403. | Attachment metadata confirmed; binary not retrieved. |
 | PhD 1403 initial key release page | https://www.sanjesh.org/fa-IR/sanjesh/4936/news/view/14591/11167/Staging | Binesh public channel announces release of preliminary PhD 1403 key and links this Sanjesh page. | Release page located; key file / code 2301 not extracted. |
 | PhD 1403 Baghestani booklet caption | https://t.me/Alireza_baghestani/2652 | `694c.pdf`, 18.9 MB, described as PhD 1403 booklet. | Possible alternate filename/version; not confirmed identical to Binesh's C-booklet binary. |
+
+ 
+## PhD 1403 — additional solution-video leads Q41 and Q44
+
+| Question | Public post/source | Public caption | Retrieval state |
+|---|---|---|---|
+| Q41 | https://t.me/s/Hamed_Shirinabadi?before=1571 | `#کنکور_دکتری_۱۴۰۳_الکترونیک`, solution test 41, Aparat URL https://www.aparat.com/v/ybqve4d | Question ID / solution-video lead only; Aparat page unavailable to browser. |
+| Q44 | same source | `#کنکور_دکتری_۱۴۰۳_الکترونیک`, solution test 44, Aparat URL https://www.aparat.com/v/ttsh12k | Already listed in the six-ID cluster; exact post gives direct Aparat link, but media not inspected. |
+
+## PhD 1400 — exact instructor solution attachment
+| Item | Source | Evidence | Retrieval state |
+|---|---|---|---|
+| Electronics PhD 1400 solution | https://t.me/s/Alireza_baghestani?after=1658 | Attachment `phd 99 haleh elec melt.pdf`, 2.2 MB, explicitly labelled detailed solutions for PhD Electronics 1400 (Esfand 99). | Attachment metadata confirmed; binary not downloaded/inspected. |
