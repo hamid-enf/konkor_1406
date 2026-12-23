@@ -370,3 +370,12 @@ P_{R_1}=10left((0.084545)^2+rac{(0.072727)^2}{2}ight)approx97.93mW
 - لینک‌های پیوست تلگرام از نمای عمومی به صفحهٔ ویو در تلگرام هدایت شدند و باینری به دست نیامد.
 - وضعیت هر چهار قلم: BOOKLET = SOURCE-LOCATED / NOT-DOWNLOADED؛ TEACHER-SOLUTION = SOURCE-LOCATED / NOT-DOWNLOADED؛ OFFICIAL-KEY = SOURCE-LOCATED / NOT-EXTRACTED؛ COMPILED-PDF = SOURCE-LOCATED / PASSWORD-INDICATED / NOT-DOWNLOADED.
 - تا بارگیری و بررسی بصری خود PDF، هیچ سؤال در این Batch به QUESTION-MAPPED یا INDEPENDENTLY-SOLVED ارتقا نمی‌یابد.
+
+
+## تکمیل ممیزی مسیر کلید رسمی دکتری ۱۴۰۵ — 2026-12-23
+
+- در کانال عمومی مدرس، فایل `A695A.pdf` با حجم ۱۲۸٫۵ KB با عنوان «پاسخنامه کلیدی سوالات کنکور دکتری سراسری و آزاد ۱۴۰۵» فهرست شده است.
+- یک پست جداگانه فایل `A707A.pdf` را برای کلید دکتری مهندسی/علوم کامپیوتر معرفی می‌کند؛ بنابراین نباید آن را با کلید مهندسی برق یکی گرفت.
+- منبع عمومی کلید برق: https://t.me/s/Alireza_baghestani?before=2951
+- Q47: مدرس گزینهٔ ۱ را درست می‌داند و به بی‌جریان‌بودن مقاومت‌های مورد اشاره و نادرستی تقسیم ولتاژ بین (1/g_m) اعتراض می‌کند.
+- وضعیت فایل کلید برق: KEY-PDF-LOCATED / NOT-DOWNLOADED / NOT-CROSSCHECKED. گزینهٔ مدرس، کلید رسمی نیست؛ باید فایل `A695A.pdf` دریافت و فرم/کدرشتهٔ درست در آن تأیید شود.
