@@ -3533,3 +3533,23 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | PHD-ELE-1397-1405-VIDEO-ACCESS | کانال علیرضا باغستانی | https://t.me/s/Alireza_baghestani?before=2998 | اعلام دسترسی حل تصویری الکترونیک دکتری از ۱۳۹۷ تا ۱۴۰۵ در دورهٔ نکته‌وتست | دسترسی عضویتی/ثبت‌نامی؛ محتوای ویدئو عمومی نیست |
 
 **تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
+
+
+## L. سؤال‌های ارشد الکترونیک برق ۱۴۰۰ — صورت/شرح فنی سؤال‌به‌سؤال
+
+| شناسه | منبع | پیوند | شاهد/محدودیت |
+|---|---|---|---|
+| MSC-ELE-1400-SECTION | فهرست تصویرمحور ارشد برق ۱۴۰۰ | https://konkurstudy.ir/konkurs/electrical-engineering/1400 | بلوک ترکیبی Q61–Q75؛ Q61–Q69 آنالوگ و Q70–Q75 دیجیتال |
+| MSC-ELE-1400-Q61 | پل تمام‌موج و صافی خازنی | https://konkurstudy.ir/questions/eeel-0046-bridge-rectifier-capacitor-filter-averag | داده، گزینه و حل تقریبی/کنترل دقیق مشاهده شد |
+| MSC-ELE-1400-Q62 | آینهٔ جریان BJT و مقاومت بیس | https://konkurstudy.ir/questions/eeel-0047-bjt-current-mirror-base-resistor-beta-co | نسبت سطح، جریان پایه، ΔVBE و RB در شرح صفحه |
+| MSC-ELE-1400-Q63 | ترانس‌مقاومت BJT با فیدبک | https://konkurstudy.ir/questions/eeel-0048-bjt-shunt-shunt-feedback-transresistance | حل گره‌ای و بهرهٔ حلقهٔ بزرگ؛ 24.5Ω |
+| MSC-ELE-1400-Q64 | تقویت‌کنندهٔ سه‌ترانزیستوری BJT | https://konkurstudy.ir/questions/eeel-0049-bjt-three-transistor-small-signal-gain-f | توپولوژی/پارامترها و پاسخ ثانویه −4؛ جزئیات کامل حل محدود است |
+| MSC-ELE-1400-Q65 | مقاومت ورودی دارلینگتون | https://konkurstudy.ir/questions/eeel-0050-darlington-input-resistance-emitter-dege | گزینهٔ صحیح و رابطهٔ بازتاب امپدانس دیده شد |
+| MSC-ELE-1400-Q66 | تقویت‌کنندهٔ تفاضلی MOS با زوج ضربدری | https://konkurstudy.ir/questions/eeel-0051-cross-coupled-negative-resistance-source | توپولوژی، gmها و گزینه؛ تحلیل نیم‌مدار در پروندهٔ MOSFET |
+| MSC-ELE-1400-Q67 | تقویت‌کنندهٔ تفاضلی BJT با فیدبک | https://konkurstudy.ir/questions/eeel-0052-discrete-opamp-inverting-output-stage-cu | پاسخ ثانویه −2V؛ پست مدرس از تصحیح سؤال خبر می‌دهد، جزئیات اصلاح روشن نیست |
+| MSC-ELE-1400-Q68 | امیتر فالوور و سوئینگ | https://konkurstudy.ir/questions/eeel-0053-emitter-follower-output-swing-current-so | داده‌ها، پاسخ 5.7V و تحلیل مستقل با KCL |
+| MSC-ELE-1400-Q69 | زنر و آپ‌امپ، line regulation | https://konkurstudy.ir/questions/eeel-0054-zener-reference-line-regulation-noninver | اختلاف پاسخ 1% در صفحه، محاسبهٔ مستقل نزدیک 1.98% و اعتراض مدرس؛ DISPUTED |
+| MSC-ELE-1400-ANSWER-TEACHER | پاسخ تشریحی ارشد الکترونیک ۱۴۰۰، فایل 1.8MB بر اساس دفترچه C | https://t.me/s/Alireza_baghestani?before=1740 | مدرس از اصلاح Q67 و نادرست بودن کلید Q69 خبر می‌دهد؛ فایل در این نوبت دانلود/بازبینی نشد |
+| MSC-ELE-1400-BOOKLET | دفترچهٔ ارشد برق ۱۴۰۰، file.pdf، 5.7MB و پیوند انتشار سنجش | https://t.me/s/Alireza_baghestani?before=1740 | وجود پست فایل و پیوند سنجش؛ فایل خام در این راند باز نشد |
+
+**تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
