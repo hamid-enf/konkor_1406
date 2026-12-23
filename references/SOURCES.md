@@ -3834,3 +3834,11 @@ The distinction between `A695A.pdf` (EE, 104.5 KB) and `A707A.pdf` (Computer Sci
 | 1404 | Q38 | https://telegram.me/s/Hamed_Shirinabadi?before=1615 | https://www.aparat.com/v/kqb614u | Telegram post labels it `#کنکور_دکتری_۱۴۰۴_الکترونیک`, solution test 38. Aparat page title is «تست شماره 38 درس الکترونیک آزمون دکتری برق سال 1404». | SECONDARY-QUESTION-ID + SOLUTION-VIDEO-LEAD; video page exposes title/category, not circuit/question contents. |
 
 The new IDs increase the count of publicly identified question-number leads, not the number of question-mapped or independently solved PhD questions.
+
+
+## PhD 1401 — clarification: tutorial test 253 is not exam question Q253
+
+| Source | Evidence | Classification |
+|---|---|---|
+| https://t.me/s/Alireza_baghestani?before=2398 | Public post caption: «سوال ۲۵۳ جزوه اول الکترونیک (دکتری ۱۴۰۱)». | 253 is the exercise number in the instructor's booklet, not the original PhD exam question number. Do not add PHD-ELE-1401-Q253 to the exam bank. |
+| https://t.me/s/Alireza_baghestani?before=2375 | Public post explicitly says «سوال ۴۵ دکتری الکترونیک ۱۴۰۲» and identifies it as Class-A power amplifier, asking average power in R1. | PHD-ELE-1402-Q45; distinct from PhD 1401 Q45 low-frequency-cutoff dispute. |
