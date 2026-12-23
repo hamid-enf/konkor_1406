@@ -46,9 +46,9 @@
 | ۱۴۰۰ | https://phdtest.ir/wp-content/uploads/soalat/1400/2301.pdf ✅ روی صفحهٔ سالانه تأیید شد؛ کلید: https://phdtest.ir/wp-content/uploads/soalat/1400/2301.jpg | لینک تأییدشده؛ استخراج متن انجام نشده |
 | ۱۴۰۱ | https://phdtest.ir/wp-content/uploads/soalat/1401/2301.pdf ✅ وجود فایل تست شد (روز 2026-12-23؛ PDF اسکن تصویری، فقط واترمارک) | لینک تأییدشده؛ استخراج متن ممکن نیست |
 | ۱۴۰۲ | https://phdtest.ir/wp-content/uploads/soalat/1402/2301.pdf ✅ روی صفحهٔ سالانه تأیید شد؛ کلید: https://phdtest.ir/wp-content/uploads/soalat/1402/2301.jpg | لینک تأییدشده |
-| ۱۴۰۳ | https://phdtest.ir/wp-content/uploads/2023/12/دفترچه-سوالات-کنکور-دکتری-1403-مهندسی-برق-کد-2301-پی-اچ-دی-تست.pdf ✅؛ کلید: https://phdtest.ir/wp-content/uploads/soalat/1403/2301.jpg — ⚠️ در سند قبلی فایل `694c.pdf` (۱۸٫۹MB) ثبت شده؛ کد دفترچه (۲۳۰۱ در برابر ۶۹۴) باید روی جلد دفترچهٔ دریافتی حل شود | لینک تأییدشده؛ استخراج متن انجام نشده |
-| ۱۴۰۴ | https://phdtest.ir/wp-content/uploads/soalat/1404/2301.pdf ✅ روی صفحهٔ سالانه تأیید شد؛ کلید: https://phdtest.ir/wp-content/uploads/soalat/1404/2301.jpg | لینک تأییدشده؛ ⚠️ PDF اسکن تصویری است — `fetch_page` فقط واترمارک داد، متن قابل استخراج نیست |
-| ۱۴۰۵ | http://phdtest.ir/wp-content/uploads/soalat/1405/2301.pdf ✅ روی صفحهٔ سالانه تأیید شد؛ کلید: https://phdtest.ir/wp-content/uploads/soalat/1405/2301.jpg | لینک تأییدشده |
+| ۱۴۰۳ | دفترچه در ریشهٔ ریپو (آپلود کاربر): `دفترچه-سوالات-کنکور-دکتری-1403-مهندسی-برق-کد-2301-پی-اچ-دی-تست.pdf` (سربرگ 694C، ۲۸ص)؛ کلید در ریشهٔ ریپو: `د1403.jpg` (PhDTest، کد ۲۳۰۱) — لینک قبلی: https://phdtest.ir/wp-content/uploads/soalat/1403/2301.jpg | استخراج تصویری بلوک الکترونیک Q36–Q55 انجام شد (PRIMARY-IMAGE-VERIFIED) — `PHD_EE_1403_EXTRACTED.md` |
+| ۱۴۰۴ | دفترچه در ریشهٔ ریپو (آپلود کاربر): `د14044.pdf` (سربرگ 894A، ۳۲ص)؛ کلید در ریشهٔ ریپو: `د1404.jpg` — لینک قبلی: https://phdtest.ir/wp-content/uploads/soalat/1404/2301.pdf | استخراج تصویری بلوک الکترونیک Q36–Q55 انجام شد (PRIMARY-IMAGE-VERIFIED) — `PHD_EE_1404_EXTRACTED.md` |
+| ۱۴۰۵ | دفترچه در ریشهٔ ریپو (آپلود کاربر): `د14055.pdf` (سربرگ 695A، ۲۸ص)؛ کلید در ریشهٔ ریپو: `د1405.jpg` — لینک قبلی: http://phdtest.ir/wp-content/uploads/soalat/1405/2301.pdf | استخراج تصویری بلوک الکترونیک Q36–Q55 انجام شد (PRIMARY-IMAGE-VERIFIED) — `PHD_EE_1405_EXTRACTED.md`؛ Q47 اختلافی (DISPUTED) |
 
 ایندکس کلی phdtest: https://phdtest.ir/دانلود-رایگان-سوالات-تست-آزمون-دکتری-91-92-93/
 
