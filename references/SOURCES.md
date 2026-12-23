@@ -3593,3 +3593,12 @@ PDF تحلیل MTaghavi یک‌جا «۹ تست از ۱۴ تست» می‌نوی
 | MSC-ELE-1405-Q62-MOS | تقویت‌کنندهٔ تفاضلی MOS چندشاخه با دو زوج ورودی موازی، cascode و current mirror | https://konkurstudy.ir/questions/eeel-0007-differential-amplifier-differential-gain | gmهای 20mS و 10mS، RL=10kΩ، λ=γ=0 و پاسخ Ad=300 |
 
 **تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
+
+
+## P. تحلیل سؤال MOSFET ارشد ۱۴۰۵/۶۱
+
+| شناسه | منبع | پیوند | شاهد/محدودیت |
+|---|---|---|---|
+| MSC-ELE-1405-Q61-MOS | سؤال ۶۱ ارشد برق ۱۴۰۵ | https://konkurstudy.ir/questions/eeel-0006-common-source-diode-connected-load-gain | داده‌های \(g_{m1}=5mS\)، \(g_{m2}=9mS\)، \(g_{m3}=g_{m4}=10mS\)، \(R_L=1kΩ\)، پاسخ منتشرشده ۰٫۵؛ تحلیل از مدل سه‌بخشی بازسازی شد. شرح متنی عمومی تصویر کامل را نشان نمی‌دهد؛ اتصال M2 باید روی تصویر اصل کنترل شود. |
+
+**تاریخ دسترسی:** ۱۴۰۵/۱۰/۰۲.
