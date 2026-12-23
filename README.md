@@ -8,7 +8,7 @@
 - [وضعیت و دستورالعمل استخراج برای ادامه در چت بعدی](docs/MOSFET_PDF_EXTRACTION_STATUS.md)
 - [راهنمای عامل‌های ادامهٔ پروژه](AGENTS.md)
 
-**محدودیت ثبت‌شده در 2026-12-23:** فایل و Blob SHA آن در GitHub تأیید شده، اما PDF در محیط پردازش فعلی به فایل محلی قابل رندر تبدیل نشد. بنابراین تعداد صفحه/سؤال هنوز UNKNOWN و تعداد سؤال‌های استخراج‌شدهٔ تأییدشده صفر است. هیچ‌گونه جست‌وجوی منبع بیرونی برای این مأموریت مجاز نیست.
+**وضعیت ثبت‌شده در 2026-12-23:** استخراج کامل بخش MOSFET فایل ۱۲۲ صفحه‌ای (صفحات چاپی ۲ تا ۱۱۳، سؤال‌های ۱ تا ۱۰۰) انجام شده است. دسته‌ها: [۰۱](subjects/electronics/topics/MOSFET_PDF_BATCH01_DC_REGION.md) (ناحیهٔ کاری DC)، [۰۲](subjects/electronics/topics/MOSFET_PDF_BATCH02_DC_STACKS_MIRRORS.md) (پشته و آینه)، [۰۳](subjects/electronics/topics/MOSFET_PDF_BATCH03_MIRRORS_MEQUIV_CAP.md) (آینهٔ پیشرفته و Meq)، [۰۴](subjects/electronics/topics/MOSFET_PDF_BATCH04_BODY_JFET_AC_BEGIN.md) (بدنه، JFET و شروع AC)، [۰۵](subjects/electronics/topics/MOSFET_PDF_BATCH05_AC_ADVANCED.md) (AC پیشرفته، روش μ و gain boosting). قدم بعدی: تطبیق با بانک ۱۴۰۰–۱۴۰۵ قبلی و استخراج الگوهای طراح، سپس تدریس فرمول‌محور. از چاپی ۱۱۵ به بعد BJT است و خارج از محدودهٔ این استخراج MOSFET بود.
 
 ## وضعیت پژوهش‌های پیشین
 
