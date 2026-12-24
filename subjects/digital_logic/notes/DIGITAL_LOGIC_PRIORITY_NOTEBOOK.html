@@ -263,14 +263,14 @@
       <div class="formula"><span class="lbl">ساخت هر گیت با NAND تنها:</span>
         NOT: A′ = NAND(A,A) &nbsp;|&nbsp; AND: (AB)′′ &nbsp;|&nbsp; OR: A+B = (Ā·B̄)′</div>
       <ul>
-        <li><b><span class="m">NAND-only</span> برای <span class="m">SOP</span>:</b> هر حاصل‌ضرب را با <span class="m">NAND</span> بساز (متممِ جمله)، بعد بین جمله‌ها باز <span class="m">NAND</span> بگذار (دمورگان: جمعِ جمله‌ها = <span class="m">NAND</span> متممِ جمله‌ها). اینترترها را با <span class="m">NAND</span> دوورودیِ مقید به هم بساز.</li>
+        <li><b><span class="m">NAND-only</span> برای <span class="m">SOP</span>:</b> هر حاصل‌ضرب را با <span class="m">NAND</span> بساز (متممِ جمله)، بعد بین جمله‌ها باز <span class="m">NAND</span> بگذار (دمورگان: جمعِ جمله‌ها = <span class="m">NAND</span> متممِ جمله‌ها). اینورترها را با <span class="m">NAND</span> دوورودیِ مقید به هم بساز.</li>
         <li><b><span class="m">NOR-only</span> برای <span class="m">POS</span>:</b> تصویرِ دوگانِ بالا؛ هر جمع را با <span class="m">NOR</span> بساز و بین جمع‌ها <span class="m">NOR</span> بگذار.</li>
         <li><b>هل‌دادن حباب:</b> <span class="m">AND</span> با حباب روی خروجی + حباب روی ورودی‌ها = <span class="m">OR</span>. در سؤال‌های «پیاده‌سازی کمینه با <span class="m">NOT/NAND2/NAND3</span>» شمارش گیت و تأخیر هر دو از همین تبدیل درمی‌آید (نگاه کن به سؤال ۱۴۰۳).</li>
       </ul>
       <div class="ok"><b>مثال پیاده‌سازی <span class="m">NAND-only</span>:</b> تابع <span class="m">F=AB+C</span> با سه گیت <span class="m">NAND2</span>: یکی <span class="m">(AB)′</span> می‌سازد، یکی با مقیدکردن هر دو ورودی به <span class="m">C</span> مقدار <span class="m">C̄</span> می‌دهد، و سومی <span class="m">NAND</span>یِ همین دو است یعنی <span class="m">((AB)′·C̄)′ = AB+C</span>. قاعدهٔ کلی: برای <span class="m">SOP</span> هر حاصل‌ضرب با یک <span class="m">NAND</span> (خروجی متممِ جمله) و ترکیب نهایی هم یک <span class="m">NAND</span> است.</div>
       <h3>کامل‌بودن تابعی (<span class="m">Functional Completeness</span>)</h3>
       <div class="formula"><span class="lbl">معیار عملی:</span>
-        مجموعه کامل است ⟺ بتوان با آن NOT و AND (یا معادل) ساخت. &nbsp;{NAND} و {NOR} تنها کامل‌اند؛ {AND,OR} و {XOR} تنها ناقص‌اند.</div>
+        مجموعه کامل است ⟺ بتوان با آن NOT و AND (یا معادل) ساخت. &nbsp;{NAND} و {NOR} به‌تنهایی کامل‌اند؛ {AND,OR} و {XOR} به‌تنهایی ناقص‌اند.</div>
     </div>
     <div>
       <h3>بافر سه‌حالته و مالتی‌پلکس با سیم مشترک</h3>
@@ -361,7 +361,7 @@
     <li><b>Static-1:</b> خروجی باید ۱ بماند ولی یک پالس ۰ می‌زند (در <span class="m">SOP</span>).</li>
     <li><b>Static-0:</b> خروجی باید ۰ بماند ولی یک پالس ۱ می‌زند (دوگانِ بالا در <span class="m">POS</span>: دو خانهٔ ۰ِ مجاور با clauseهای متفاوت).</li>
     <li><b>Dynamic:</b> خروجی منطقاً فقط یک بار باید عوض شود ولی به‌علت مسیرهای نابرابرِ همگرا چند بار بالا/پایین می‌شود.</li>
-    <li><b>شرط لازم:</b> مسیرهای همگرا تأخیر نابرابر داشته باشند. با تأخیر صفرِ ایده‌آل Hazard «دیده» نمی‌شود، با تأخیر واقعی همیشه در گذارهای حساس هست.</li>
+    <li><b>شرط لازم:</b> مسیرهای همگرا تأخیر نابرابر داشته باشند. با تأخیر صفرِ ایده‌آل Hazard «دیده» نمی‌شود، با تأخیر واقعی در گذارهای حساس (arrival-time نابرابر) می‌تواند پالس بسازد؛ پهنای دیده‌شده به اینهرسی/آستانهٔ طبقهٔ بعد هم بستگی دارد.</li>
     <li><b>Static-0 (مثال دوگان):</b> در <span class="m">POS</span>یِ <span class="m">F=(A+B)(Ā+C)</span> گذارِ <span class="m">000→100</span> (بالا رفتن <span class="m">A</span> با <span class="m">B=C=0</span>) بین دو خانهٔ صفرِ مجاور است که در دو clause متفاوت‌اند ← خروجی یک پالس ۱ می‌زند. حذفش با اضافه‌کردن clause-MIRRORِ <span class="m">(B+C)</span> است (دوگانِ جملهٔ اجماع). قانون سرانگشتی: هر جا در فرم مورداستفاده‌ات (SOP برای static-1، POS برای static-0) دو خانهٔ هم‌ارزشِ مجاور با دو گروه جدا پوشش داده شده‌اند، Hazard داری.</li>
     <li><b>Dynamic (مثال):</b> تابع <span class="m">F=A⊕B</span> را اگر با شبکهٔ <span class="m">AND/OR/NOT</span> و مسیرهای هم‌طول نساخته باشی، یک گذارِ ورودی می‌تواند چند رفت‌وبرگشتِ خروجی بسازد؛ در عمل با کوتاه‌کردن مسیرِ کندتر نسبت به مسیر سریع‌تر (match کردن تأخیرها) از بین می‌رود، نه با جملهٔ اجماع.</li>
   </ul>
@@ -559,9 +559,9 @@
   <table class="ltrtab">
     <tr><th>لبهٔ ورودی</th><th>حالت نهایی (بعد از تثبیت)</th><th>حالت‌های گذار هنگام رسیدن بیت‌ها</th><th>نکته</th></tr>
     <tr><td>۱</td><td>001</td><td>—</td><td>فقط Q0 عوض می‌شود</td></tr>
-    <tr><td>۲</td><td>010</td><td>000 ← 010</td><td>Q0 می‌افتد، بعد Q1 بالا می‌رود؛ دیکودرِ ۰ اسپایک می‌زند</td></tr>
+    <tr><td>۲</td><td>010</td><td>001 → 000 → 010</td><td>Q0 می‌افتد، بعد Q1 بالا می‌رود؛ دیکودرِ ۰ اسپایک می‌زند</td></tr>
     <tr><td>۳</td><td>011</td><td>—</td><td>Q0 بالا می‌رود، لبهٔ پایین‌رونده‌ای به Q1 نمی‌رسد</td></tr>
-    <tr><td>۴</td><td>100</td><td>010 ← 000 ← 100</td><td>آبشارِ کامل: Q0↓، Q1↓، Q2↑ — بدترین Glitch روی دیکودرها</td></tr>
+    <tr><td>۴</td><td>100</td><td>011 → 010 → 000 → 100</td><td>آبشارِ کامل: Q0↓، Q1↓، Q2↑ — بدترین Glitch روی دیکودرها</td></tr>
   </table>
   <p class="small">نتیجهٔ امتحانی: در ریپل، «عددِ لحظه‌ایِ» خروجی در بازهٔ <span class="m">≈n·t<sub>FF</sub></span> بعد از هر لبه معتبر نیست و هر دیکودری روی خروجی Glitch می‌گیرد — دلیلِ برتری شمارندهٔ سنکرون در سؤال‌های سرعت.</p>
   <h4>جدول حالت Mod-5 سنکرون (با برگشت خودآغازگر از حالت‌های بلااستفاده)</h4>
@@ -585,7 +585,7 @@
       y = f(s, x) &nbsp;|&nbsp; خروجی وسط سیکل با تغییر x عوض می‌شود ⇒ سریع‌تر، ولی در شکل‌موج باید مسیر ترکیبی تا خروجی را هم حساب کنی.</div>
   </div>
   <ul>
-    <li>تعداد حالتِ حداقلِ آشکارسازِ الگوی طول <span class="m">L</span> برابر <span class="m">L+1</span> است (پیشوندهای الگو)، مگر هم‌پوشانیِ خاصی حالت‌ها را یکی کند.</li>
+    <li>تعداد حالتِ آشکارسازِ <span class="m">Moore</span> الگوی طول <span class="m">L</span> برابر <span class="m">L+1</span> است (پیشوندهای الگو + حالتِ کامل)؛ ادغام فقط وقتی مجاز است که با معادل‌سازی ثابت شود دو حالت رفتار آینده و خروجیِ یکسان دارند.</li>
     <li><b>هم‌پوشانی (<span class="m">Overlapping</span>):</b> بعد از تشخیص، پسوندِ انتهای الگو می‌تواند ابتدای تشخیصِ بعدی باشد (مثل الگوی <span class="m">101</span> در رشتهٔ <span class="m">10101</span>). اگر سؤال «بدون هم‌پوشانی» گفت، بعد از تشخیص به حالت صفر برگرد.</li>
     <li><b>معادل‌سازی حالت‌ها:</b> دو حالت وقتی یکی‌اند که خروجی یکسان دارند و برای هر ورودی به حالت‌های معادل می‌روند. حالت‌های <span class="m">Don't Care</span> (نیمه‌مشخص در <span class="m">RESET</span> و …) می‌توانند ادغام را آسان کنند.</li>
   </ul>
@@ -677,7 +677,7 @@ end</pre>
   <h3>۵-ب) تکنیک حل در ۳۰ ثانیه</h3>
   <ol class="steps">
     <li>اول بلوک‌ها را جدا کن: ترکیبی (<span class="m">@*</span> / <span class="m">assign</span>) در برابر کلاکی (<span class="m">posedge</span>).</li>
-    <li>در بلوک کلاکی: لبه، نوع ریست (همگام/ناهمگام و قطبیتش) و شرط <span class="m">enable</span> را بخوان؛ تعداد FF = مجموع بیت‌های خروجی‌های کلاکی.</li>
+    <li>در بلوک کلاکی: لبه، نوع ریست (همگام/ناهمگام و قطبیتش) و شرط <span class="m">enable</span> را بخوان؛ تعداد FF معمولاً برابر بیت‌های رجیسترهایی است که مقدارشان بین لبه‌ها حفظ می‌شود (خروجی/حالت)، نه متغیرهای موقتِ همان سیکل.</li>
     <li>در بلوک ترکیبی: اگر شاخه‌ای مقدار نمی‌دهد ← لچ؛ اگر <span class="m">case</span> مقدار پیش‌فرض ندارد ← احتمال لچ/نیمه‌مشخص.</li>
     <li>برای <span class="m">FSM</span> دو بلوکه: بلوک رجیستر حالت (کلاکی، <span class="m">&lt;=</span>) + بلوک حالت بعدی/خروجی (<span class="m">@*</span>). خروجیِ درون بلوک <span class="m">@*</span> و وابسته به ورودی ⇒ <span class="m">Mealy</span>؛ فقط از حالت ⇒ <span class="m">Moore</span>.</li>
   </ol>
@@ -778,7 +778,7 @@ end</pre>
   <p><b>مثال:</b> شبکهٔ بالا‌کشنده شامل <span class="m">PMOS(A)</span> موازی با سریِ <span class="m">PMOS(B), PMOS(C)</span> است. مسیر وصل می‌شود اگر <span class="m">Ā + B̄·C̄ = (A·(B+C))′</span> پس <span class="m">F = Ā + B̄·C̄ = (A·(B+C))′</span> و شبکهٔ پایین باید دقیقاً مکملش باشد: مسیرِ <span class="m">A</span> سری با موازیِ <span class="m">B,C</span> (شرطِ خروجیِ صفر: <span class="m">A·(B+C)</span>). در <span class="m">Verilog</span> سطح سوییچ همین ساختار با پریمیتیوهای <span class="m">nmos(out, in, gate)</span> و <span class="m">pmos(out, in, gate)</span> نوشته می‌شود و تأخیر خروجی با سه عدد <span class="m">to-1 / to-0 / to-Z</span> (زمان رفتن به ۱، به ۰، به شناور) داده می‌شود — الگوی ۱۴۰۴Q69 و ۱۴۰۵Q69.</p>
   <div class="fig">
     <img src="assets/cmos_md1_p36.jpg" alt="CMOS از جزوه اصلی">
-    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۳۶): تشخیص گیتِ ساخته‌شده با <span class="m">NMOS/PMOS</span> و نوشتن تابع آن (<span class="m">y = ā·s + a·s̄</span> یعنی <span class="m">XOR</span> با <span class="m">XNOR</span> معکوس‌شده).</div>
+    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۳۶): تشخیص گیتِ ساخته‌شده با <span class="m">NMOS/PMOS</span> و نوشتن تابع آن (<span class="m">y = ā·s + a·s̄</span> یعنی <span class="m">a⊕s</span>).</div>
   </div>
   <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md1</span> ص ۲۴–۴۲ کامل (مدل سوییچ/منطقی و گیت‌های ترانزیستوری). سؤال واقعی: ۱۴۰۳Q69 (شمارش ترانزیستور <span class="m">DFF</span> ساخته‌شده با <span class="m">NAND</span>)، ۱۴۰۴Q67 (سطح گیت آبشاری)، ۱۴۰۴Q69 و ۱۴۰۵Q69 (تأخیر <span class="m">NMOS/PMOS</span> در <span class="m">Verilog</span>).</div>
 </section>
@@ -902,9 +902,10 @@ end</pre>
     <tr><td class="c">۱۴۰۲Q70</td><td><span class="m">FSM</span> تشخیص هم‌زمانِ دو الگو</td><td>۴</td></tr>
     <tr><td class="c">۱۴۰۳Q67/Q68 · ۱۴۰۴Q68</td><td>استنتاج مدار از کد <span class="m">DFF/ALU</span></td><td>۵</td></tr>
     <tr><td class="c">۱۴۰۳Q69</td><td>ساخت <span class="m">DFF</span> با <span class="m">NAND</span> + شمارش ترانزیستور</td><td>۶ و ۲</td></tr>
-    <tr><td class="c">۱۴۰۳Q70 · ۱۴۰۴Q67</td><td>پیاده‌سازی کمینه / سطح گیت آبشاری</td><td>بیس ۴ و ۷</td></tr>
+    <tr><td class="c">۱۴۰۳Q70 · ۱۴۰۴Q67</td><td>پیاده‌سازی کمینه / سطح گیت آبشاری</td><td>بیس ۴ و ۶ و ۷</td></tr>
     <tr><td class="c">۱۴۰۴Q69 · ۱۴۰۵Q69</td><td>تأخیر <span class="m">NMOS/PMOS</span> و <span class="m">to-Z</span> در <span class="m">HDL</span></td><td>۶ و ۵</td></tr>
     <tr><td class="c">۱۴۰۵Q66</td><td>شکل‌موج <span class="m">Mealy</span></td><td>۴</td></tr>
+    <tr><td class="c">۱۴۰۱Q75 · ۱۴۰۲Q68 · ۱۴۰۳Q66</td><td>ردیابی <span class="m">Datapath/Control</span> و عملیات چندسیکلی</td><td>۸ (و ۵ برای کد)</td></tr>
   </table>
   <h3>نقشهٔ صفحات منابع اصلی (شمارهٔ صفحهٔ PDF)</h3>
   <table>

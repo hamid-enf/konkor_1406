@@ -213,11 +213,11 @@
     </div>
     <div>
       <div class="formula"><span class="lbl">دو <span class="m">MOSFET</span> سری، جریان مشترک، <span class="m">V<sub>T1</sub>=V<sub>T2</sub>=V<sub>T</sub></span> (شرط اعتبار همین فرمول):</span>
-        1/√k<sub>eq</sub> = 1/√k<sub>1</sub> + 1/√k<sub>2</sub> &nbsp;&nbsp;|&nbsp;&nbsp; V<sub>T,eq</sub>=V<sub>T</sub> &nbsp;&nbsp;|&nbsp;&nbsp; I<sub>D</sub> = k<sub>eq</sub>V<sub>eff,eq</sub>²</div>
-      <div class="note"><b>هشدار شرط:</b> فرمول بالا فقط وقتی <span class="m">V<sub>T1</sub>=V<sub>T2</sub></span> است. اگر آستانه‌ها نابرابر باشند، «<span class="m">V<sub>T,eq</sub>=max</span>» درست نیست و باید KCL دو ترانزیستور را با هم حل کنی (ترانزیستور بالایی اشباع، پایینی تریود در حالت فعال). همچنین <span class="m">1/k<sub>eq</sub>=1/k<sub>1</sub>+1/k<sub>2</sub></span> فقط برای <span class="m">k<sub>1</sub>=k<sub>2</sub></span> درست است؛ حالت کلی همان <span class="m">1/√k<sub>eq</sub></span> بالاست.</div>
+        1/k<sub>eq</sub> = 1/k<sub>1</sub> + 1/k<sub>2</sub> &nbsp;&nbsp;|&nbsp;&nbsp; V<sub>T,eq</sub>=V<sub>T</sub> &nbsp;&nbsp;|&nbsp;&nbsp; I<sub>D</sub> = k<sub>eq</sub>V<sub>eff,eq</sub>²</div>
+      <div class="note"><b>هشدار شرط:</b> فرمول بالا فقط وقتی <span class="m">V<sub>T1</sub>=V<sub>T2</sub>=V<sub>T</sub></span> است (حالت فعال: بالایی اشباع، پایینی تریود؛ پس <span class="m">k<sub>eq</sub>=k<sub>1</sub>k<sub>2</sub>/(k<sub>1</sub>+k<sub>2</sub>)</span> برای هر دو مقدار <span class="m">k</span>). اگر آستانه‌ها نابرابر باشند، «<span class="m">V<sub>T,eq</sub>=max</span>» درست نیست و باید KCL دو ترانزیستور را با هم حل کنی.</div>
       <ul>
-        <li>معادل وقتی «فعال» است که ترانزیستور بالایی فعال باشد؛ پایینی ممکن است تریود شود (مرز: <span class="m">V<sub>DS2</sub>=V<sub>eff2</sub></span>).</li>
-        <li>دو <span class="m">MOS</span> سری با <span class="m">k</span> و <span class="m">V<sub>T</sub></span> یکسان ⇒ جریان‌ها برابر و <span class="m">V<sub>GS</sub></span>ها برابر (اولین چیزی که در پشتهٔ سری بنویس).</li>
+        <li>معادل وقتی «فعال» است که ترانزیستور بالایی در اشباع باشد (<span class="m">V<sub>DS,top</sub>≥V<sub>eff,top</sub></span>)؛ پایینی در حالت فعال تریود است (<span class="m">V<sub>DS,bottom</sub>&lt;V<sub>eff,bottom</sub></span>).</li>
+        <li>در پشتهٔ سری اول بنویس: جریان هر دو یکی است؛ ولی <span class="m">V<sub>GS</sub></span>ها برابر نیستند (گیت‌ها مشترک‌اند، سورس‌ها در دو پتانسیل متفاوت‌اند و اختلافشان همان <span class="m">V<sub>X</sub></span> گره میانی است).</li>
       </ul>
     </div>
   </div>
@@ -396,7 +396,7 @@
       <div class="formula"><span class="lbl">مقاومت دیودمتصل (حالت ساده: ≈ 1/g<sub>m</sub>):</span>R<sub>diode</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></div>
       <ul>
         <li>همیشه در اشباع است (اگر روشن باشد).</li>
-        <li>به‌عنوان بار <span class="m">CS</span>: بهره ≈ <span class="m">−g<sub>m1</sub>/g<sub>m2</sub></span>.</li>
+        <li>به‌عنوان بار <span class="m">CS</span>: بهره ≈ <span class="m">−g<sub>m1</sub>/(g<sub>m2</sub>+g<sub>mb2</sub>)</span> (تقریبِ <span class="m">r<sub>o</sub>=∞</span> از فرمول دقیق زیر).</li>
       </ul>
       <div class="formula"><span class="lbl">بهرهٔ دقیق‌ترِ CS با بار دیودمتصل (بدون تقریب r<sub>o</sub>=∞):</span>
         A<sub>v</sub> = − g<sub>m1</sub> / ( g<sub>m2</sub>+g<sub>mb2</sub> + g<sub>ds1</sub>+g<sub>ds2</sub> )</div>
@@ -406,7 +406,7 @@
       <div class="formula">A<sub>v</sub> ≈ −G<sub>m</sub>·R<sub>out</sub> &nbsp;,&nbsp; R<sub>out</sub> ≈ (g<sub>m2</sub>+g<sub>mb2</sub>)·r<sub>o2</sub>·r<sub>o1</sub></div>
       <ul>
         <li><span class="m">G<sub>m</sub></span> کسکود ≈ <span class="m">g<sub>m1</sub></span> (ترانزیستور پایینی ورودی را می‌بیند).</li>
-        <li>فرم دقیق‌تر مقاومت: <span class="m">R<sub>out</sub>=r<sub>o2</sub>+(g<sub>m2</sub>+g<sub>mb2</sub>)·r<sub>o2</sub>·R<sub>d1</sub></span> (+<span class="m">R<sub>d1</sub></span> در دقت کامل) که <span class="m">R<sub>d1</sub></span> مقاومتِ دیده‌شده به درینِ <span class="m">M1</span> است: اگر سورس <span class="m">M1</span> مستقیم زمین باشد <span class="m">R<sub>d1</sub>=r<sub>o1</sub></span> و فرمول رایج برمی‌گردد؛ اگر زیرِ <span class="m">M1</span> دژنراسیون <span class="m">R<sub>S1</sub></span> باشد <span class="m">R<sub>d1</sub>=R<sub>S1</sub>+r<sub>o1</sub>[1+(g<sub>m1</sub>+g<sub>mb1</sub>)R<sub>S1</sub>]</span>. (عبارت <span class="m">r<sub>o1</sub>∥R<sub>S</sub></span> فقط وقتی درست است که <span class="m">R<sub>S</sub></span> یک مقاومتِ شنت از گره میانیِ کسکود به زمین باشد، نه دژنراسیون سورس <span class="m">M1</span>.)</li>
+        <li>فرم دقیق‌تر مقاومت: <span class="m">R<sub>out</sub>=R<sub>d1</sub>+r<sub>o2</sub>+(g<sub>m2</sub>+g<sub>mb2</sub>)·r<sub>o2</sub>·R<sub>d1</sub></span> که <span class="m">R<sub>d1</sub></span> مقاومتِ دیده‌شده به درینِ <span class="m">M1</span> است: اگر سورس <span class="m">M1</span> مستقیم زمین باشد <span class="m">R<sub>d1</sub>=r<sub>o1</sub></span> و فرمول رایج برمی‌گردد؛ اگر زیرِ <span class="m">M1</span> دژنراسیون <span class="m">R<sub>S1</sub></span> باشد <span class="m">R<sub>d1</sub>=R<sub>S1</sub>+r<sub>o1</sub>[1+(g<sub>m1</sub>+g<sub>mb1</sub>)R<sub>S1</sub>]</span>. (عبارت <span class="m">r<sub>o1</sub>∥R<sub>S</sub></span> فقط وقتی درست است که <span class="m">R<sub>S</sub></span> یک مقاومتِ شنت از گره میانیِ کسکود به زمین باشد، نه دژنراسیون سورس <span class="m">M1</span>.)</li>
         <li>اگر <span class="m">r<sub>o</sub>=∞</span>: مقاومت خروجی از بار خارجی (<span class="m">R<sub>L</sub></span> یا <span class="m">R<sub>D</sub></span>) می‌آید.</li>
       </ul>
     </div>
@@ -618,11 +618,11 @@
         <li>در <span class="m">CS</span>: خازن ورودی <span class="m">R≈R<sub>sig</sub>∥R<sub>B</sub></span>؛ خازن خروجی <span class="m">R=R<sub>L</sub>+(R<sub>D</sub>∥r<sub>o</sub>)</span> (با <span class="m">λ=0</span> همان <span class="m">R<sub>D</sub>+R<sub>L</sub></span>)؛ بای‌پس سورس <span class="m">R≈R<sub>S</sub>∥[1/(g<sub>m</sub>+g<sub>mb</sub>)]</span> (با <span class="m">γ=0,r<sub>o</sub>=∞</span> همان <span class="m">R<sub>S</sub>∥(1/g<sub>m</sub>)</span> رایج).</li>
       </ul>
       <h3>قطع بالا — میلر + <span class="m">OCT</span></h3>
-      <div class="formula"><span class="lbl">خازن‌های میلر در <span class="m">CS</span> و جمع <span class="m">OCT</span>:</span>
+      <div class="formula"><span class="lbl">خازن‌های میلر در <span class="m">CS</span> و جمع <span class="m">OCT</span> (در اینجا <span class="m">R′<sub>D</sub>=R<sub>D</sub>∥R<sub>L</sub>∥r<sub>o</sub></span>):</span>
         C<sub>in</sub> = C<sub>gd</sub>(1+g<sub>m</sub>R′<sub>D</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; C<sub>out</sub> ≈ C<sub>gd</sub>(1+1/(g<sub>m</sub>R′<sub>D</sub>)) + C<sub>L</sub> + C<sub>db</sub><br>
         ω<sub>H</sub> ≈ 1 / Σ(R<sub>j</sub>C<sub>j</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>H</sub>=ω<sub>H</sub>/2π &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>T</sub>=g<sub>m</sub>/[2π(C<sub>gs</sub>+C<sub>gd</sub>)]</div>
       <ul>
-        <li>مقاومت همراه خازن ورودی: <span class="m">R<sub>sig</sub>∥R<sub>B1</sub>∥R<sub>B2</sub></span>؛ خروجی: <span class="m">R<sub>D</sub>∥R<sub>L</sub></span>.</li>
+        <li>مقاومت همراه خازن ورودی: <span class="m">R<sub>sig</sub>∥R<sub>B1</sub>∥R<sub>B2</sub></span>؛ خروجی: <span class="m">R<sub>D</sub>∥R<sub>L</sub>∥r<sub>o</sub></span>.</li>
         <li><b>توجه (دام رایج):</b> در قطع پایین جمعِ نرخ‌هاست (<span class="m">ω<sub>L</sub>≈Σ1/τ<sub>j</sub></span>)، ولی در قطع بالا یک/جمعِ τهاست (<span class="m">ω<sub>H</sub>≈1/Στ<sub>j</sub></span>). این دو را قاطی نکن؛ اگر فقط یک <span class="m">τ</span> غالب است، هر دو به همان <span class="m">1/τ</span> می‌رسند.</li>
         <li>میلر_in فقط وقتی است که طبقه وارونگر باشد (<span class="m">CS</span>). در <span class="m">CG</span> خازن <span class="m">C<sub>gd</sub></span> در خروجی می‌ماند؛ در <span class="m">CD</span> بهرهٔ گیت‌به‌خروجی نزدیک یک است و میلرِ ورودی نداریم.</li>
       </ul>
@@ -630,7 +630,7 @@
   </div>
 
   <div class="ok"><b>مثال عددی قطع پایین و بالا (<span class="m">CS</span>، با فرض <span class="m">λ=0</span> و <span class="m">γ=0</span> در اعداد پایین):</b> خازن ورودی <span class="m">1µF</span> با مقاومت دیده‌شدهٔ <span class="m">5kΩ</span> ⇒ <span class="m">31.8Hz</span>؛ خازن خروجی <span class="m">1µF</span> با <span class="m">R<sub>D</sub>+R<sub>L</sub>=15kΩ</span> ⇒ <span class="m">10.6Hz</span>؛ بای‌پس سورس <span class="m">10µF</span> با <span class="m">R<sub>S</sub>∥(1/g<sub>m</sub>)≈375Ω</span> ⇒ <span class="m">42.4Hz</span>. جمع نرخ‌ها: <span class="m">f<sub>L</sub>≈Σ1/(2πR<sub>j</sub>C<sub>j</sub>)≈85Hz</span>. برای قطع بالا با همان طبقه (<span class="m">C<sub>in</sub>=0.75pF</span> با <span class="m">5kΩ</span> و <span class="m">C<sub>out</sub>=1.15pF</span> با <span class="m">5kΩ</span>): <span class="m">τ<sub>in</sub>=3.75ns</span>، <span class="m">τ<sub>out</sub>=5.75ns</span>، پس <span class="m">f<sub>H</sub>≈1/[2π(τ<sub>in</sub>+τ<sub>out</sub>)]≈16.8MHz</span> — دقت کن: بالا «یک/جمع τ» است، پایین «جمع نرخ‌ها».</div>
-  <div class="ok"><b>ظرفیت‌های ذاتی (در اشباع):</b> <span class="m">C<sub>gs</sub> ≈ (2/3)·W·L·C<sub>ox</sub></span> و <span class="m">C<sub>gd</sub> ≈ 0</span>؛ در تریود <span class="m">C<sub>gs</sub>=C<sub>gd</sub>≈(1/2)·W·L·C<sub>ox</sub></span>. میلرِ ورودی فقط در طبقهٔ وارونگر (<span class="m">CS</span>) است؛ در <span class="m">CG</span> ظرفیت <span class="m">C<sub>gd</sub></span> در خروجی می‌نشیند و در <span class="m">CD</span> چون <span class="m">v<sub>gd</sub></span> کوچک است اثر میلر روی آن کم می‌شود.</div>
+  <div class="ok"><b>ظرفیت‌های ذاتی (در اشباع):</b> <span class="m">C<sub>gs</sub> ≈ (2/3)·W·L·C<sub>ox</sub></span> و <span class="m">C<sub>gd</sub> ≈ 0</span> (با صرف‌نظر از ظرفیت اورلپ گیت–درین)؛ در تریود <span class="m">C<sub>gs</sub>=C<sub>gd</sub>≈(1/2)·W·L·C<sub>ox</sub></span>. میلرِ ورودی فقط در طبقهٔ وارونگر (<span class="m">CS</span>) است؛ در <span class="m">CG</span> ظرفیت <span class="m">C<sub>gd</sub></span> در خروجی می‌نشیند و در <span class="m">CD</span> چون <span class="m">v<sub>gd</sub></span> کوچک است اثر میلر روی آن کم می‌شود.</div>
 
   <h3 id="swing">۱۵ — سوئینگ (دامنهٔ خروجی بی‌اعوجاج) و توان</h3>
   <table>
@@ -679,9 +679,9 @@
     <tr><th>بخش جزوه</th><th>خانوادهٔ سؤال</th><th>نمونه‌های بانک</th></tr>
     <tr><td>۱ تا ۳</td><td>ناحیه، بایاس و پشتهٔ سری (<span class="m">M<sub>eq</sub></span>)</td><td>جزوه <span class="m">Q32/Q33</span>؛ ارشد ۱۴۰۲/Q58 (بایاس <span class="m">BiCMOS</span>، مشترک با <span class="m">BJT</span>)</td></tr>
     <tr><td>۵ تا ۷</td><td>طبقات پایه، بارگذاری و اثر خازن بای‌پس</td><td>جزوه <span class="m">Q44–Q47, Q59–Q64</span>؛ ارشد ۱۴۰۱/Q64؛ ارشد ۱۴۰۵/Q60 (دنبال‌کنندهٔ سورس)؛ دکتری ۱۴۰۴/Q46 (بدنه در <span class="m">CD</span>)</td></tr>
-    <tr><td>۸ب</td><td>دیودمتصل، کسکود و <span class="m">R<sub>out</sub></span></td><td><span class="m">Q80, Q93–Q99</span> (حدود <span class="m">122Ω</span>)؛ <span class="m">Q100</span> گین‌بوستینگ (<span class="m">−1364</span>)؛ دکتری <span class="m">1404/Q43</span> (حدود <span class="m">200kΩ</span>)؛ دکتری <span class="m">1405/Q42</span></td></tr>
+    <tr><td>۸ب</td><td>دیودمتصل، کسکود و <span class="m">R<sub>out</sub></span></td><td><span class="m">Q80, Q93–Q99</span> (حدود <span class="m">122Ω</span>)؛ <span class="m">Q100</span> گین‌بوستینگ (<span class="m">−1364</span>)؛ دکتری <span class="m">۱۴۰۴/Q43</span> (حدود <span class="m">200kΩ</span>)؛ دکتری <span class="m">۱۴۰۵/Q42</span></td></tr>
     <tr><td>۹</td><td>آینه‌ها با <span class="m">λ</span> و دژنراسیون سورس</td><td>ارشد ۱۴۰۳/Q58؛ ارشد ۱۴۰۲/Q57 (حلقهٔ خودبایاس)؛ دکتری ۱۴۰۴/Q44؛ دکتری ۱۴۰۵/Q43</td></tr>
-    <tr><td>۱۰</td><td>زوج تفاضلی، ضریب ۲ و <span class="m">CMRR</span></td><td><span class="m">Q82</span> با بهرهٔ <span class="m">−(√2/2)·gm·RD</span>؛ دکتری <span class="m">1403/Q50</span> (دم <span class="m">R∥C</span>)؛ دکتری <span class="m">1404/Q51</span> (بار آینهٔ نامتقارن)؛ دکتری <span class="m">1405/Q49/Q50</span></td></tr>
+    <tr><td>۱۰</td><td>زوج تفاضلی، ضریب ۲ و <span class="m">CMRR</span></td><td><span class="m">Q82</span> با بهرهٔ <span class="m">−(√2/2)·gm·RD</span>؛ دکتری <span class="m">۱۴۰۳/Q50</span> (دم <span class="m">R∥C</span>)؛ دکتری <span class="m">۱۴۰۴/Q51</span> (بار آینهٔ نامتقارن)؛ دکتری <span class="m">۱۴۰۵/Q49/Q50</span></td></tr>
     <tr><td>۱۱ و ۱۳</td><td>چندطبقه، آپ‌امپ میلر و بارگذاری طبقات</td><td>دکتری ۱۴۰۳/Q53 (بارگذاری)؛ ارشد ۱۴۰۴/Q61 (کسکود دوطبقه)؛ ارشد ۱۴۰۵/Q63 (فیدبک شنت‌شنت)؛ دکتری ۱۴۰۵/Q54 (سه‌طبقه)</td></tr>
     <tr><td>۱۲</td><td>فیدبک چهارتیپ و <span class="m">(1+Aβ)</span></td><td>ارشد ۱۴۰۴/Q62؛ ارشد ۱۴۰۵/Q64 (بهره و فاز)؛ دکتری ۱۴۰۴/Q55 (تشخیص نوع)</td></tr>
     <tr><td>۱۴</td><td>فرکانس پایین/بالا (<span class="m">SCTC/OCT</span>)</td><td>دکتری ۱۴۰۳/Q50–Q52 (خوشهٔ تک‌خازنی)؛ دکتری ۱۴۰۴/Q49 (جایگشت خازن‌ها از <span class="m">R<sub>i</sub>C<sub>i</sub></span>)</td></tr>
