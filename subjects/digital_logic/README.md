@@ -17,6 +17,7 @@
 | [historical_questions_1395_1399.md](historical_questions_1395_1399.md) | شواهد ناقص و فهرست کارهای باز ۱۳۹۵ تا ۱۳۹۹ |
 | [trend_and_1406_scenarios.md](trend_and_1406_scenarios.md) | دو سناریوی پیش‌بینی ۱۴۰۶ |
 | [tracker.md](tracker.md) | وضعیت واقعی مطالعه و تسلط |
+| [PATTERN_PRIORITY_PLAN_1406.md](PATTERN_PRIORITY_PLAN_1406.md) | الگوی سؤال، فیلتر منابع (md1/md2/Verilog) و ترتیب/عمق مطالعه برای ۱۴۰۶ |
 | [منابع](../../references/SOURCES.md) | فهرست منابع و درجهٔ اعتبار |
 
 ## نتیجهٔ فعلی تحقیق
