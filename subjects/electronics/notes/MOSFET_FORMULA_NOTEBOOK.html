@@ -147,7 +147,8 @@
   <h3>پارامترهای سیگنال کوچک</h3>
   <div class="formula"><span class="lbl">ترارسانایی و مقاومت خروجی:</span>
     g<sub>m</sub> = 2k<sub>n</sub>V<sub>eff</sub> = 2I<sub>D</sub>/V<sub>eff</sub> = 2√(k<sub>n</sub>I<sub>D</sub>)&nbsp;&nbsp;|&nbsp;&nbsp;
-    r<sub>o</sub> = 1/(λ<sub>n</sub>I<sub>D</sub>) = V<sub>A</sub>/I<sub>D</sub>&nbsp;&nbsp;|&nbsp;&nbsp; μ ≡ g<sub>m</sub>r<sub>o</sub></div>
+    r<sub>o</sub> = 1/(λ<sub>n</sub>I<sub>D</sub>) = V<sub>A</sub>/I<sub>D</sub>&nbsp;&nbsp;|&nbsp;&nbsp; μ ≡ g<sub>m</sub>r<sub>o</sub> = 2/(λ<sub>n</sub>V<sub>eff</sub>)</div>
+  <div class="note"><b>سقف بهرهٔ ذاتی:</b> با <span class="m">g<sub>m</sub>=2I<sub>D</sub>/V<sub>eff</sub></span> و <span class="m">r<sub>o</sub>=1/(λI<sub>D</sub>)</span> بهرهٔ یک ترانزیستور هیچ‌وقت از <span class="m">μ=2/(λV<sub>eff</sub>)</span> رد نمی‌شود؛ <span class="m">V<sub>eff</sub></span> کوچک‌تر یعنی <span class="m">g<sub>m</sub></span> بزرگ‌تر ولی سقفِ <span class="m">μ</sub> هم‌زمان بالا می‌رود — مصالحهٔ کلاسیکِ طراحی.</div>
   <div class="note"><b>دام ثابت کنکور — قرارداد <span class="m">k</span>:</b> بعضی کتاب‌ها <span class="m">k = μC<sub>ox</sub>(W/L)</span> می‌گیرند و <span class="m">I<sub>D</sub>=½kV<sub>eff</sub>²</span> می‌نویسند. ضریب ½ یا سرِ <span class="m">μC<sub>ox</sub>(W/L)</span> است یا نباید دوباره بیاید. قبل از حل مشخص کن سؤال کدام را داده است (جدول بخش ۰).</div>
   <div class="formula"><span class="lbl">آستانه با اثر بدنه:</span>
     V<sub>TN</sub> = V<sub>TN0</sub> + γ( √(2φ<sub>F</sub>+V<sub>SB</sub>) − √(2φ<sub>F</sub>) )</div>
@@ -331,7 +332,7 @@
   <table>
     <tr><th>کمیت</th><th>فرمول (<span class="m">r<sub>o</sub>=∞</span>، <span class="m">γ=0</span>)</th><th>با اثر بدنه / <span class="m">r<sub>o</sub></span></th></tr>
     <tr><td>بهرهٔ ولتاژ</td><td class="f">A<sub>v</sub> ≈ +g<sub>m</sub>·(R<sub>D</sub>∥R<sub>L</sub>)</td><td class="f">A<sub>v</sub> ≈ +(g<sub>m</sub>+g<sub>mb</sub>)·(R<sub>D</sub>∥R<sub>L</sub>∥r<sub>o</sub>)</td></tr>
-    <tr><td>مقاومت ورودی سورس</td><td class="f">R<sub>in</sub> ≈ 1/g<sub>m</sub></td><td class="f">R<sub>in</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></td></tr>
+    <tr><td>مقاومت ورودی سورس</td><td class="f">R<sub>in</sub> ≈ 1/g<sub>m</sub></td><td class="f">R<sub>in</sub> = (1+R<sub>D</sub>/r<sub>o</sub>)/(g<sub>m</sub>+g<sub>mb</sub>+1/r<sub>o</sub>) ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub> فقط وقتی R<sub>D</sub>≪r<sub>o</sub></td></tr>
     <tr><td>مقاومت خروجی درین (با <span class="m">r<sub>o</sub></span> متناهی و مقاومت سورس <span class="m">R<sub>S</sub></span>)</td><td class="f" colspan="2">R<sub>out</sub> ≈ R<sub>D</sub> ∥ [r<sub>o</sub>+(μ+1)R<sub>S</sub>]</td></tr>
   </table>
   <div class="note"><b>نکته‌ها:</b> علامت بهره مثبت است (ورودی و خروجی هم‌فاز). مقاومت ورودی سورس کم است (<span class="m">≈1/g<sub>m</sub></span>) پس <span class="m">CG</span> بارِ طبقهٔ قبل را سنگین می‌کند مگر جریان ورودی محرک باشد. دقیقِ مقاومت ورودی با مقاومت سورس <span class="m">R<sub>S</sub></span> و <span class="m">r<sub>o</sub></span> از تست‌سورس به دست می‌آید؛ تقریب <span class="m">1/g<sub>m</sub></span> فقط وقتی <span class="m">R<sub>S</sub>≪1/g<sub>m</sub></span> یا منبع ایده‌آل است.</div>
@@ -355,7 +356,8 @@
     <tr><th>کمیت</th><th>بدون اثر بدنه (<span class="m">γ=0</span>)</th><th>با اثر بدنه (بدنه روی زمین)</th></tr>
     <tr><td>بهرهٔ ولتاژ</td><td class="f">A<sub>v</sub> = g<sub>m</sub>R′/(1+g<sub>m</sub>R′)</td><td class="f">A<sub>v</sub> = g<sub>m</sub>R′/(1+(g<sub>m</sub>+g<sub>mb</sub>)R′) , R′=R<sub>S</sub>∥R<sub>L</sub></td></tr>
     <tr><td>مقاومت ورودی گیت (با تقسیم بایاس؛ در عمل محدودشده با مقاومت منبع و میلر)</td><td class="f" colspan="2">R<sub>in,G</sub> = ∞ &nbsp;⇐&nbsp; R<sub>B1</sub>∥R<sub>B2</sub></td></tr>
-    <tr><td>مقاومت خروجی سورس (با مقاومت منبع گیت <span class="m">R<sub>sig</sub></span>)</td><td class="f" colspan="2">R<sub>out</sub> ≈ (1/(g<sub>m</sub>+g<sub>mb</sub>)) ∥ r<sub>o</sub> ∥ R<sub>S</sub> ∥ (R<sub>sig</sub>/(μ+1))</td></tr>
+    <tr><td>مقاومت خروجی سورس</td><td class="f" colspan="2">R<sub>out</sub> ≈ (1/(g<sub>m</sub>+g<sub>mb</sub>)) ∥ r<sub>o</sub> ∥ R<sub>S</sub></td></tr>
+    <tr><td>اثر مقاومت منبع گیت</td><td class="f" colspan="2">در Rout سورسِ MOS ظاهر نمی‌شود (I<sub>G</sub>=0) — برخلاف دنبال‌کنندهٔ امیتر BJT که R<sub>sig</sub>/(β+1) دارد</td></tr>
   </table>
   <div class="note"><b>نکته‌ها:</b> بهره مثبت و همیشه &lt;۱ است؛ اگر <span class="m">g<sub>m</sub>R′=9</span> باشد بهره دقیقاً <span class="m">0.9</span> است. اثر بدنه بهره را کم می‌کند (چون <span class="m">v<sub>bs</sub>=−v<sub>out</sub></span> می‌شود). <span class="m">CD</span> بافر ولتاژ است: مقاومت ورودی بالا، خروجی پایین.</div>
   <div class="ok"><b>حفظ سریع برای هر سه طبقه:</b> خروجیِ «جهت جریان» را می‌دهد — سورس مشترک: جریان از مقاومت درین می‌گذرد و علامت منفی می‌شود؛ گیت مشترک: جریانِ ورودیِ سورس مستقیم به درین منتقل می‌شود (مثبت)؛ درین مشترک: ولتاژ سورس دنبالِ گیت می‌رود (مثبت، کمتر از یک).</div>
@@ -501,7 +503,7 @@
   <div class="ok"><b>مثال عددی زوج تفاضلی:</b> <span class="m">I<sub>SS</sub>=200µA</span>، <span class="m">k=1mA/V²</span> ⇒ هر طرف <span class="m">100µA</span>، <span class="m">V<sub>eff,Q</sub>=0.316V</span>، <span class="m">g<sub>m</sub>=0.632mS</span>. با <span class="m">R<sub>D</sub>=10kΩ</span>: بهرهٔ دوپایانه <span class="m">−6.32</span>، تک‌پایانه <span class="m">−3.16</span>، حد خطی <span class="m">|V<sub>id</sub>|≤0.447V</span>. اگر دم مقاومت <span class="m">R<sub>SS</sub>=100kΩ</span> باشد <span class="m">CMRR≈63</span> (حدود ۳۶dB)؛ با دمِ منبع جریانِ <span class="m">r<sub>o,tail</sub>=1MΩ</span> می‌شود <span class="m">CMRR≈632</span> (حدود ۵۶dB).</div>
   <div class="ok"><b>انتقال بزرگ‌سیگنال زوج:</b> <span class="m">I<sub>D1</sub>−I<sub>D2</sub> = √k·V<sub>id</sub>·√(2I<sub>SS</sub> − k·V<sub>id</sub>²)</span> — در <span class="m">V<sub>id</sub>=0</span> شیبش <span class="m">g<sub>m</sub></span> است و در <span class="m">|V<sub>id</sub>|=√2·V<sub>eff,Q</sub></span> به <span class="m">I<sub>SS</sub></span> می‌رسد (یکی از ترانزیستورها خاموش). اگر دم منبع جریان ایده‌آل نباشد، <span class="m">R<sub>SS</sub></span> را با <span class="m">r<sub>o,tail</sub></span> جایگزین کن: <span class="m">CMRR ≈ g<sub>m</sub>·r<sub>o,tail</sub></span>.</div>
   <div class="note"><b>دام ضریب ۲ (دام موردعلاقهٔ طراح):</b> خروجی «تفاضلی» دو برابر خروجی «تک‌پایانه» است. قبل از هر عددی مشخص کن خروجی از یک درین است یا از اختلاف دو درین. همین‌طور <span class="m">CMRR</span> تک‌پایانه با <span class="m">CMRR</span> تفاضلی فرق دارد.</div>
-  <div class="ok"><b>محدودهٔ مد مشترک ورودی (<span class="m">ICMR</span>):</b> پایینش را اشباع منبع دم تعیین می‌کند (<span class="m">V<sub>CM,min</sub> ≈ V<sub>SS</sub>+|V<sub>DS,sat</sub>|<sub>tail</sub>+V<sub>GS</sub></span> برای <span class="m">NMOS</span>) و بالایش را اشباع ترانزیستورهای ورودی (<span class="m">V<sub>D</sub>≥V<sub>G</sub></span> یعنی <span class="m">V<sub>CM,max</sub> ≈ V<sub>DD</sub>−I<sub>D</sub>R<sub>D</sub></span>).</div>
+  <div class="ok"><b>محدودهٔ مد مشترک ورودی (<span class="m">ICMR</span>):</b> پایینش را اشباع منبع دم تعیین می‌کند (<span class="m">V<sub>CM,min</sub> ≈ −V<sub>SS</sub>+V<sub>DS,sat,tail</sub>+V<sub>GS</sub></span>، با ریل منفیِ <span class="m">−V<sub>SS</sub></span>، برای <span class="m">NMOS</span>) و بالایش را اشباع ترانزیستورهای ورودی: شرط <span class="m">V<sub>DS</sub>≥V<sub>eff</sub></span> می‌دهد <span class="m">V<sub>CM,max</sub> ≈ V<sub>D</sub>+V<sub>T</sub> = V<sub>DD</sub>−I<sub>D</sub>R<sub>D</sub>+V<sub>T</sub></span> (جملهٔ <span class="m">+V<sub>T</sub></span> را جا نینداز). برای زوج <span class="m">PMOS</span> همه‌چیز آینه‌ای است: سقف را <span class="m">V<sub>GS</sub></span> ترانزیستور ورودی از بالا و کف را اشباع ترانزیستور ورودی از پایین تعیین می‌کند.</div>
 </section>
 
 <!-- ============ PART 3 ============ -->
@@ -522,6 +524,7 @@
     <tr><td>پهن‌باند بهره×فرکانس</td><td class="f">GBW = g<sub>m1</sub>/(2πC<sub>C</sub>)</td></tr>
     <tr><td>نرخ چرخش (<span class="m">Slew Rate</span>)</td><td class="f">SR = I<sub>SS</sub>/C<sub>C</sub></td></tr>
     <tr><td>قطب غالب (تقریبی)</td><td class="f">f<sub>p1</sub> ≈ 1/[2π(r<sub>o1</sub>∥r<sub>o3</sub>)·C<sub>C</sub>·(1+g<sub>m5</sub>R′<sub>D5</sub>)]</td></tr>
+    <tr><td>مقاومت خروجی</td><td class="f">R<sub>out</sub> ≈ R<sub>D5</sub> ∥ r<sub>o5</sub> ∥ R<sub>L</sub></td></tr>
   </table>
   <div class="note"><b>چرا میلر؟</b> <span class="m">C<sub>C</sub></span> بین خروجی و ورودیِ طبقهٔ دوم قرار می‌گیرد؛ بهرهٔ طبقهٔ دوم آن را در ورودی «ضرب» می‌کند (<span class="m">C<sub>Miller</sub>≈C<sub>C</sub>(1+|A<sub>2</sub>|)</span>) و یک قطب غالبِ پایین می‌سازد (جبران فرکانسی). قاعدهٔ طراحی رایج: <span class="m">C<sub>C</sub>≈0.22·C<sub>L</sub></span> تا <span class="m">0.5·C<sub>L</sub></span> و جریان طبقهٔ دوم چند برابر <span class="m">g<sub>m1</sub>/(2πC<sub>C</sub>)</span> برای اسلو و حاشیهٔ فاز.</div>
 
@@ -559,7 +562,7 @@
     <tr><td>شانت–ولتاژ <span class="m">(Voltage-Shunt)</span></td><td class="f">R<sub>in,f</sub> = R<sub>in</sub>/(1+Aβ)</td><td class="f">R<sub>out,f</sub> = R<sub>out</sub>/(1+Aβ)</td></tr>
     <tr><td>شانت–جریان <span class="m">(Current-Shunt)</span></td><td class="f">R<sub>in,f</sub> = R<sub>in</sub>/(1+Aβ)</td><td class="f">R<sub>out,f</sub> = R<sub>out</sub>·(1+Aβ)</td></tr>
   </table>
-  <div class="note"><b>ترتیب استاندارد حل (حفظ کن):</b> ۱) شبکهٔ فیدبک را با بارگذاری دو-پورتی (<span class="m">Z<sub>x</sub></span>های ورودی/خروجی) پیدا کن. ۲) مدار دو-پورتیِ بارگذاری‌شده را حل کن (<span class="m">A</span>، <span class="m">R<sub>in</sub></span>، <span class="m">R<sub>out</sub></span> همین‌جا). ۳) ضرایب <span class="m">(1+Aβ)</span> جدول را اعمال کن. دام سؤال معمولاً جا انداختن قدم ۱ است.</div>
+  <div class="note"><b>ترتیب استاندارد حل (حفظ کن):</b> ۱) شبکهٔ فیدبک را با بارگذاری دو-پورتی (<span class="m">Z<sub>x</sub></span>های ورودی/خروجی) پیدا کن. ۲) مدار دو-پورتیِ بارگذاری‌شده را حل کن (<span class="m">A</span>، <span class="m">R<sub>in</sub></span>، <span class="m">R<sub>out</sub></span> همین‌جا). ۳) ضرایب <span class="m">(1+Aβ)</span> جدول را اعمال کن. دام سؤال معمولاً جا انداختن قدم ۱ است. <b>واحد β:</b> سری–ولتاژ بی‌بعد، سری–جریان اهم (ترانرسistance)، شانت–ولتاژ زیمنس (ترانرconductance)، شانت–جریان بی‌بعد؛ پس <span class="m">Aβ</span> در هر چهار تیپ بی‌بعد است ولی <span class="m">A</span> و <span class="m">β</span> تکی هیچ‌کدام لزوماً بی‌بعد نیستند.</div>
 
   <div class="ok"><b>تشخیص تیپ از روی شکل (۱۰ ثانیه):</b> شبکهٔ فیدبک خروجی را چطور نمونه می‌گیرد؟ موازی با بار ⇒ نمونهٔ ولتاژ؛ سری با بار ⇒ نمونهٔ جریان. و در ورودی: سری با ورودی (سری) یا موازی روی گره ورودی (شانت)؟ مثال: فیدبکِ جریانِ برگشتی به سورس، سری–جریان است ← هر دو مقاومت ورودی و خروجی بالا می‌روند.</div>
 

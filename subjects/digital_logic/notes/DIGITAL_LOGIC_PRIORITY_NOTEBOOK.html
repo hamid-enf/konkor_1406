@@ -155,7 +155,7 @@
         −2<sup>n−1</sup> ≤ x ≤ 2<sup>n−1</sup>−1 &nbsp;|&nbsp; −x = (¬x)+1 &nbsp;|&nbsp; بیت علامت = 1 یعنی منفی</div>
       <ul>
         <li>مکمل یک: <span class="m">−x = ¬x</span> و دو نمایش برای صفر (<span class="m">+0</span> و <span class="m">−0</span>) دارد.</li>
-        <li>جمع علامت‌دار: بعد از عمل، <span class="m">MSB</span> نتیجه را با بیت علامتِ بعد از بیت <span class="m">MSB</span> مقایسه کن؛ اگر نابرابر بودند سرریز (<span class="m">V=1</span>) است.</li>
+        <li>جمع علامت‌دار: سرریز یعنی حاصل با <span class="m">n</span> بیت جا نمی‌شود؛ دقیقاً وقتی رخ می‌دهد که <b>حملِ ورودی به MSB</b> با <b>حملِ خروجی از MSB</b> نابرابر باشد (<span class="m">V=1</span>)، یا به زبان عددی وقتی دو ورودی هم‌علامت‌اند و خروجی علامت مخالف دارد.</li>
       </ul>
     </div>
     <div>
@@ -382,6 +382,7 @@
     <img style="width:64%" src="assets/setup_hold_md2_p108.jpg" alt="Setup Hold از جزوه اصلی">
     <div class="cap">برش از جزوهٔ اصلی (<span class="m">md2</span>، صفحهٔ PDF ‏۱۰۸): پنجرهٔ <span class="m">Setup/Hold</span> دور لبهٔ کلاک و شرط <span class="m">T<sub>clk</sub> &gt; t<sub>setup</sub>+Max(t<sub>p</sub>)</span>. تمرین تکمیلی همین مبحث: <span class="m">md2</span> ص ۱۰۸ و ص ۱۲۰–۱۲۶ (تأخیر روی مسیرهای همگرا).</div>
   </div>
+  <div class="ok"><b>مثال عددی Setup/Hold (از همان صفحهٔ ۱۰۸):</b> با <span class="m">t<sub>setup</sub>=10ns</span> و مجموعِ تأخیر مسیر+کلاک‌به‌خروجی <span class="m">15ns</span>، حداقل دوره <span class="m">T<sub>clk,min</sub>=25ns</span> است؛ یعنی <span class="m">f<sub>clk,max</sub>=40MHz</span>. اگر <span class="m">t<sub>hold</sub></span> از مسیرِ کوتاهِ کلاک‌به‌خروجی رد نشود، مدار در فرکانس پایین هم خراب می‌شود (Hold به فرکانس ربطی ندارد، به کوتاه‌ترین مسیر ربط دارد).</div>
   <h3>۱-ج) مثال حل‌شدهٔ کامل — همان مثال کلاسیک جزوهٔ اصلی</h3>
   <p><b>صورت:</b> <span class="m">F = AB + ĀC</span> با تأخیر <span class="m">AND = NOT = 1ns</span> و <span class="m">OR = 2ns</span>. ورودی <span class="m">A</span> از ۱ به ۰ می‌افتد و <span class="m">B=C=1</span> ثابت‌اند. <span class="m">Glitch</span> را پیدا و حذف کن.</p>
   <div class="fig">
@@ -462,8 +463,17 @@
   <h3>۲-الف) قضیه‌ها</h3>
   <ul>
     <li><b>لچ</b> سطح‌حساس است (تا وقتی سطح فعال برقرار است خروجی دنبال ورودی است)؛ <b>فلیپ‌فلاپ</b> لبه‌حساس است (فقط در لحظهٔ لبه نمونه‌برداری می‌کند). لچ <span class="m">SR</span> با <span class="m">NAND</span> متقاطع، ورودی فعال‌صفر می‌گیرد؛ لچ <span class="m">D</span> (S= D، R= D̄) در سطح فعال شفاف است.</li>
-    <li>فلیپ‌فلاپ لبه‌ایِ <span class="m">D</span> از دو لچِ <span class="m">master–slave</span> ساخته می‌شود؛ در لبه نمونه می‌گیرد و خروجی‌اش تا لبهٔ بعدی ثابت می‌ماند. همین ثابت‌ماندن، دلیلِ «record هم‌زمان» در مدارهای ترتیبی است.</li>
+    <li>فلیپ‌فلاپ لبه‌ایِ <span class="m">D</span> از دو لچِ <span class="m">master–slave</span> ساخته می‌شود؛ در لبه نمونه می‌گیرد و خروجی‌اش تا لبهٔ بعدی ثابت می‌ماند. همین ثابت‌ماندن، دلیلِ «نمونه‌برداری هم‌زمان» در مدارهای ترتیبی است.</li>
   </ul>
+  <table class="ltrtab">
+    <tr><th colspan="4">SR Latch (NOR، ورودی فعال‌با‌۱)</th></tr>
+    <tr><th>S</th><th>R</th><th>Q⁺</th><th>نام</th></tr>
+    <tr><td>0</td><td>0</td><td>Q (قبلی)</td><td>Hold</td></tr>
+    <tr><td>0</td><td>1</td><td>0</td><td>Reset</td></tr>
+    <tr><td>1</td><td>0</td><td>1</td><td>Set</td></tr>
+    <tr><td>1</td><td>1</td><td>×</td><td>ممنوع (هر دو خروجی ۰ می‌شوند)</td></tr>
+  </table>
+  <p class="small">در لچِ <span class="m">NAND</span>یِ متقاطع ورودی‌ها فعال‌صفرند (<span class="m">S̄,R̄</span>) و سطر ممنوع <span class="m">S̄=R̄=0</span> است؛ جدول را با سطح فعالِ درست بخوان.</p>
   <div class="formula"><span class="lbl">معادلهٔ مشخصه (Q⁺ = حالت بعدی):</span>
     D: Q⁺=D &nbsp;|&nbsp; T: Q⁺=T⊕Q &nbsp;|&nbsp; JK: Q⁺=JQ̄+K̄Q &nbsp;|&nbsp; SR: Q⁺=S+R̄Q ‏(SR≠11 معتبر)</div>
   <table class="ltrtab">
@@ -544,6 +554,22 @@
   <div class="formula"><span class="lbl">الگوی کلی شمارندهٔ دودویی با T:</span>
     T<sub>0</sub>=1 ، T<sub>1</sub>=Q<sub>0</sub> ، T<sub>2</sub>=Q<sub>0</sub>Q<sub>1</sub> ، … ، T<sub>i</sub>=Q<sub>0</sub>Q<sub>1</sub>…Q<sub>i−1</sub></div>
   <p><b>نسخهٔ Mod-5:</b> اگر همین شمارنده را با دیکودِ حالتِ ۵ (<span class="m">101</span>) و <span class="m">Clear</span> ناهمگام ببندی، دنبالهٔ اصلی <span class="m">0,1,2,3,4,0,…</span> می‌شود (<span class="m">Mod=5</span>) و حالتِ ۵ فقط یک اسپایکِ تأخیری است. با <span class="m">Clear</span> همگام، حالتِ ۵ یک سیکل کامل می‌ماند و خروجیِ دیکودِ ۵ یک کلاک فعال می‌شود. خیلی از گزینه‌های غلط دقیقاً روی همین «یک سیکل ماندن یا نماندن» فرق دارند (الگوی ۲۰۲۳/۱۴۰۲Q67 و ۱۴۰۴Q65).</p>
+  <h4>مثال زمانی شمارندهٔ ریپل (۳بیتی)</h4>
+  <p>هر فلیپ‌فلاپ از لبهٔ <span class="m">Q</span> قبلی کلاک می‌گیرد و تأخیر هر مرحله <span class="m">t<sub>FF</sub></span> است. دنبالهٔ عددی همان ۰ تا ۷ است، اما خروجیِ بیت دوم دیرتر از بیت صفر عوض می‌شود:</p>
+  <table class="ltrtab">
+    <tr><th>لبهٔ ورودی</th><th>حالت نهایی (بعد از تثبیت)</th><th>حالت‌های گذار هنگام رسیدن بیت‌ها</th><th>نکته</th></tr>
+    <tr><td>۱</td><td>001</td><td>—</td><td>فقط Q0 عوض می‌شود</td></tr>
+    <tr><td>۲</td><td>010</td><td>000 ← 010</td><td>Q0 می‌افتد، بعد Q1 بالا می‌رود؛ دیکودرِ ۰ اسپایک می‌زند</td></tr>
+    <tr><td>۳</td><td>011</td><td>—</td><td>Q0 بالا می‌رود، لبهٔ پایین‌رونده‌ای به Q1 نمی‌رسد</td></tr>
+    <tr><td>۴</td><td>100</td><td>010 ← 000 ← 100</td><td>آبشارِ کامل: Q0↓، Q1↓، Q2↑ — بدترین Glitch روی دیکودرها</td></tr>
+  </table>
+  <p class="small">نتیجهٔ امتحانی: در ریپل، «عددِ لحظه‌ایِ» خروجی در بازهٔ <span class="m">≈n·t<sub>FF</sub></span> بعد از هر لبه معتبر نیست و هر دیکودری روی خروجی Glitch می‌گیرد — دلیلِ برتری شمارندهٔ سنکرون در سؤال‌های سرعت.</p>
+  <h4>جدول حالت Mod-5 سنکرون (با برگشت خودآغازگر از حالت‌های بلااستفاده)</h4>
+  <table class="ltrtab">
+    <tr><th>حالت فعلی (Q2Q1Q0)</th><td>000</td><td>001</td><td>010</td><td>011</td><td>100</td><td>101</td><td>110</td><td>111</td></tr>
+    <tr><td>حالت بعدی (Mod-5)</td><td>001</td><td>010</td><td>011</td><td>100</td><td>000</td><td>000</td><td>000</td><td>000</td></tr>
+  </table>
+  <p class="small">حالت‌های <span class="m">101,110,111</span> بلااستفاده‌اند؛ با قرارداد پایین آن‌ها به <span class="m">000</span> مدار خودآغازگر است (از هر حالت روشن‌شدن به دنبالهٔ اصلی برمی‌گردد). در طراحی با <span class="m">D</span> همین جدول را روی کارنو می‌بری و <span class="m">D<sub>i</sub></span>ها را می‌سازی (خانه‌های بلااستفاده <span class="m">Don't Care</span>‌اند مگر خودآغازگری را با همان قرارداد قفل کرده باشی).</p>
   <div class="note"><b>شمارنده‌های خاص (کم‌حجم ولی سؤال‌ساز):</b> <span class="m">Ring</span> با یک بیت ۱ِ چرخان: <span class="m">Mod=n</span>. <span class="m">Johnson</span> (حلقهٔ پیچیده): <span class="m">Mod=2n</span>. <span class="m">LFSR</span>: دنبالهٔ شبه‌تصادفی با طول <span class="m">2<sup>n</sup>−1</span> (حالت همه‌صفر قفل است و نباید وارد شود).</div>
   <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md2</span> ص ۴۸–۶۶ (تحلیل شمارندهٔ سنکرون و ریپل، جدول حالت بعدی) و ص ۱۰۲ (آی‌سی شمارنده با <span class="m">Load/Up-Down/PRESET/CLR</span>)؛ ثبات شیفت: <span class="m">md2</span> ص ۱۸–۳۰. سؤال واقعی: ۱۴۰۱Q72، ۱۴۰۲Q67، ۱۴۰۴Q65.</div>
 </section>
