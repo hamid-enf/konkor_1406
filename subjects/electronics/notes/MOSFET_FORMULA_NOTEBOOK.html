@@ -74,11 +74,11 @@
 
 <header class="top">
   <h1>جزوهٔ فرمولی <span class="m">MOSFET</span></h1>
-  <p>جزوهٔ کامل <span class="m">MOSFET</span> (بخش‌های ۱ تا ۴) — مبانی، آینه و زوج تفاضلی، چندطبقه/فیدبک/آپ‌امپ، فرکانس و سوئینگ &nbsp;|&nbsp; نسخهٔ قابل چاپ (<span class="m">A4</span>)؛ قرارداد نمادها مثل جزوهٔ مازفت (<span class="m">V<sub>eff</sub></span> و <span class="m">k = ½μC<sub>ox</sub>(W/L)</span>) و اسم دوم هر پارامتر در بخش ۰ آمده است. بخش <span class="m">BJT</span> جدا و بعد از این می‌آید.</p>
+  <p>جزوهٔ کامل <span class="m">MOSFET</span> (بخش‌های ۰ تا ۱۸) — قرارداد نام‌ها، مبانی <span class="m">NMOS/PMOS</span>، ناحیه و مدل‌ها، طبقات <span class="m">CS/CG/CD</span>، بایاس، دیودمتصل/کسکود، آینه‌ها، زوج تفاضلی، چندطبقه/فیدبک/آپ‌امپ، فرکانس/سوئینگ/گذرا، با مثال عددی هر بخش، چک‌لیست نهایی و نقشهٔ سؤال‌های ارشد و دکتری &nbsp;|&nbsp; نسخهٔ قابل چاپ (<span class="m">A4</span>)؛ قرارداد نمادها مثل جزوهٔ مازفت (<span class="m">V<sub>eff</sub></span> و <span class="m">k = ½μC<sub>ox</sub>(W/L)</span>) و اسم دوم هر پارامتر در بخش ۰. این فایل فقط <span class="m">MOSFET</span> است؛ <span class="m">BJT</span> در جزوهٔ جدا و بعد از تمرین‌های این بخش می‌آید.</p>
 </header>
 
 <section class="toc">
-  <h2>فهرست بخش ۱</h2>
+  <h2>فهرست جزوهٔ <span class="m">MOSFET</span> (بخش‌های ۰ تا ۱۸)</h2>
   <ul>
     <li><a href="#names">۰ — نام‌ها و قراردادها (اسم دوم هر پارامتر)</a></li>
     <li><a href="#nmos">۱ — <span class="m">NMOS</span>: نماد، معادله‌های جریان، ناحیه‌ها</a></li>
@@ -88,8 +88,8 @@
     <li><a href="#cs">۵ — سورس مشترک <span class="m">(CS)</span></a></li>
     <li><a href="#cg">۶ — گیت مشترک <span class="m">(CG)</span></a></li>
     <li><a href="#cd">۷ — درین مشترک / سورس‌فالوئر <span class="m">(CD)</span></a></li>
-    <li><a href="#diode">۸ — اتصال دیودی و کسکود (خلاصهٔ فرمولی)</a></li>
-    <li><a href="#bias">۸ب — بایاس DC و تقسیم مقاومتی</a></li>
+    <li><a href="#bias">۸ — بایاس DC و تقسیم مقاومتی</a></li>
+    <li><a href="#diode">۸ب — اتصال دیودی و کسکود (خلاصهٔ فرمولی)</a></li>
     <li><a href="#mirrors">۹ — آینه‌های جریان (ساده، کسکود، ویدلر)</a></li>
     <li><a href="#diff">۱۰ — زوج تفاضلی و CMRR</a></li>
     <li><a href="#multistage">۱۱ — تقویت‌کنندهٔ چندطبقه و آپ‌امپ دوطبقهٔ میلر</a></li>
@@ -98,6 +98,8 @@
     <li><a href="#freq">۱۴ — پاسخ فرکانسی: قطع پایین و بالا</a></li>
     <li><a href="#swing">۱۵ — سوئینگ و توان</a></li>
     <li><a href="#transient">۱۶ — گذراهای خازنی و تخلیه با MOSFET</a></li>
+    <li><a href="#checklist">۱۷ — چک‌لیست نهایی حل سؤال (موتور ۵ قدم)</a></li>
+    <li><a href="#qmap">۱۸ — نقشهٔ سؤال‌های ارشد و دکتری به بخش‌های جزوه</a></li>
   </ul>
 </section>
 
@@ -309,6 +311,7 @@
     <tr><td>مقاومت خروجی (درین)</td><td class="f">R<sub>out</sub> = R<sub>D</sub> ∥ R<sub>L</sub></td><td class="f">R<sub>out</sub> ≈ R<sub>D</sub>∥R<sub>L</sub>∥[r<sub>o</sub>(1+(g<sub>m</sub>+g<sub>mb</sub>)R<sub>S</sub>)]</td></tr>
   </table>
   <div class="note"><b>نکته‌ها:</b> علامت منفی یعنی خروجی ۱۸۰° اختلاف فاز دارد. اگر <span class="m">g<sub>m</sub>R<sub>S</sub>≫1</span> باشد <span class="m">A<sub>v</sub>≈−R′<sub>D</sub>/R<sub>S</sub></span> (نسبت مقاومتی، مستقل از <span class="m">g<sub>m</sub></span>). مقاومت سورس فقط وقتی حذف می‌شود که خازن بای‌پس واقعاً آن را در باند موردنظر اتصال‌کوتاه کند.</div>
+<div class="ok"><b>مثال عددی جامع — زنجیرهٔ کاملِ بایاس ← بهره (الگوی ثابت سؤال‌ها):</b> <span class="m">V<sub>G</sub>=2.5V</span>، <span class="m">k=1mA/V²</span>، <span class="m">V<sub>T</sub>=1V</span>، <span class="m">R<sub>S</sub>=1kΩ</span> ⇒ <span class="m">I<sub>D</sub>=0.677mA</span>، <span class="m">V<sub>eff</sub>=0.823V</span>، <span class="m">g<sub>m</sub>=1.646mS</span>. با <span class="m">R<sub>D</sub>=5kΩ</span> و <span class="m">R<sub>L</sub>=10kΩ</span> (پس <span class="m">R′<sub>D</sub>=3.33kΩ</span>): اگر <span class="m">λ=0</span> باشد <span class="m">A<sub>v</sub>=−5.49</span>؛ اگر <span class="m">λ=0.1</span> باشد <span class="m">r<sub>o</sub>=14.8kΩ</span>، بارِ مؤثر <span class="m">R′<sub>D</sub>∥r<sub>o</sub>=2.71kΩ</span> و <span class="m">A<sub>v</sub>=−4.48</span>. ترتیب همیشه: <span class="m">DC ← V<sub>eff</sub> و g<sub>m</sub> ←</span> بارِ دیده‌شده ← بهره.</div>
 </section>
 
 <!-- ============ 6 CG ============ -->
@@ -356,11 +359,12 @@
   </table>
   <div class="note"><b>نکته‌ها:</b> بهره مثبت و همیشه &lt;۱ است؛ اگر <span class="m">g<sub>m</sub>R′=9</span> باشد بهره دقیقاً <span class="m">0.9</span> است. اثر بدنه بهره را کم می‌کند (چون <span class="m">v<sub>bs</sub>=−v<sub>out</sub></span> می‌شود). <span class="m">CD</span> بافر ولتاژ است: مقاومت ورودی بالا، خروجی پایین.</div>
   <div class="ok"><b>حفظ سریع برای هر سه طبقه:</b> خروجیِ «جهت جریان» را می‌دهد — سورس مشترک: جریان از مقاومت درین می‌گذرد و علامت منفی می‌شود؛ گیت مشترک: جریانِ ورودیِ سورس مستقیم به درین منتقل می‌شود (مثبت)؛ درین مشترک: ولتاژ سورس دنبالِ گیت می‌رود (مثبت، کمتر از یک).</div>
+<div class="ok"><b>مثال عددی <span class="m">CG/CD</span> با همان نقطهٔ کار بالا</b> (<span class="m">g<sub>m</sub>=1.646mS</span>، <span class="m">r<sub>o</sub>=14.8kΩ</span>، و با فرض <span class="m">g<sub>mb</sub>=0.2g<sub>m</sub></span>): در <span class="m">CG</span> بهره <span class="m">A<sub>v</sub>≈+4.48</span> (همان بزرگیِ <span class="m">CS</span>، علامت مثبت) و <span class="m">R<sub>in</sub>≈1/(g<sub>m</sub>+g<sub>mb</sub>)≈506Ω</span>. در <span class="m">CD</span> با <span class="m">R′=R<sub>S</sub>∥R<sub>L</sub>=2kΩ</span>: <span class="m">A<sub>v</sub>=g<sub>m</sub>R′/(1+(g<sub>m</sub>+g<sub>mb</sub>)R′)=0.665</span> — نزدیک یک ولی کمتر؛ اثر بدنه دقیقاً همین فاصله تا یک است.</div>
 </section>
 
 <!-- ============ 8b DC bias ============ -->
 <section id="bias">
-  <h2>۸ب — بایاس <span class="m">DC</span>: پیدا کردن نقطهٔ کار مدار واقعی</h2>
+  <h2>۸ — بایاس <span class="m">DC</span>: پیدا کردن نقطهٔ کار مدار واقعی</h2>
   <div class="grid2">
     <div class="fig">
       <img class="circ" src="assets/fig_bias_v3.png" alt="divider bias">
@@ -382,7 +386,7 @@
 
 <!-- ============ 8 diode+cascode ============ -->
 <section id="diode">
-  <h2>۸ — اتصال دیودی و کسکود (خلاصهٔ فرمولی)</h2>
+  <h2>۸ب — اتصال دیودی و کسکود (خلاصهٔ فرمولی)</h2>
   <div class="grid2">
     <div>
       <h3>دیودمتصل (<span class="m">G=D</span>)</h3>
@@ -391,10 +395,15 @@
         <li>همیشه در اشباع است (اگر روشن باشد).</li>
         <li>به‌عنوان بار <span class="m">CS</span>: بهره ≈ <span class="m">−g<sub>m1</sub>/g<sub>m2</sub></span>.</li>
       </ul>
+      <div class="formula"><span class="lbl">بهرهٔ دقیق‌ترِ CS با بار دیودمتصل (بدون تقریب r<sub>o</sub>=∞):</span>
+        A<sub>v</sub> = − g<sub>m1</sub> / ( g<sub>m2</sub>+g<sub>mb2</sub> + g<sub>ds1</sub>+g<sub>ds2</sub> )</div>
+      <ul>
+      </ul>
       <h3>کسکود (<span class="m">CS + CG</span>)</h3>
       <div class="formula">A<sub>v</sub> ≈ −G<sub>m</sub>·R<sub>out</sub> &nbsp;,&nbsp; R<sub>out</sub> ≈ (g<sub>m2</sub>+g<sub>mb2</sub>)·r<sub>o2</sub>·r<sub>o1</sub></div>
       <ul>
         <li><span class="m">G<sub>m</sub></span> کسکود ≈ <span class="m">g<sub>m1</sub></span> (ترانزیستور پایینی ورودی را می‌بیند).</li>
+        <li>فرم دقیق‌تر مقاومت (وقتی پایینِ کسکود مقاومت <span class="m">R<sub>S</sub></span> دارد): <span class="m">R<sub>out</sub> ≈ r<sub>o2</sub> + (g<sub>m2</sub>+g<sub>mb2</sub>)·r<sub>o2</sub>·(r<sub>o1</sub>∥R<sub>S</sub>)</span> — جملهٔ اول وقتی <span class="m">μr<sub>o</sub></span> بزرگ است ناچیز می‌شود.</li>
         <li>اگر <span class="m">r<sub>o</sub>=∞</span>: مقاومت خروجی از بار خارجی (<span class="m">R<sub>L</sub></span> یا <span class="m">R<sub>D</sub></span>) می‌آید.</li>
       </ul>
     </div>
@@ -440,6 +449,7 @@
   <div class="note"><b>اثر بدنه در آینه:</b> اگر بدنهٔ <span class="m">M2</span> به زمین و سورسش روی زمین باشد (<span class="m">V<sub>SB2</sub>=0</span>) خطایی نیست. اگر سورس <span class="m">M2</span> بالای زمین باشد، <span class="m">V<sub>T2</sub></span> بیشتر می‌شود و با <span class="m">V<sub>GS</sub></span> مشترک، جریان خروجی از نسبت ایده‌آل کمتر می‌شود.</div>
   <div class="ok"><b>آینهٔ <span class="m">PMOS</span>:</b> سورس‌ها به <span class="m">V<sub>DD</sub></span>؛ همهٔ فرمول‌ها با <span class="m">V<sub>SD</sub></span> و <span class="m">V<sub>eff,p</sub></span>؛ سقف ولتاژ خروجی <span class="m">V<sub>DD</sub>−V<sub>eff,p</sub></span> است. بدنه به <span class="m">V<sub>DD</sub></span> یعنی بدون اثر بدنه.</div>
 
+  <div class="ok"><b>مثال عددی خطای <span class="m">λ</span> در آینهٔ ساده:</b> دو ترانزیستور هم‌اندازه، <span class="m">λ=0.05/V</span>، <span class="m">V<sub>DS1</sub>=V<sub>GS</sub>=1.3V</span> و <span class="m">V<sub>out</sub>=5V</span>. نسبت واقعی = <span class="m">(1+0.05×5)/(1+0.05×1.3)=1.174</span>؛ یعنی با <span class="m">I<sub>REF</sub>=100µA</span> خروجی <span class="m">117.4µA</span> است، نه ۱۰۰. همین خطای ۱۷٪ی دلیلِ وجودِ آینهٔ کسکود در سؤال‌هاست (بخش بعد).</div>
   <h3>آینهٔ کسکود (<span class="m">Cascode Mirror</span>)</h3>
   <div class="grid2">
     <div class="fig">
@@ -488,6 +498,7 @@
     <tr><td>محدودهٔ خطی ورودی تفاضلی</td><td class="f">|V<sub>id</sub>| ≤ √2·V<sub>eff,Q</sub></td></tr>
     <tr><td>بهره با بار آینه‌ای (تک‌پایانه)</td><td class="f">A<sub>d</sub> = −g<sub>m</sub>·(r<sub>o2</sub>∥r<sub>o4</sub>) &nbsp;→&nbsp; بخش ۱۱</td></tr>
   </table>
+  <div class="ok"><b>مثال عددی زوج تفاضلی:</b> <span class="m">I<sub>SS</sub>=200µA</span>، <span class="m">k=1mA/V²</span> ⇒ هر طرف <span class="m">100µA</span>، <span class="m">V<sub>eff,Q</sub>=0.316V</span>، <span class="m">g<sub>m</sub>=0.632mS</span>. با <span class="m">R<sub>D</sub>=10kΩ</span>: بهرهٔ دوپایانه <span class="m">−6.32</span>، تک‌پایانه <span class="m">−3.16</span>، حد خطی <span class="m">|V<sub>id</sub>|≤0.447V</span>. اگر دم مقاومت <span class="m">R<sub>SS</sub>=100kΩ</span> باشد <span class="m">CMRR≈63</span> (حدود ۳۶dB)؛ با دمِ منبع جریانِ <span class="m">r<sub>o,tail</sub>=1MΩ</span> می‌شود <span class="m">CMRR≈632</span> (حدود ۵۶dB).</div>
   <div class="ok"><b>انتقال بزرگ‌سیگنال زوج:</b> <span class="m">I<sub>D1</sub>−I<sub>D2</sub> = √k·V<sub>id</sub>·√(2I<sub>SS</sub> − k·V<sub>id</sub>²)</span> — در <span class="m">V<sub>id</sub>=0</span> شیبش <span class="m">g<sub>m</sub></span> است و در <span class="m">|V<sub>id</sub>|=√2·V<sub>eff,Q</sub></span> به <span class="m">I<sub>SS</sub></span> می‌رسد (یکی از ترانزیستورها خاموش). اگر دم منبع جریان ایده‌آل نباشد، <span class="m">R<sub>SS</sub></span> را با <span class="m">r<sub>o,tail</sub></span> جایگزین کن: <span class="m">CMRR ≈ g<sub>m</sub>·r<sub>o,tail</sub></span>.</div>
   <div class="note"><b>دام ضریب ۲ (دام موردعلاقهٔ طراح):</b> خروجی «تفاضلی» دو برابر خروجی «تک‌پایانه» است. قبل از هر عددی مشخص کن خروجی از یک درین است یا از اختلاف دو درین. همین‌طور <span class="m">CMRR</span> تک‌پایانه با <span class="m">CMRR</span> تفاضلی فرق دارد.</div>
   <div class="ok"><b>محدودهٔ مد مشترک ورودی (<span class="m">ICMR</span>):</b> پایینش را اشباع منبع دم تعیین می‌کند (<span class="m">V<sub>CM,min</sub> ≈ V<sub>SS</sub>+|V<sub>DS,sat</sub>|<sub>tail</sub>+V<sub>GS</sub></span> برای <span class="m">NMOS</span>) و بالایش را اشباع ترانزیستورهای ورودی (<span class="m">V<sub>D</sub>≥V<sub>G</sub></span> یعنی <span class="m">V<sub>CM,max</sub> ≈ V<sub>DD</sub>−I<sub>D</sub>R<sub>D</sub></span>).</div>
@@ -513,6 +524,18 @@
     <tr><td>قطب غالب (تقریبی)</td><td class="f">f<sub>p1</sub> ≈ 1/[2π(r<sub>o1</sub>∥r<sub>o3</sub>)·C<sub>C</sub>·(1+g<sub>m5</sub>R′<sub>D5</sub>)]</td></tr>
   </table>
   <div class="note"><b>چرا میلر؟</b> <span class="m">C<sub>C</sub></span> بین خروجی و ورودیِ طبقهٔ دوم قرار می‌گیرد؛ بهرهٔ طبقهٔ دوم آن را در ورودی «ضرب» می‌کند (<span class="m">C<sub>Miller</sub>≈C<sub>C</sub>(1+|A<sub>2</sub>|)</span>) و یک قطب غالبِ پایین می‌سازد (جبران فرکانسی). قاعدهٔ طراحی رایج: <span class="m">C<sub>C</sub>≈0.22·C<sub>L</sub></span> تا <span class="m">0.5·C<sub>L</sub></span> و جریان طبقهٔ دوم چند برابر <span class="m">g<sub>m1</sub>/(2πC<sub>C</sub>)</span> برای اسلو و حاشیهٔ فاز.</div>
+
+  <div class="ok"><b>مثال عددی آپ‌امپ میلر:</b> <span class="m">g<sub>m1</sub>=0.2mS</span>، <span class="m">C<sub>C</sub>=2pF</span>، <span class="m">I<sub>SS</sub>=20µA</span>، <span class="m">r<sub>o1</sub>=r<sub>o3</sub>=200kΩ</span>، <span class="m">g<sub>m5</sub>=2mS</span>، <span class="m">R′<sub>D5</sub>=20kΩ</span> ⇒ <span class="m">A<sub>1</sub>=−20</span>، <span class="m">A<sub>2</sub>=−40</span>، <span class="m">A<sub>0</sub>=800</span> (حدود ۵۸dB)؛ <span class="m">GBW=gm1/(2πC<sub>C</sub>)=15.9MHz</span>؛ <span class="m">SR=I<sub>SS</sub>/C<sub>C</sub>=10V/µs</span>؛ پس خروجی <span class="m">1V</span> دامنه را حداکثر تا <span class="m">f<sub>max</sub>=SR/(2π·1)=1.59MHz</span> بدون اعوجاجِ slew دنبال می‌کند.</div>
+
+  <h3>۱۱ب — آپ‌امپ تک‌طبقهٔ ۵ ترانزیستوری (زوج + بار آینه‌ای)</h3>
+  <p>رایج‌ترین آپ‌امپِ یک‌طبقهٔ کتاب‌ها: زوج تفاضلی <span class="m">M1/M2</span> با بارِ آینهٔ جریان <span class="m">M3/M4</span> (خروجی تک‌پایانه) و دم <span class="m">M5</span>. آینه جریانِ تفاضلی را در یک شاخه جمع می‌کند؛ به همین دلیل بهرهٔ تک‌پایانه‌اش دو برابرِ حالتِ بار مقاومتی است:</p>
+  <div class="formula"><span class="lbl">پنج‌ترانزیستوری (ورودی NMOS، بار PMOS):</span>
+    G<sub>m</sub> = g<sub>m1</sub> &nbsp;|&nbsp; A<sub>v</sub> = −g<sub>m1</sub>·(r<sub>o1</sub>∥r<sub>o3</sub>) &nbsp;|&nbsp; SR = I<sub>SS</sub>/C<sub>L</sub> &nbsp;|&nbsp; CMRR ≈ g<sub>m1</sub>·r<sub>o,tail</sub> (مرتبه)</div>
+  <ul>
+    <li>قطب غالب ندارد (جبران میلر لازم نیست)؛ پهنای باندش از <span class="m">1/(2π(r<sub>o1</sub>∥r<sub>o3</sub>)C<sub>L</sub>)</span> می‌آید و در عوض بهره‌اش از آپ‌امپ دوطبقه کمتر است.</li>
+    <li>محدودهٔ مد مشترک ورودی‌اش مثل بخش ۱۰ است با این تفاوت که سقف خروجی با اشباعِ بار آینه‌ای تعیین می‌شود: <span class="m">V<sub>out,max</sub> ≈ V<sub>DD</sub>−V<sub>eff3</sub></span> (برای بار <span class="m">PMOS</span>).</li>
+    <li>دام: چون خروجی تک‌پایانه و آینه‌ای است، بهرهٔ «تفاضلی» تعریف نمی‌شود؛ گزینه‌هایی که <span class="m">−2g<sub>m</sub>R<sub>D</sub></span> می‌دهند مالِ خروجی دوپایانه‌اند.</li>
+  </ul>
 
   <h3 id="feedback">۱۲ — فیدبک (چهار تیپ)</h3>
   <div class="grid2">
@@ -591,14 +614,16 @@
       <h3>قطع بالا — میلر + <span class="m">OCT</span></h3>
       <div class="formula"><span class="lbl">خازن‌های میلر در <span class="m">CS</span> و جمع <span class="m">OCT</span>:</span>
         C<sub>in</sub> = C<sub>gd</sub>(1+g<sub>m</sub>R′<sub>D</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; C<sub>out</sub> ≈ C<sub>gd</sub>(1+1/(g<sub>m</sub>R′<sub>D</sub>)) + C<sub>L</sub> + C<sub>db</sub><br>
-        ω<sub>H</sub> ≈ Σ 1/(R<sub>j</sub>C<sub>j</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>H</sub>=ω<sub>H</sub>/2π &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>T</sub>=g<sub>m</sub>/[2π(C<sub>gs</sub>+C<sub>gd</sub>)]</div>
+        ω<sub>H</sub> ≈ 1 / Σ(R<sub>j</sub>C<sub>j</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>H</sub>=ω<sub>H</sub>/2π &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>T</sub>=g<sub>m</sub>/[2π(C<sub>gs</sub>+C<sub>gd</sub>)]</div>
       <ul>
         <li>مقاومت همراه خازن ورودی: <span class="m">R<sub>sig</sub>∥R<sub>B1</sub>∥R<sub>B2</sub></span>؛ خروجی: <span class="m">R<sub>D</sub>∥R<sub>L</sub></span>.</li>
+        <li><b>توجه (دام رایج):</b> در قطع پایین جمعِ نرخ‌هاست (<span class="m">ω<sub>L</sub>≈Σ1/τ<sub>j</sub></span>)، ولی در قطع بالا یک/جمعِ τهاست (<span class="m">ω<sub>H</sub>≈1/Στ<sub>j</sub></span>). این دو را قاطی نکن؛ اگر فقط یک <span class="m">τ</span> غالب است، هر دو به همان <span class="m">1/τ</span> می‌رسند.</li>
         <li>میلر_in فقط وقتی است که طبقه وارونگر باشد (<span class="m">CS</span>). در <span class="m">CG</span> خازن <span class="m">C<sub>gd</sub></span> در خروجی می‌ماند؛ در <span class="m">CD</span> بهرهٔ گیت‌به‌خروجی نزدیک یک است و میلرِ ورودی نداریم.</li>
       </ul>
     </div>
   </div>
 
+  <div class="ok"><b>مثال عددی قطع پایین و بالا (<span class="m">CS</span>):</b> خازن ورودی <span class="m">1µF</span> با مقاومت دیده‌شدهٔ <span class="m">5kΩ</span> ⇒ <span class="m">31.8Hz</span>؛ خازن خروجی <span class="m">1µF</span> با <span class="m">R<sub>D</sub>+R<sub>L</sub>=15kΩ</span> ⇒ <span class="m">10.6Hz</span>؛ بای‌پس سورس <span class="m">10µF</span> با <span class="m">R<sub>S</sub>∥(1/g<sub>m</sub>)≈375Ω</span> ⇒ <span class="m">42.4Hz</span>. جمع نرخ‌ها: <span class="m">f<sub>L</sub>≈Σ1/(2πR<sub>j</sub>C<sub>j</sub>)≈85Hz</span>. برای قطع بالا با همان طبقه (<span class="m">C<sub>in</sub>=0.75pF</span> با <span class="m">5kΩ</span> و <span class="m">C<sub>out</sub>=1.15pF</span> با <span class="m">5kΩ</span>): <span class="m">τ<sub>in</sub>=3.75ns</span>، <span class="m">τ<sub>out</sub>=5.75ns</span>، پس <span class="m">f<sub>H</sub>≈1/[2π(τ<sub>in</sub>+τ<sub>out</sub>)]≈16.8MHz</span> — دقت کن: بالا «یک/جمع τ» است، پایین «جمع نرخ‌ها».</div>
   <div class="ok"><b>ظرفیت‌های ذاتی (در اشباع):</b> <span class="m">C<sub>gs</sub> ≈ (2/3)·W·L·C<sub>ox</sub></span> و <span class="m">C<sub>gd</sub> ≈ 0</span>؛ در تریود <span class="m">C<sub>gs</sub>=C<sub>gd</sub>≈(1/2)·W·L·C<sub>ox</sub></span>. میلرِ ورودی فقط در طبقهٔ وارونگر (<span class="m">CS</span>) است؛ در <span class="m">CG</span> ظرفیت <span class="m">C<sub>gd</sub></span> در خروجی می‌نشیند و در <span class="m">CD</span> چون <span class="m">v<sub>gd</sub></span> کوچک است اثر میلر روی آن کم می‌شود.</div>
 
   <h3 id="swing">۱۵ — سوئینگ (دامنهٔ خروجی بی‌اعوجاج) و توان</h3>
@@ -611,8 +636,9 @@
     <tr><td>زوج تفاضلی — حد خطی ورودی</td><td class="f">|V<sub>id</sub>|<sub>max</sub> = √2·V<sub>eff,Q</sub></td></tr>
     <tr><td>توان خروجی سینوسی / توان بایاس</td><td class="f">P<sub>out</sub> = V<sub>p</sub>²/(2R<sub>L</sub>) ,&nbsp; P<sub>D</sub> = V<sub>DD</sub>·I<sub>DQ</sub></td></tr>
   </table>
-  <div class="note"><b>قاعدهٔ طراح برای سوئینگ متقارن:</b> نقطهٔ کار را وسطِ دو حدِ بالا و پایین بگذار، نه وسط ریل‌های تغذیه. کسکود یک <span class="m">V<sub>eff</sub></span> اضافه روی حداقل ولتاژ خروجی می‌خواهد (هدروم کمتر از <span class="m">CS</span fashion). بازدهٔ کلاس <span class="m">A</span> با بار مقاومتی حداکثر ۲۵٪ است.</div>
+  <div class="note"><b>قاعدهٔ طراح برای سوئینگ متقارن:</b> نقطهٔ کار را وسطِ دو حدِ بالا و پایین بگذار، نه وسط ریل‌های تغذیه. کسکود یک <span class="m">V<sub>eff</sub></span> اضافه روی حداقل ولتاژ خروجی می‌خواهد (هدروم کمتر از <span class="m">CS</span> ساده). بازدهٔ کلاس <span class="m">A</span> با بار مقاومتی حداکثر ۲۵٪ است.</div>
 
+  <div class="ok"><b>مثال عددی سوئینگ متقارن:</b> <span class="m">V<sub>DD</sub>=5V</span>، <span class="m">I<sub>DQ</sub>=1mA</span>، <span class="m">R<sub>D</sub>=R<sub>L</sub>=2kΩ</span> (پس <span class="m">R′<sub>D</sub>=1kΩ</span>)، <span class="m">V<sub>S</sub>=1V</span> ⇒ <span class="m">V<sub>D</sub>=3V</span>، <span class="m">V<sub>DSQ</sub>=2V</span> و با <span class="m">V<sub>eff</sub>=0.5V</span> (پس <span class="m">g<sub>m</sub>=4mS</span>): حد بالا <span class="m">ΔV<sup>+</sup>=I<sub>DQ</sub>R′<sub>D</sub>=1V</span>، حد پایین <span class="m">ΔV<sup>−</sup>=V<sub>DSQ</sub>−V<sub>eff</sub>=1.5V</span> ⇒ دامنهٔ متقارن <span class="m">V<sub>p</sub>=1V</span>، ورودی متناظر <span class="m">V<sub>in,p</sub>=1/(g<sub>m</sub>R′<sub>D</sub>)=0.25V</span>، توان خروجی <span class="m">V<sub>p</sub>²/(2R<sub>L</sub>)=0.25mW</span> در برابر توان بایاس <span class="m">5mW</span> (بازده ۵٪). نکته: نقطهٔ کار را بینِ همین دو حد وسط بگذار، نه وسط ریل‌ها.</div>
   <h3 id="transient">۱۶ — گذراهای خازنی: تخلیه و شارژ با <span class="m">MOSFET</span></h3>
   <p>روش همیشه یکی است: <span class="m">KCL</span> روی گره خازن (<span class="m">C·dV/dt = −I<sub>MOS</sub>(V)</span>)، ناحیه را در هر لحظه چک کن، بعد انتگرال بگیر.</p>
   <div class="formula"><span class="lbl">تخلیهٔ خازن با <span class="m">MOSFET</span> دیودمتصل (ناحیهٔ اشباع، <span class="m">V(t)&gt;V<sub>T</sub></span>):</span>
@@ -628,14 +654,36 @@
 </section>
 
 
-<section>
-  <h2>ادامهٔ جزوه (بخش‌های بعدی)</h2>
-  <ul>
-    <li><span class="tag">بخش ۵ — بعدی</span> <span class="m">BJT</span> و <span class="m">BiCMOS</span> با همان قالب (شکل + فرمول + نکته) — بعد از تثبیت کامل <span class="m">MOSFET</span> و تمرین‌هایش</li>
-  </ul>
-  <p style="color:var(--mut);font-size:14px">روش استفاده: این صفحه را چاپ کن و کنار دستت بگذار؛ هر سؤال را اول با موتورِ قدمِ صفر تا ۴ (تشخیص ناحیه ← <span class="m">DC</span> ← مدل <span class="m">AC</span> ← روش ← کنترل) حل کن، بعد گزینه‌ها را ببین. فرمولِ بی‌شرط نزن: کنار هر فرمولِ این جزوه شرط اعتبارش نوشته شده است.</p>
+<section id="checklist">
+  <h2>۱۷ — چک‌لیست نهایی حل سؤال (موتور ۵ قدم)</h2>
+  <ol>
+    <li><b>قدم ۰ — پایانه و قطبیت:</b> نوع هر ترانزیستور و سورسش را از فلش مشخص کن؛ در <span class="m">PMOS</span> همه‌چیز را با <span class="m">V<sub>SG</sub>, V<sub>SD</sub></span> مثبت بنویس و آخر کار علامت را برگردان.</li>
+    <li><b>قدم ۱ — DC و ناحیه:</b> جریان‌های سری را برابر بنویس، ناحیه حدس بزن (معمولاً اشباع)، حل کن، شرط ناحیه را چک کن؛ نشد، تریود/قطع را امتحان کن. بعد <span class="m">g<sub>m</sub>=2I<sub>D</sub>/V<sub>eff</sub></span> و <span class="m">r<sub>o</sub></span> را بگیر.</li>
+    <li><b>قدم ۲ — مدل AC:</b> منبع ولتاژ DC = اتصال‌کوتاه، جریان DC = مدارباز، گیت = جریان صفر. برای هر مقاومت بپرس: «جریان سیگنال دارد یا نه؟» مقاومتِ بی‌جریان از تقسیم ولتاژ حذف می‌شود.</li>
+    <li><b>قدم ۳ — ارزان‌ترین روشِ معتبر:</b> تقارن + تحریک تفاضلی ← نیم‌مدار؛ درین‌مشترک/دیودمتصل ← <span class="m">1/g<sub>m</sub></span>؛ <span class="m">r<sub>o</sub></span> متناهی ← انتقال <span class="m">μ</span>؛ <span class="m">R<sub>in</sub>/R<sub>out</sub></span> ← تست‌سورس؛ فیدبک ← بارگذاری دوپورتی، بعد <span class="m">(1+Aβ)</span>؛ خازن ← <span class="m">SCTC/OCT</span>. هیچ‌کدام تمیز نبود ← KCL کامل (همیشه جواب می‌دهد).</li>
+    <li><b>قدم ۴ — کنترل ۳۰ثانیه‌ای:</b> واحدها؟ علامت با شهود می‌خواند؟ حدهای <span class="m">λ=0</span> و <span class="m">RD→∞</span>؟ ناحیه در نقاط حدی سوئینگ؟ اگر جوابت دقیقاً یکی از گزینه‌های دامیِ ضریب ۲/علامت است، همان‌جا توقف و قدم ۲ را بازبینی کن.</li>
+  </ol>
+  <div class="note"><b>دامِ ثابتِ ضریب ۲:</b> اگر سؤال <span class="m">μC<sub>ox</sub>(W/L)</span> داده، یا <span class="m">½</span> سرش بگذار یا <span class="m">k</span> را دو برابر بگیر؛ هر دو به یک <span class="m">I<sub>D</sub></span> می‌رسند. ضریب <span class="m">½</span> را دوبار نیاور (بخش ۰).</div>
 </section>
 
+<section id="qmap">
+  <h2>۱۸ — نقشهٔ سؤال‌های ارشد و دکتری به بخش‌های جزوه</h2>
+  <p>شماره‌ها از سند مادرِ الگوها (<span class="m">DESIGNER_PATTERNS_AND_BASE_NOTES_1395_1405</span>) و بانک استخراج‌شدهٔ سؤال‌ها آمده‌اند؛ «جزوه Q» یعنی سؤال‌های جزوهٔ مازفت مرجع. این جدول نقشهٔ تمرین است، نه تضمینِ طرح سؤال ۱۴۰۶:</p>
+  <table>
+    <tr><th>بخش جزوه</th><th>خانوادهٔ سؤال</th><th>نمونه‌های بانک</th></tr>
+    <tr><td>۱ تا ۳</td><td>ناحیه، بایاس و پشتهٔ سری (<span class="m">M<sub>eq</sub></span>)</td><td>جزوه <span class="m">Q32/Q33</span>؛ ارشد ۱۴۰۲/Q58 (بایاس <span class="m">BiCMOS</span>، مشترک با <span class="m">BJT</span>)</td></tr>
+    <tr><td>۵ تا ۷</td><td>طبقات پایه، بارگذاری و اثر خازن بای‌پس</td><td>جزوه <span class="m">Q44–Q47, Q59–Q64</span>؛ ارشد ۱۴۰۱/Q64؛ ارشد ۱۴۰۵/Q60 (دنبال‌کنندهٔ سورس)؛ دکتری ۱۴۰۴/Q46 (بدنه در <span class="m">CD</span>)</td></tr>
+    <tr><td>۸ب</td><td>دیودمتصل، کسکود و <span class="m">R<sub>out</sub></span></td><td><span class="m">Q80, Q93–Q99</span> (حدود <span class="m">122Ω</span>)؛ <span class="m">Q100</span> گین‌بوستینگ (<span class="m">−1364</span>)؛ دکتری <span class="m">1404/Q43</span> (حدود <span class="m">200kΩ</span>)؛ دکتری <span class="m">1405/Q42</span></td></tr>
+    <tr><td>۹</td><td>آینه‌ها با <span class="m">λ</span> و دژنراسیون سورس</td><td>ارشد ۱۴۰۳/Q58؛ ارشد ۱۴۰۲/Q57 (حلقهٔ خودبایاس)؛ دکتری ۱۴۰۴/Q44؛ دکتری ۱۴۰۵/Q43</td></tr>
+    <tr><td>۱۰</td><td>زوج تفاضلی، ضریب ۲ و <span class="m">CMRR</span></td><td><span class="m">Q82</span> با بهرهٔ <span class="m">−(√2/2)·gm·RD</span>؛ دکتری <span class="m">1403/Q50</span> (دم <span class="m">R∥C</span>)؛ دکتری <span class="m">1404/Q51</span> (بار آینهٔ نامتقارن)؛ دکتری <span class="m">1405/Q49/Q50</span></td></tr>
+    <tr><td>۱۱ و ۱۳</td><td>چندطبقه، آپ‌امپ میلر و بارگذاری طبقات</td><td>دکتری ۱۴۰۳/Q53 (بارگذاری)؛ ارشد ۱۴۰۴/Q61 (کسکود دوطبقه)؛ ارشد ۱۴۰۵/Q63 (فیدبک شنت‌شنت)؛ دکتری ۱۴۰۵/Q54 (سه‌طبقه)</td></tr>
+    <tr><td>۱۲</td><td>فیدبک چهارتیپ و <span class="m">(1+Aβ)</span></td><td>ارشد ۱۴۰۴/Q62؛ ارشد ۱۴۰۵/Q64 (بهره و فاز)؛ دکتری ۱۴۰۴/Q55 (تشخیص نوع)</td></tr>
+    <tr><td>۱۴</td><td>فرکانس پایین/بالا (<span class="m">SCTC/OCT</span>)</td><td>دکتری ۱۴۰۳/Q50–Q52 (خوشهٔ تک‌خازنی)؛ دکتری ۱۴۰۴/Q49 (جایگشت خازن‌ها از <span class="m">R<sub>i</sub>C<sub>i</sub></span>)</td></tr>
+    <tr><td>۱۵</td><td>سوئینگ متقارن</td><td>دکتری ۱۳۹۷/Q38 و Q45؛ ارشد ۱۴۰۴/Q63 (حد سوئینگ <span class="m">CE</span>، مشترک با <span class="m">BJT</span>)</td></tr>
+    <tr><td>۱۶</td><td>تخلیهٔ خازن و خروج از اشباع</td><td>دکتری ۱۴۰۵/Q44 (‏۰/۵s‎)؛ ارشد ۱۴۰۵/Q58؛ جزوه <span class="m">Q29/Q30</span></td></tr>
+  </table>
+  <div class="note"><b>دامنهٔ صداقت این نقشه:</b> سؤال‌های <span class="m">BJT</span>، دیود/زنر و کلاس‌A در این فایل نیستند و در جزوهٔ <span class="m">BJT</span> (بعد از تمرین‌های این بخش) پوشش داده می‌شوند؛ ردیف‌هایی که بالا «مشترک با <span class="m">BJT</span>» خورده‌اند فقط برای کامل‌بودن نقشهٔ تمرین آمده‌اند. روش استفاده: این صفحه را چاپ کن و کنار دستت بگذار؛ هر سؤال را اول با موتورِ قدمِ صفر تا ۴ حل کن، بعد گزینه‌ها را ببین.</div>
+</section>
 </div>
 </body>
 </html>
