@@ -74,6 +74,7 @@
     <li><a href="#cg">۶ — گیت مشترک <span class="m">(CG)</span></a></li>
     <li><a href="#cd">۷ — درین مشترک / سورس‌فالوئر <span class="m">(CD)</span></a></li>
     <li><a href="#diode">۸ — اتصال دیودی و کسکود (خلاصهٔ فرمولی)</a></li>
+    <li><a href="#bias">۸ب — بایاس DC و تقسیم مقاومتی</a></li>
     <li><a href="#mirrors">۹ — آینه‌های جریان (ساده، کسکود، ویدلر)</a></li>
     <li><a href="#diff">۱۰ — زوج تفاضلی و CMRR</a></li>
     <li><a href="#multistage">۱۱ — تقویت‌کنندهٔ چندطبقه و آپ‌امپ دوطبقهٔ میلر</a></li>
@@ -202,6 +203,7 @@
     </div>
   </div>
   <div class="note"><b>دام‌ها:</b> <span class="m">V<sub>DS</sub>=0</span> یعنی جریان صفر ولی ناحیه «تریود» است؛ اول روشن/خاموش، بعد ناحیه؛ اگر <span class="m">λ</span> داده نشده، <span class="m">λ=0</span> بگیر؛ سر باتری را دقیق بخوان (یک جابه‌جایی = علامت برعکس).</div>
+  <div class="ok"><b>کانال کوتاه و زیرآستانه (بیشتر در سطح دکتری):</b> با اشباع سرعت، <span class="m">I<sub>D,sat</sub> ≈ k·V<sub>eff</sub><sup>α</sup></span> با <span class="m">α</span> بین ۱ (کانال کاملاً کوتاه) تا ۲ (بلند) می‌شود و <span class="m">g<sub>m</sub> = α·I<sub>D</sub>/V<sub>eff</sub></span> (به‌جای <span class="m">2I<sub>D</sub>/V<sub>eff</sub></span>). در زیرآستانه <span class="m">I<sub>D</sub> ∝ exp[V<sub>GS</sub>/(nV<sub>T</sub>)]</span> و <span class="m">g<sub>m</sub>/I<sub>D</sub> = 1/(nV<sub>T</sub>)</span> است؛ اگر سؤال <span class="m">α</span> یا <span class="m">n</span> داد، فقط همین جایگزینی را در <span class="m">g<sub>m</sub></span> بکن و بقیهٔ روش ناحیه‌ها سر جایش می‌ماند.</div>
 </section>
 
 <!-- ============ 4 models ============ -->
@@ -251,6 +253,7 @@
         <li>اگر بدنه به سورس بسته باشد ⇒ <span class="m">v<sub>bs</sub>=0</span> ⇒ <span class="m">g<sub>mb</sub></span> حذف می‌شود.</li>
         <li>در سورس‌فالوئر با بدنه روی زمین: اثر بدنه <span class="m">g<sub>m</sub></span> را به <span class="m">g<sub>m</sub>+g<sub>mb</sub></span> «اضافه» نمی‌کند؛ در مخرج می‌نشیند (بخش <span class="m">CD</span>).</li>
         <li><span class="m">g<sub>mb</sub></span> معمولاً کسری از <span class="m">g<sub>m</sub></span> است: <span class="m">g<sub>mb</sub> = χ·g<sub>m</sub></span> با <span class="m">χ≈0.1–0.3</span>.</li>
+        <li>ضریب بدنه دقیقاً: <span class="m">χ = γ/[2√(2φ<sub>F</sub>+V<sub>SB</sub>)]</span> — یعنی <span class="m">g<sub>mb</sub>=χ·g<sub>m</sub></span> از بایاس بدنه می‌آید، نه یک عدد ثابت.</li>
       </ul>
     </div>
   </div>
@@ -340,6 +343,28 @@
   <div class="ok"><b>حفظ سریع برای هر سه طبقه:</b> خروجیِ «جهت جریان» را می‌دهد — سورس مشترک: جریان از مقاومت درین می‌گذرد و علامت منفی می‌شود؛ گیت مشترک: جریانِ ورودیِ سورس مستقیم به درین منتقل می‌شود (مثبت)؛ درین مشترک: ولتاژ سورس دنبالِ گیت می‌رود (مثبت، کمتر از یک).</div>
 </section>
 
+<!-- ============ 8b DC bias ============ -->
+<section id="bias">
+  <h2>۸ب — بایاس <span class="m">DC</span>: پیدا کردن نقطهٔ کار مدار واقعی</h2>
+  <div class="grid2">
+    <div class="fig">
+      <img class="circ" src="assets/fig_bias.png" alt="divider bias">
+      <div class="cap">بایاس تقسیم مقاومتی با مقاومت سورس — چون جریان گیت صفر است، تقسیم بارگذاری نمی‌شود و <span class="m">V<sub>G</sub></span> دقیقاً از نسبت مقاومت‌هاست.</div>
+    </div>
+    <div>
+      <div class="formula"><span class="lbl">ولتاژ گیت و <span class="m">KVL</span> حلقهٔ ورودی:</span>
+        V<sub>G</sub> = V<sub>DD</sub>·R<sub>2</sub>/(R<sub>1</sub>+R<sub>2</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; I<sub>D</sub> = k(V<sub>G</sub> − I<sub>D</sub>R<sub>S</sub> − V<sub>T</sub>)²</div>
+      <div class="formula"><span class="lbl">حل بسته (ریشهٔ فیزیکی):</span>
+        √I<sub>D</sub> = [ −1/√k + √(1/k + 4R<sub>S</sub>(V<sub>G</sub>−V<sub>T</sub>)) ] / (2R<sub>S</sub>)</div>
+      <ul>
+        <li>بعد از <span class="m">I<sub>D</sub></span>: <span class="m">V<sub>eff</sub>=√(I<sub>D</sub>/k)</span>، <span class="m">g<sub>m</sub>=2I<sub>D</sub>/V<sub>eff</sub></span>، و قدم ۳ تشخیص ناحیه با <span class="m">V<sub>D</sub>=V<sub>DD</sub>−I<sub>D</sub>R<sub>D</sub></span> و <span class="m">V<sub>S</sub>=I<sub>D</sub>R<sub>S</sub></span>.</li>
+        <li>بایاس با مقاومت گیت به درین: چون <span class="m">I<sub>G</sub>=0</span>، <span class="m">V<sub>G</sub>=V<sub>D</sub></span> و <span class="m">V<sub>GS</sub>=V<sub>D</sub>−I<sub>D</sub>R<sub>S</sub></span> (فیدبک <span class="m">DC</span> نقطهٔ کار را پایدار می‌کند).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note"><b>دام ریشهٔ دوم:</b> معادلهٔ <span class="m">I<sub>D</sub></span> دو ریشه می‌دهد؛ ریشهٔ بزرگ‌تر معمولاً <span class="m">V<sub>GS</sub>&lt;V<sub>T</sub></span> می‌دهد (خاموش) و باید رد شود. جواب نهایی را همیشه با چکِ <span class="m">V<sub>eff</sub>&gt;0</span> و <span class="m">V<sub>DS</sub>≷V<sub>eff</sub></span> کنترل کن.</div>
+</section>
+
 <!-- ============ 8 diode+cascode ============ -->
 <section id="diode">
   <h2>۸ — اتصال دیودی و کسکود (خلاصهٔ فرمولی)</h2>
@@ -371,6 +396,7 @@
     <li>شرط: گیت با بایاس <span class="m">AC</span> ثابت باشد.</li>
     <li>تست‌سورس: مقاومت خروجی = <span class="m">v<sub>t</sub>/i<sub>t</sub></span> با اعمال منبع تست به پایانهٔ خروجی.</li>
   </ul>
+  <div class="ok"><b>روش تست‌سورس (برای هر <span class="m">R<sub>out</sub></span>):</b> ۱) منابع مستقل AC را صفر کن (ولتاژ = اتصال‌کوتاه، جریان = مدارباز). ۲) منبع تست <span class="m">v<sub>t</sub></span> به پایانهٔ خروجی بزن و <span class="m">i<sub>t</sub></span> برگشتی را بنویس. ۳) <span class="m">R<sub>out</sub>=v<sub>t</sub>/i<sub>t</sub></span>. در بیشتر مدارهای این جزوه همین سه قدم از فرمول‌های انتقال <span class="m">μ</span> سریع‌تر و بی‌خطاتر است.</div>
   <div class="note"><b>دام مشترک این فصل:</b> شاخه‌ای که با منبع جریان ایده‌آل بسته شده، جریان سیگنال ندارد؛ مقاومت دیودیِ آن شاخه در بهره وارد نمی‌شود. قبل از جایگزینی <span class="m">1/g<sub>m</sub></span> بپرس: «جریان از این مقاومت می‌گذرد؟»</div>
 </section>
 
@@ -447,6 +473,7 @@
     <tr><td>محدودهٔ خطی ورودی تفاضلی</td><td class="f">|V<sub>id</sub>| ≤ √2·V<sub>eff,Q</sub></td></tr>
     <tr><td>بهره با بار آینه‌ای (تک‌پایانه)</td><td class="f">A<sub>d</sub> = −g<sub>m</sub>·(r<sub>o2</sub>∥r<sub>o4</sub>) &nbsp;→&nbsp; بخش ۱۱</td></tr>
   </table>
+  <div class="ok"><b>انتقال بزرگ‌سیگنال زوج:</b> <span class="m">I<sub>D1</sub>−I<sub>D2</sub> = √k·V<sub>id</sub>·√(2I<sub>SS</sub> − k·V<sub>id</sub>²)</span> — در <span class="m">V<sub>id</sub>=0</span> شیبش <span class="m">g<sub>m</sub></span> است و در <span class="m">|V<sub>id</sub>|=√2·V<sub>eff,Q</sub></span> به <span class="m">I<sub>SS</sub></span> می‌رسد (یکی از ترانزیستورها خاموش). اگر دم منبع جریان ایده‌آل نباشد، <span class="m">R<sub>SS</sub></span> را با <span class="m">r<sub>o,tail</sub></span> جایگزین کن: <span class="m">CMRR ≈ g<sub>m</sub>·r<sub>o,tail</sub></span>.</div>
   <div class="note"><b>دام ضریب ۲ (دام موردعلاقهٔ طراح):</b> خروجی «تفاضلی» دو برابر خروجی «تک‌پایانه» است. قبل از هر عددی مشخص کن خروجی از یک درین است یا از اختلاف دو درین. همین‌طور <span class="m">CMRR</span> تک‌پایانه با <span class="m">CMRR</span> تفاضلی فرق دارد.</div>
   <div class="ok"><b>محدودهٔ مد مشترک ورودی (<span class="m">ICMR</span>):</b> پایینش را اشباع منبع دم تعیین می‌کند (<span class="m">V<sub>CM,min</sub> ≈ V<sub>SS</sub>+|V<sub>DS,sat</sub>|<sub>tail</sub>+V<sub>GS</sub></span> برای <span class="m">NMOS</span>) و بالایش را اشباع ترانزیستورهای ورودی (<span class="m">V<sub>D</sub>≥V<sub>G</sub></span> یعنی <span class="m">V<sub>CM,max</sub> ≈ V<sub>DD</sub>−I<sub>D</sub>R<sub>D</sub></span>).</div>
 </section>
@@ -458,7 +485,7 @@
   <h3>۱۱ — تقویت‌کنندهٔ چندطبقه و آپ‌امپ دوطبقهٔ میلر</h3>
   <p>بهرهٔ کل = حاصل‌ضرب بهره‌های طبقات، ولی هر طبقه با مقاومت ورودی طبقهٔ بعد بارگذاری می‌شود؛ اول جایگزینی کن (<span class="m">R<sub>D</sub>′=R<sub>D</sub>∥R<sub>in,next</sub></span>)، بعد ضرب کن.</p>
   <div class="fig">
-    <img class="circ" src="assets/fig_miller_opamp.png" alt="two-stage Miller op-amp">
+    <img class="circ" src="assets/fig_miller_opamp_v2.png" alt="two-stage Miller op-amp">
     <div class="cap">آپ‌امپ دوطبقهٔ کلاسیک — طبقهٔ اول: زوج تفاضلی <span class="m">M1/M2</span> با بار آینه‌ای <span class="m">PMOS</span>؛ طبقهٔ دوم: <span class="m">M5</span> سورس‌مشترک؛ <span class="m">C<sub>C</sub></span> خازن میلر بین خروجی و گیت <span class="m">M5</span>.</div>
   </div>
   <table>
@@ -496,6 +523,8 @@
   </table>
   <div class="note"><b>ترتیب استاندارد حل (حفظ کن):</b> ۱) شبکهٔ فیدبک را با بارگذاری دو-پورتی (<span class="m">Z<sub>x</sub></span>های ورودی/خروجی) پیدا کن. ۲) مدار دو-پورتیِ بارگذاری‌شده را حل کن (<span class="m">A</span>، <span class="m">R<sub>in</sub></span>، <span class="m">R<sub>out</sub></span> همین‌جا). ۳) ضرایب <span class="m">(1+Aβ)</span> جدول را اعمال کن. دام سؤال معمولاً جا انداختن قدم ۱ است.</div>
 
+  <div class="ok"><b>تشخیص تیپ از روی شکل (۱۰ ثانیه):</b> شبکهٔ فیدبک خروجی را چطور نمونه می‌گیرد؟ موازی با بار ⇒ نمونهٔ ولتاژ؛ سری با بار ⇒ نمونهٔ جریان. و در ورودی: سری با ورودی (سری) یا موازی روی گره ورودی (شانت)؟ مثال: فیدبکِ جریانِ برگشتی به سورس، سری–جریان است ← هر دو مقاومت ورودی و خروجی بالا می‌روند.</div>
+
   <h3 id="opamp">۱۳ — آپ‌امپ ایده‌آل/متناهی، <span class="m">GBW</span> و <span class="m">Slew</span></h3>
   <div class="grid2">
     <div class="fig">
@@ -518,6 +547,13 @@
     </div>
   </div>
   <div class="note"><b>دام‌ها:</b> «زمین مجازی» فقط با فیدبک منفی و <span class="m">A<sub>0</sub></span> بزرگ معتبر است. برای بهرهٔ دقیق اول <span class="m">G<sub>n</sub></span> را بنویس: خطای بهرهٔ متناهی همیشه با <span class="m">G<sub>n</sub>/A<sub>0</sub></span> است، نه با بهرهٔ سیگنالِ وارونگر. در <span class="m">GBW</span> ثابت هم ضربِ «بهرهٔ نویز × پهنای باند» ثابت است.</div>
+  <h3>کاربردهای خطی استاندارد</h3>
+  <table>
+    <tr><th>پیکربندی</th><th>فرمول</th></tr>
+    <tr><td>انتگرال‌گیر</td><td class="f">A<sub>v</sub>(s) = −1/(sR<sub>1</sub>C) ,&nbsp; f<sub>0</sub> = 1/(2πR<sub>f</sub>C) (با R<sub>f</sub> موازی برای DC)</td></tr>
+    <tr><td>جمع‌کنندهٔ وارونگر</td><td class="f">V<sub>o</sub> = −R<sub>f</sub>·(V<sub>1</sub>/R<sub>1</sub> + V<sub>2</sub>/R<sub>2</sub> + …)</td></tr>
+    <tr><td>بافر (دنبال‌کنندهٔ ولتاژ)</td><td class="f">A<sub>v</sub> ≈ 1 ,&nbsp; R<sub>out,f</sub> ≈ R<sub>out</sub>/(1+A<sub>0</sub>)</td></tr>
+  </table>
 </section>
 
 <!-- ============ PART 4 ============ -->
@@ -527,7 +563,7 @@
   <h3>۱۴ — پاسخ فرکانسی: قطع پایین (<span class="m">SCTC</span>) و قطع بالا (<span class="m">OCT/Miller</span>)</h3>
   <div class="grid2">
     <div class="fig">
-      <img class="circ" src="assets/fig_cs_caps.png" alt="CS with caps">
+      <img class="circ" src="assets/fig_cs_caps_v2.png" alt="CS with caps">
       <div class="cap">مدار <span class="m">CS</span> با هر سه خازن — برای قطع پایین تک‌تک خازن‌ها با روش تک‌خازنی بررسی می‌شوند.</div>
     </div>
     <div>
@@ -547,6 +583,8 @@
       </ul>
     </div>
   </div>
+
+  <div class="ok"><b>ظرفیت‌های ذاتی (در اشباع):</b> <span class="m">C<sub>gs</sub> ≈ (2/3)·W·L·C<sub>ox</sub></span> و <span class="m">C<sub>gd</sub> ≈ 0</span>؛ در تریود <span class="m">C<sub>gs</sub>=C<sub>gd</sub>≈(1/2)·W·L·C<sub>ox</sub></span>. میلرِ ورودی فقط در طبقهٔ وارونگر (<span class="m">CS</span>) است؛ در <span class="m">CG</span> ظرفیت <span class="m">C<sub>gd</sub></span> در خروجی می‌نشیند و در <span class="m">CD</span> چون <span class="m">v<sub>gd</sub></span> کوچک است اثر میلر روی آن کم می‌شود.</div>
 
   <h3 id="swing">۱۵ — سوئینگ (دامنهٔ خروجی بی‌اعوجاج) و توان</h3>
   <table>
