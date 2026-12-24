@@ -38,6 +38,7 @@
   .fig .cap{font-size:13.5px;color:var(--mut);margin-top:8px}
   .fig svg{max-width:500px;width:100%;height:auto}
   .fig img.sym{max-width:250px;width:60%;height:auto;border:1px solid var(--line);border-radius:8px}
+  .fig img.circ{max-width:560px;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
   .big{font-size:19px}
   ul,ol{margin:6px 0;padding-right:24px}
   li{margin:3px 0}
@@ -178,33 +179,7 @@
   <h3>پشتهٔ سری (<span class="m">M<sub>eq</sub></span>)</h3>
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 320 280" aria-label="series stack">
-        <text x="18" y="38" font-size="19" font-weight="bold">A</text>
-        <text x="14" y="256" font-size="19" font-weight="bold">B</text>
-        <text x="52" y="136" font-size="18">V<sub>B</sub></text>
-        <line x1="70" y1="30" x2="300" y2="30" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="70" y1="245" x2="300" y2="245" stroke="#17202a" stroke-width="3.5"/>
-        <!-- M1 -->
-        <line x1="200" y1="62" x2="200" y2="122" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="170" y1="72" x2="170" y2="112" stroke="#17202a" stroke-width="4.5"/>
-        <path d="M200 78 H228 V30" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M200 106 H228 V134" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M207 95 L207 117 L233 106 Z" fill="#145da0"/>
-        <line x1="120" y1="92" x2="170" y2="92" stroke="#17202a" stroke-width="3.5"/>
-        <!-- M2 -->
-        <line x1="200" y1="147" x2="200" y2="207" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="170" y1="157" x2="170" y2="197" stroke="#17202a" stroke-width="4.5"/>
-        <path d="M200 163 H228 V134" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M200 191 H228 V245" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M207 180 L207 202 L233 191 Z" fill="#145da0"/>
-        <line x1="120" y1="177" x2="170" y2="177" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="120" y1="92" x2="120" y2="177" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="120" cy="134" r="5" fill="#17202a"/>
-        <text x="240" y="100" font-size="19" font-weight="bold">M1</text>
-        <text x="240" y="124" font-size="16" fill="#5d6d7e">k1 , VT1</text>
-        <text x="240" y="185" font-size="19" font-weight="bold">M2</text>
-        <text x="240" y="209" font-size="16" fill="#5d6d7e">k2 , VT2</text>
-      </svg>
+      <img class="circ" src="assets/fig_meq.png" alt="fig_meq.png">
       <div class="cap">دو <span class="m">MOSFET</span> سری با گیت مشترکِ بایاس <span class="m">V<sub>B</sub></span>؛ جریان هر دو یکی است.</div>
     </div>
     <div>
@@ -226,24 +201,7 @@
 
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 340 235" aria-label="ideal small signal model">
-        <text x="14" y="48" font-size="20" font-weight="bold">D</text>
-        <text x="14" y="212" font-size="20" font-weight="bold">S</text>
-        <line x1="45" y1="40" x2="295" y2="40" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="45" y1="200" x2="295" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="120" cy="120" r="30" fill="#e9f1f9" stroke="#145da0" stroke-width="3.5"/>
-        <line x1="120" y1="100" x2="120" y2="140" stroke="#145da0" stroke-width="3.5"/>
-        <path d="M107 128 L120 144 L133 128 Z" fill="#145da0"/>
-        <line x1="120" y1="40" x2="120" y2="90" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="120" y1="150" x2="120" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <text x="162" y="112" font-size="20" fill="#145da0">g<tspan baseline-shift="sub" font-size="13">m</tspan>v<tspan baseline-shift="sub" font-size="13">gs</tspan></text>
-        <line x1="150" y1="120" x2="215" y2="120" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="222" cy="120" r="5" fill="#17202a"/>
-        <text x="234" y="128" font-size="20" font-weight="bold">G</text>
-        <text x="196" y="152" font-size="18">v<tspan baseline-shift="sub" font-size="12">gs</tspan></text>
-        <text x="196" y="104" font-size="17">+</text>
-        <text x="196" y="196" font-size="17">−</text>
-      </svg>
+      <img class="circ" src="assets/fig_model_a.png" alt="fig_model_a.png">
       <div class="cap">مدل الف — ایده‌آل (<span class="m">λ=0</span> ، <span class="m">γ=0</span>): فقط منبع وابسته بین درین و سورس؛ گیت جریان نمی‌کشد.</div>
     </div>
     <div>
@@ -258,24 +216,7 @@
 
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 340 235" aria-label="model with ro">
-        <text x="14" y="48" font-size="20" font-weight="bold">D</text>
-        <text x="14" y="212" font-size="20" font-weight="bold">S</text>
-        <line x1="45" y1="40" x2="295" y2="40" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="45" y1="200" x2="295" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="105" cy="120" r="30" fill="#e9f1f9" stroke="#145da0" stroke-width="3.5"/>
-        <line x1="105" y1="100" x2="105" y2="140" stroke="#145da0" stroke-width="3.5"/>
-        <path d="M92 128 L105 144 L118 128 Z" fill="#145da0"/>
-        <line x1="105" y1="40" x2="105" y2="90" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="105" y1="150" x2="105" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <text x="142" y="112" font-size="19" fill="#145da0">g<tspan baseline-shift="sub" font-size="13">m</tspan>v<tspan baseline-shift="sub" font-size="13">gs</tspan></text>
-        <polyline points="205,40 205,66 217,78 193,92 217,106 193,120 217,134 193,148 217,162 193,176 205,188 205,200" fill="none" stroke="#0b6e4f" stroke-width="3.5"/>
-        <text x="226" y="128" font-size="20" fill="#0b6e4f">r<tspan baseline-shift="sub" font-size="13">o</tspan></text>
-        <line x1="135" y1="160" x2="190" y2="160" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="197" cy="160" r="5" fill="#17202a"/>
-        <text x="209" y="168" font-size="20" font-weight="bold">G</text>
-        <text x="150" y="190" font-size="18">v<tspan baseline-shift="sub" font-size="12">gs</tspan></text>
-      </svg>
+      <img class="circ" src="assets/fig_model_b.png" alt="fig_model_b.png">
       <div class="cap">مدل ب — کامل با <span class="m">r<sub>o</sub></span> (<span class="m">λ≠0</span>): مقاومت <span class="m">r<sub>o</sub></span> موازی با منبع وابسته.</div>
     </div>
     <div>
@@ -290,33 +231,7 @@
 
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 410 235" aria-label="model with body effect">
-        <text x="14" y="48" font-size="20" font-weight="bold">D</text>
-        <text x="14" y="212" font-size="20" font-weight="bold">S</text>
-        <line x1="45" y1="40" x2="320" y2="40" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="45" y1="200" x2="355" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="95" cy="120" r="30" fill="#e9f1f9" stroke="#145da0" stroke-width="3.5"/>
-        <line x1="95" y1="100" x2="95" y2="140" stroke="#145da0" stroke-width="3.5"/>
-        <path d="M82 128 L95 144 L108 128 Z" fill="#145da0"/>
-        <line x1="95" y1="40" x2="95" y2="90" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="95" y1="150" x2="95" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="185" cy="120" r="30" fill="#fdf3e0" stroke="#b97a06" stroke-width="3.5"/>
-        <line x1="185" y1="100" x2="185" y2="140" stroke="#b97a06" stroke-width="3.5"/>
-        <path d="M172 128 L185 144 L198 128 Z" fill="#b97a06"/>
-        <line x1="185" y1="40" x2="185" y2="90" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="185" y1="150" x2="185" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="320" y1="200" x2="355" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="355" y1="200" x2="355" y2="120" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="215" y1="120" x2="355" y2="120" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="355" cy="120" r="5" fill="#17202a"/>
-        <text x="365" y="128" font-size="20" font-weight="bold">B</text>
-        <text x="228" y="110" font-size="19" fill="#145da0">g<tspan baseline-shift="sub" font-size="13">m</tspan>v<tspan baseline-shift="sub" font-size="13">gs</tspan></text>
-        <text x="228" y="140" font-size="19" fill="#b97a06">g<tspan baseline-shift="sub" font-size="13">mb</tspan>v<tspan baseline-shift="sub" font-size="13">bs</tspan></text>
-        <text x="120" y="190" font-size="18">v<tspan baseline-shift="sub" font-size="12">gs</tspan></text>
-        <line x1="125" y1="168" x2="170" y2="168" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="177" cy="168" r="5" fill="#17202a"/>
-        <text x="189" y="176" font-size="20" font-weight="bold">G</text>
-      </svg>
+      <img class="circ" src="assets/fig_model_c.png" alt="fig_model_c.png">
       <div class="cap">مدل ج — با اثر بدنه (<span class="m">γ≠0</span>): دو منبع وابستهٔ موازی؛ دومی با <span class="m">v<sub>bs</sub></span> کنترل می‌شود.</div>
     </div>
     <div>
@@ -332,20 +247,7 @@
 
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 300 240" aria-label="diode connected small signal">
-        <text x="88" y="30" font-size="21" font-weight="bold">D = G</text>
-        <circle cx="150" cy="45" r="5" fill="#17202a"/>
-        <line x1="150" y1="45" x2="150" y2="66" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="150" y1="66" x2="195" y2="66" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="150" y1="176" x2="195" y2="176" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="150,66 150,84 139,95 161,108 139,121 161,134 139,147 161,160 150,171 150,176" fill="none" stroke="#145da0" stroke-width="3.5"/>
-        <polyline points="195,66 195,84 206,95 184,108 206,121 184,134 206,147 184,160 195,171 195,176" fill="none" stroke="#0b6e4f" stroke-width="3.5"/>
-        <line x1="150" y1="176" x2="150" y2="200" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="150" cy="205" r="5" fill="#17202a"/>
-        <text x="138" y="234" font-size="20" font-weight="bold">S</text>
-        <text x="52" y="128" font-size="20" fill="#145da0">≈ 1/g<tspan baseline-shift="sub" font-size="13">m</tspan></text>
-        <text x="216" y="128" font-size="20" fill="#0b6e4f">r<tspan baseline-shift="sub" font-size="13">o</tspan></text>
-      </svg>
+      <img class="circ" src="assets/fig_model_d.png" alt="fig_model_d.png">
       <div class="cap">مدل د — دیودمتصل (<span class="m">D=G</span>): مقاومت معادل <span class="m">1/g<sub>m</sub></span> موازی با <span class="m">r<sub>o</sub></span>.</div>
     </div>
     <div>
@@ -361,64 +263,11 @@
   <h2>۵ — سورس مشترک <span class="m">(CS)</span></h2>
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 360 315" aria-label="CS circuit">
-        <text x="150" y="22" font-size="20" font-weight="bold">VDD</text>
-        <line x1="40" y1="32" x2="325" y2="32" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="32" x2="255" y2="52" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="255,52 266,64 244,76 266,88 244,100 266,112 255,124 255,140" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <text x="274" y="94" font-size="20">R<tspan baseline-shift="sub" font-size="13">D</tspan></text>
-        <circle cx="255" cy="150" r="5" fill="#17202a"/>
-        <line x1="255" y1="150" x2="305" y2="150" stroke="#17202a" stroke-width="3.5"/>
-        <text x="266" y="140" font-size="19">Vout</text>
-        <line x1="255" y1="150" x2="255" y2="182" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="182" x2="255" y2="258" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="255" y1="196" x2="288" y2="196" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="244" x2="288" y2="244" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="288" y1="196" x2="288" y2="244" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M262 233 L262 255 L288 244 Z" fill="#145da0"/>
-        <line x1="222" y1="198" x2="222" y2="242" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="110" y1="220" x2="222" y2="220" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="110" cy="220" r="5" fill="#17202a"/>
-        <text x="22" y="228" font-size="20">Vin</text>
-        <line x1="288" y1="244" x2="288" y2="282" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="170" y1="282" x2="320" y2="282" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="288" y1="282" x2="288" y2="294" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="270" y1="294" x2="306" y2="294" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="277" y1="302" x2="299" y2="302" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="283" y1="310" x2="293" y2="310" stroke="#17202a" stroke-width="3.5"/>
-      </svg>
+      <img class="circ" src="assets/fig_cs.png" alt="fig_cs.png">
       <div class="cap">مدار <span class="m">CS</span> — ورودی به گیت، خروجی از درین، سورس زمین (<span class="m">AC</span> و <span class="m">DC</span>). بایاس <span class="m">DC</span> گیت جدا فرض شده است.</div>
     </div>
     <div class="fig">
-      <svg viewBox="0 0 360 315" aria-label="CS small signal">
-        <line x1="90" y1="35" x2="325" y2="35" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="35" x2="255" y2="50" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="breve" y1="0" x2="0" y2="0" stroke="none"/>
-        <line x1="235" y1="50" x2="275" y2="50" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="243" y1="58" x2="267" y2="58" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="250" y1="66" x2="260" y2="66" stroke="#17202a" stroke-width="3.5"/>
-        <text x="282" y="56" font-size="15" fill="#5d6d7e">AC gnd</text>
-        <line x1="255" y1="35" x2="255" y2="82" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="255,82 266,94 244,106 266,118 244,130 255,142 255,152" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <text x="274" y="122" font-size="19">R<tspan baseline-shift="sub" font-size="13">D</tspan> ∥ R<tspan baseline-shift="sub" font-size="13">L</tspan></text>
-        <circle cx="255" cy="162" r="5" fill="#17202a"/>
-        <line x1="255" y1="162" x2="305" y2="162" stroke="#17202a" stroke-width="3.5"/>
-        <text x="266" y="152" font-size="19">Vout</text>
-        <line x1="255" y1="162" x2="255" y2="185" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="255" cy="212" r="27" fill="#e9f1f9" stroke="#145da0" stroke-width="3.5"/>
-        <line x1="255" y1="196" x2="255" y2="228" stroke="#145da0" stroke-width="3.5"/>
-        <path d="M243 216 L255 232 L267 216 Z" fill="#145da0"/>
-        <line x1="255" y1="239" x2="255" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <text x="292" y="220" font-size="19" fill="#145da0">g<tspan baseline-shift="sub" font-size="13">m</tspan>v<tspan baseline-shift="sub" font-size="13">gs</tspan></text>
-        <line x1="90" y1="262" x2="325" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="90" y1="140" x2="90" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="90" y1="140" x2="205" y2="140" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="90" cy="140" r="5" fill="#17202a"/>
-        <text x="18" y="148" font-size="20">Vin</text>
-        <text x="100" y="205" font-size="18">v<tspan baseline-shift="sub" font-size="12">gs</tspan></text>
-        <text x="100" y="130" font-size="16">+</text>
-        <text x="100" y="258" font-size="16">−</text>
-      </svg>
+      <img class="circ" src="assets/fig_cs_ss.png" alt="fig_cs_ss.png">
       <div class="cap">سیگنال کوچک <span class="m">CS</span> — <span class="m">V<sub>DD</sub></span> زمین <span class="m">AC</span>؛ منبع وابسته بین درین و سورس.</div>
     </div>
   </div>
@@ -439,66 +288,11 @@
   <h2>۶ — گیت مشترک <span class="m">(CG)</span></h2>
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 360 330" aria-label="CG circuit">
-        <text x="150" y="22" font-size="20" font-weight="bold">VDD</text>
-        <line x1="40" y1="32" x2="325" y2="32" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="32" x2="255" y2="52" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="255,52 266,64 244,76 266,88 244,100 266,112 255,124 255,140" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <text x="274" y="94" font-size="20">R<tspan baseline-shift="sub" font-size="13">D</tspan></text>
-        <circle cx="255" cy="150" r="5" fill="#17202a"/>
-        <line x1="255" y1="150" x2="305" y2="150" stroke="#17202a" stroke-width="3.5"/>
-        <text x="266" y="140" font-size="19">Vout</text>
-        <line x1="255" y1="150" x2="255" y2="182" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="182" x2="255" y2="258" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="255" y1="196" x2="288" y2="196" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="244" x2="288" y2="244" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="288" y1="196" x2="288" y2="244" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M262 233 L262 255 L288 244 Z" fill="#145da0"/>
-        <line x1="288" y1="244" x2="288" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="288" cy="262" r="5" fill="#17202a"/>
-        <line x1="80" y1="262" x2="288" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <text x="14" y="270" font-size="20">Vin</text>
-        <line x1="222" y1="198" x2="222" y2="242" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="180" y1="220" x2="222" y2="220" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="180" y1="220" x2="180" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="163" y1="262" x2="197" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="170" y1="270" x2="190" y2="270" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="176" y1="278" x2="184" y2="278" stroke="#17202a" stroke-width="3.5"/>
-        <text x="96" y="212" font-size="16" fill="#5d6d7e">GND (AC)</text>
-      </svg>
+      <img class="circ" src="assets/fig_cg.png" alt="fig_cg.png">
       <div class="cap">مدار <span class="m">CG</span> — ورودی از سورس، گیت زمین <span class="m">AC</span>، خروجی از درین.</div>
     </div>
     <div class="fig">
-      <svg viewBox="0 0 360 315" aria-label="CG small signal">
-        <line x1="90" y1="35" x2="325" y2="35" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="35" x2="255" y2="50" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="235" y1="50" x2="275" y2="50" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="243" y1="58" x2="267" y2="58" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="250" y1="66" x2="260" y2="66" stroke="#17202a" stroke-width="3.5"/>
-        <text x="282" y="56" font-size="15" fill="#5d6d7e">AC gnd</text>
-        <line x1="255" y1="35" x2="255" y2="82" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="255,82 266,94 244,106 266,118 244,130 255,142 255,152" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <text x="274" y="122" font-size="19">R<tspan baseline-shift="sub" font-size="13">D</tspan>∥R<tspan baseline-shift="sub" font-size="13">L</tspan></text>
-        <circle cx="255" cy="162" r="5" fill="#17202a"/>
-        <line x1="255" y1="162" x2="305" y2="162" stroke="#17202a" stroke-width="3.5"/>
-        <text x="266" y="152" font-size="19">Vout</text>
-        <line x1="255" y1="162" x2="255" y2="185" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="255" cy="212" r="27" fill="#e9f1f9" stroke="#145da0" stroke-width="3.5"/>
-        <line x1="255" y1="196" x2="255" y2="228" stroke="#145da0" stroke-width="3.5"/>
-        <path d="M243 216 L255 232 L267 216 Z" fill="#145da0"/>
-        <line x1="255" y1="239" x2="255" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <text x="292" y="220" font-size="19" fill="#145da0">g<tspan baseline-shift="sub" font-size="13">m</tspan>v<tspan baseline-shift="sub" font-size="13">gs</tspan></text>
-        <line x1="90" y1="262" x2="325" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="95" cy="262" r="5" fill="#17202a"/>
-        <line x1="80" y1="262" x2="90" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <text x="14" y="270" font-size="20">Vin</text>
-        <line x1="120" y1="212" x2="215" y2="212" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="120" y1="212" x2="120" y2="245" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="103" y1="245" x2="137" y2="245" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="110" y1="253" x2="130" y2="253" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="116" y1="261" x2="124" y2="261" stroke="#17202a" stroke-width="3.5"/>
-        <text x="52" y="196" font-size="17" fill="#5d6d7e">v<tspan baseline-shift="sub" font-size="12">gs</tspan> = −Vin</text>
-      </svg>
+      <img class="circ" src="assets/fig_cg_ss.png" alt="fig_cg_ss.png">
       <div class="cap">مدل <span class="m">CG</span> — ورودی به سورس؛ چون گیت زمین <span class="m">AC</span> است: <span class="m">v<sub>gs</sub>=−v<sub>in</sub></span>.</div>
     </div>
   </div>
@@ -517,64 +311,11 @@
   <h2>۷ — درین مشترک / سورس‌فالوئر <span class="m">(CD)</span></h2>
   <div class="grid2">
     <div class="fig">
-      <svg viewBox="0 0 360 315" aria-label="CD circuit">
-        <text x="150" y="22" font-size="20" font-weight="bold">VDD</text>
-        <line x1="40" y1="32" x2="325" y2="32" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="32" x2="255" y2="100" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="100" x2="255" y2="175" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="255" y1="114" x2="288" y2="114" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="162" x2="288" y2="162" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="288" y1="114" x2="288" y2="162" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M262 151 L262 173 L288 162 Z" fill="#145da0"/>
-        <line x1="288" y1="162" x2="288" y2="185" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="288" cy="185" r="5" fill="#17202a"/>
-        <line x1="288" y1="185" x2="325" y2="185" stroke="#17202a" stroke-width="3.5"/>
-        <text x="262" y="176" font-size="19">Vout</text>
-        <line x1="288" y1="185" x2="288" y2="205" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="288,205 299,215 277,225 299,235 288,245 288,252" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <text x="308" y="232" font-size="19">R<tspan baseline-shift="sub" font-size="13">S</tspan></text>
-        <line x1="288" y1="252" x2="288" y2="272" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="270" y1="272" x2="306" y2="272" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="277" y1="280" x2="299" y2="280" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="283" y1="288" x2="293" y2="288" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="222" y1="116" x2="222" y2="160" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="110" y1="138" x2="222" y2="138" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="110" cy="138" r="5" fill="#17202a"/>
-        <text x="22" y="146" font-size="20">Vin</text>
-      </svg>
+      <img class="circ" src="assets/fig_cd.png" alt="fig_cd.png">
       <div class="cap">مدار <span class="m">CD</span> — ورودی به گیت، درین روی <span class="m">V<sub>DD</sub></span>، خروجی از سورس روی <span class="m">R<sub>S</sub></span>.</div>
     </div>
     <div class="fig">
-      <svg viewBox="0 0 360 315" aria-label="CD small signal">
-        <line x1="90" y1="35" x2="325" y2="35" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="35" x2="255" y2="50" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="235" y1="50" x2="275" y2="50" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="243" y1="58" x2="267" y2="58" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="250" y1="66" x2="260" y2="66" stroke="#17202a" stroke-width="3.5"/>
-        <text x="282" y="56" font-size="15" fill="#5d6d7e">AC gnd</text>
-        <line x1="255" y1="35" x2="255" y2="82" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="255" cy="112" r="27" fill="#e9f1f9" stroke="#145da0" stroke-width="3.5"/>
-        <line x1="255" y1="96" x2="255" y2="128" stroke="#145da0" stroke-width="3.5"/>
-        <path d="M243 116 L255 132 L267 116 Z" fill="#145da0"/>
-        <line x1="255" y1="139" x2="255" y2="172" stroke="#17202a" stroke-width="3.5"/>
-        <text x="292" y="120" font-size="19" fill="#145da0">g<tspan baseline-shift="sub" font-size="13">m</tspan>v<tspan baseline-shift="sub" font-size="13">gs</tspan></text>
-        <circle cx="255" cy="182" r="5" fill="#17202a"/>
-        <line x1="255" y1="182" x2="305" y2="182" stroke="#17202a" stroke-width="3.5"/>
-        <text x="266" y="172" font-size="19">Vout</text>
-        <line x1="255" y1="182" x2="255" y2="202" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="255,202 266,214 244,226 266,238 244,250 255,260 255,262" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <text x="274" y="238" font-size="19">R′ = R<tspan baseline-shift="sub" font-size="13">S</tspan>∥R<tspan baseline-shift="sub" font-size="13">L</tspan></text>
-        <line x1="90" y1="262" x2="325" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="255" y1="262" x2="255" y2="272" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="237" y1="272" x2="273" y2="272" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="244" y1="280" x2="266" y2="280" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="250" y1="288" x2="260" y2="288" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="90" y1="112" x2="90" y2="262" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="90" y1="112" x2="215" y2="112" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="90" cy="112" r="5" fill="#17202a"/>
-        <text x="14" y="120" font-size="20">Vin</text>
-        <text x="100" y="190" font-size="18">v<tspan baseline-shift="sub" font-size="12">gs</tspan></text>
-      </svg>
+      <img class="circ" src="assets/fig_cd_ss.png" alt="fig_cd_ss.png">
       <div class="cap">مدل <span class="m">CD</span> — درین زمین <span class="m">AC</span>؛ خروجی روی <span class="m">R′</span>؛ ولتاژ <span class="m">v<sub>gs</sub></span> بین گیت و سورسِ خروجی.</div>
     </div>
   </div>
@@ -608,45 +349,7 @@
       </ul>
     </div>
     <div class="fig">
-      <svg viewBox="0 0 340 330" aria-label="cascode">
-        <text x="140" y="22" font-size="20" font-weight="bold">VDD</text>
-        <line x1="40" y1="32" x2="325" y2="32" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="245" y1="32" x2="245" y2="52" stroke="#17202a" stroke-width="3.5"/>
-        <polyline points="245,52 256,64 234,76 256,88 234,100 256,112 245,124 245,140" fill="none" stroke="#17202a" stroke-width="3.5"/>
-        <text x="264" y="94" font-size="20">R<tspan baseline-shift="sub" font-size="13">D</tspan></text>
-        <circle cx="245" cy="150" r="5" fill="#17202a"/>
-        <line x1="245" y1="150" x2="300" y2="150" stroke="#17202a" stroke-width="3.5"/>
-        <text x="256" y="140" font-size="19">Vout</text>
-        <!-- M2 upper -->
-        <line x1="245" y1="150" x2="245" y2="205" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="245" y1="164" x2="278" y2="164" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="245" y1="192" x2="278" y2="192" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="278" y1="164" x2="278" y2="192" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M252 181 L252 203 L278 192 Z" fill="#145da0"/>
-        <line x1="212" y1="162" x2="212" y2="196" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="120" y1="179" x2="212" y2="179" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="120" cy="179" r="5" fill="#17202a"/>
-        <text x="52" y="187" font-size="19">V<sub>B</sub></text>
-        <text x="290" y="172" font-size="19" font-weight="bold">M2</text>
-        <line x1="278" y1="192" x2="278" y2="214" stroke="#17202a" stroke-width="3.5"/>
-        <!-- M1 lower -->
-        <line x1="245" y1="214" x2="245" y2="279" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="245" y1="228" x2="278" y2="228" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="245" y1="256" x2="278" y2="256" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="278" y1="228" x2="278" y2="214" stroke="#17202a" stroke-width="3.5"/>
-        <path d="M252 245 L252 267 L278 256 Z" fill="#145da0"/>
-        <line x1="278" y1="256" x2="278" y2="278" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="212" y1="226" x2="212" y2="260" stroke="#17202a" stroke-width="4.5"/>
-        <line x1="110" y1="243" x2="212" y2="243" stroke="#17202a" stroke-width="3.5"/>
-        <circle cx="110" cy="243" r="5" fill="#17202a"/>
-        <text x="22" y="251" font-size="20">Vin</text>
-        <text x="290" y="236" font-size="19" font-weight="bold">M1</text>
-        <line x1="140" y1="278" x2="320" y2="278" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="278" y1="278" x2="278" y2="290" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="260" y1="290" x2="296" y2="290" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="267" y1="298" x2="289" y2="298" stroke="#17202a" stroke-width="3.5"/>
-        <line x1="273" y1="306" x2="283" y2="306" stroke="#17202a" stroke-width="3.5"/>
-      </svg>
+      <img class="circ" src="assets/fig_cascode.png" alt="fig_cascode.png">
       <div class="cap">کسکود — <span class="m">M1</span> طبقهٔ <span class="m">CS</span> ورودی، <span class="m">M2</span> طبقهٔ <span class="m">CG</span> با بایاس ثابت <span class="m">V<sub>B</sub></span>؛ خروجی از درین <span class="m">M2</span>.</div>
     </div>
   </div>
