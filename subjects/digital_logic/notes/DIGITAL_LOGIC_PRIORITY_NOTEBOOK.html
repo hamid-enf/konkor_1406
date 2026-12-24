@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جزوهٔ مدار منطقی — اولویت‌محور ۱۴۰۶</title>
+<style>
+  :root{
+    --ink:#17202a; --mut:#5d6d7e; --line:#b9c6d3; --bg:#eef2f6; --card:#ffffff;
+    --accent:#0f5e6b; --accent2:#0b6e4f; --warn-bg:#fff6e0; --warn-br:#e0a800;
+    --formula-bg:#eef7f8; --formula-br:#0f5e6b; --radius:14px;
+  }
+  @font-face{font-family:"Vazirmatn";src:url("../../electronics/notes/fonts/Vazirmatn-Regular.ttf") format("truetype");font-weight:400}
+  @font-face{font-family:"Vazirmatn";src:url("../../electronics/notes/fonts/Vazirmatn-Medium.ttf") format("truetype");font-weight:500}
+  @font-face{font-family:"Vazirmatn";src:url("../../electronics/notes/fonts/Vazirmatn-Bold.ttf") format("truetype");font-weight:700}
+  @font-face{font-family:"Cambria Math";src:url("../../electronics/notes/fonts/DejaVuSerif.ttf") format("truetype");font-weight:400}
+  @font-face{font-family:"Cambria Math";src:url("../../electronics/notes/fonts/DejaVuSerif-Bold.ttf") format("truetype");font-weight:700}
+  @font-face{font-family:"Cambria Math";src:url("../../electronics/notes/fonts/DejaVuSerif-Italic.ttf") format("truetype");font-style:italic}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn","Tahoma",sans-serif;line-height:1.75;font-size:16px}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 18px 80px}
+  header.top{background:linear-gradient(135deg,#073b44,#0f5e6b);color:#fff;border-radius:var(--radius);padding:26px 28px;margin-bottom:22px}
+  header.top h1{margin:0 0 6px;font-size:27px}
+  header.top p{margin:0;color:#cfeef2;font-size:14.5px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:20px;box-shadow:0 2px 10px rgba(20,40,70,.05)}
+  section.topic{break-before:page}
+  h2{margin:0 0 12px;font-size:22px;color:var(--accent);border-bottom:2px solid #d5e8ea;padding-bottom:8px}
+  h3{margin:18px 0 8px;font-size:18px;color:#073b44}
+  h4{margin:12px 0 6px;font-size:16px;color:#0f5e6b}
+  p{margin:7px 0}
+  .m{direction:ltr;unicode-bidi:isolate;font-family:"Cambria Math","Times New Roman",serif}
+  .ov{text-decoration:overline}
+  .formula{direction:ltr;text-align:center;background:var(--formula-bg);border:1px solid #bcd9dd;border-left:4px solid var(--formula-br);border-radius:10px;padding:12px 16px;margin:12px 0;font-family:"Cambria Math","Times New Roman",serif;font-size:17px;line-height:2}
+  .formula .lbl{display:block;font-family:"Vazirmatn","Tahoma",sans-serif;font-size:13px;color:var(--accent);direction:rtl;text-align:right;margin-bottom:2px}
+  sub{font-size:.68em} sup{font-size:.68em}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+  th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+  th{background:#e4f1f2;color:#073b44;font-weight:700}
+  td.f,th.f{font-family:"Cambria Math","Times New Roman",serif;direction:ltr;text-align:center;font-size:16px}
+  td.c,th.c{text-align:center}
+  .ltrtab{direction:ltr}
+  .ltrtab th,.ltrtab td{text-align:center}
+  .note{background:var(--warn-bg);border:1px solid var(--warn-br);border-right:5px solid var(--warn-br);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .note b{color:#8a6100}
+  .ok{background:#eef9f4;border:1px solid #9fd3b8;border-right:5px solid var(--accent2);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .ref{background:#f1f5fa;border:1px dashed #8fb0c9;border-right:5px solid #145da0;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14.5px}
+  .ref b{color:#145da0}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  @media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
+  .fig{background:#fbfdff;border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+  .fig .cap{font-size:13.5px;color:var(--mut);margin-top:8px;text-align:right}
+  .fig svg{max-width:100%;width:100%;height:auto;direction:ltr}
+  .fig img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .fig img.tall{max-height:230mm}
+  ul,ol{margin:6px 0;padding-right:24px}
+  li{margin:3px 0}
+  .tag{display:inline-block;background:#dceef0;color:#073b44;border-radius:20px;padding:1px 10px;font-size:12.5px;margin:0 2px}
+  .prio{display:inline-block;border-radius:20px;padding:2px 12px;font-size:13px;font-weight:700;color:#fff;background:#b34700}
+  .prio.p1{background:#b42318}.prio.p2{background:#b54708}.prio.p3{background:#363f72}.prio.p4{background:#5d6d7e}
+  pre{direction:ltr;text-align:left;background:#f3f6f8;border:1px solid #c3d2dd;border-radius:10px;padding:12px 14px;font-family:ui-monospace,Consolas,"DejaVu Sans Mono",monospace;font-size:13.5px;line-height:1.55;overflow-x:hidden;white-space:pre-wrap;word-break:break-word}
+  .steps{counter-reset:st;list-style:none;padding-right:0}
+  .steps li{counter-increment:st;position:relative;padding-right:34px;margin:7px 0}
+  .steps li:before{content:counter(st);position:absolute;right:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;text-align:center;line-height:24px}
+  .toc a{color:var(--accent);text-decoration:none}
+  .toc li{margin:4px 0}
+  .small{font-size:13.5px;color:var(--mut)}
+  .kbd{font-family:"Cambria Math",serif;direction:ltr;unicode-bidi:isolate}
+  @page{size:A4;margin:12mm 11mm 14mm 11mm;
+    @bottom-center{content:counter(page) " / " counter(pages);font-family:"Vazirmatn",sans-serif;font-size:9pt;color:#888}}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:13.5px;line-height:1.62}
+    .wrap{max-width:none;padding:0}
+    section{box-shadow:none;border-color:#bbb;margin-bottom:12px;padding:16px 18px}
+    header.top{border-radius:0}
+    .fig,.formula,.note,.ok,.ref,pre{break-inside:avoid}
+    tr{break-inside:avoid}
+    h2,h3,h4{break-after:avoid}
+    .grid2{grid-template-columns:1fr 1fr}
+    .grid3{grid-template-columns:1fr 1fr 1fr}
+    a{color:inherit;text-decoration:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>جزوهٔ اولویت‌محور مدار منطقی — کنکور ارشد برق ۱۴۰۶</h1>
+  <p>بیس اولیه (گیت‌ها، قوانین بول، کارنو و PI/EPI) ← مباحث به ترتیب اهمیت آزمون: <span class="m">Timing/Hazard</span>، ترتیبی و <span class="m">FSM</span>، <span class="m">Verilog/RTL</span>، <span class="m">CMOS</span>، ترکیبی/حسابی، ردیابی <span class="m">Datapath</span>. برای هر مبحث: قضیه ← تکنیک حل ← مثال حل‌شده ← صفحات تمرین در جزوه‌های اصلی (<span class="m">md1/md2</span> باغستانی و اسلاید <span class="m">Verilog</span>). مبنای اولویت: ۳۶ سؤال دیجیتال ۱۴۰۰ تا ۱۴۰۵.</p>
+</header>
+
+<section class="toc">
+  <h2>فهرست</h2>
+  <ul>
+    <li><a href="#base0">بخش صفر — قرارداد خواندن سؤال و نقشهٔ اولویت</a></li>
+    <li><a href="#base1">بیس ۱ — سیستم‌های عددی: مبنا، مکمل دو، سرریز و پرچم‌ها</a></li>
+    <li><a href="#base2">بیس ۲ — گیت‌ها: نماد استاندارد، شکل‌های مختلف و جدول درستی</a></li>
+    <li><a href="#base3">بیس ۳ — جبر بول، <span class="m">SOP/POS</span>، مین‌ترم/ماکس‌ترم و قانون‌های اولیه</a></li>
+    <li><a href="#base4">بیس ۴ — پیاده‌سازی با گیت محدود، کامل‌بودن تابعی و بافر سه‌حالته</a></li>
+    <li><a href="#base5">بیس ۵ — کارنو، <span class="m">PI/EPI</span> و <span class="m">Don't Care</span>: تکنیک پایه</a></li>
+    <li><a href="#hazard"><span class="prio p1">اولویت ۱</span> تایمینگ و <span class="m">Hazard</span></a></li>
+    <li><a href="#ff"><span class="prio p1">اولویت ۱</span> لچ و فلیپ‌فلاپ، جدول تحریک و تبدیل</a></li>
+    <li><a href="#counter"><span class="prio p1">اولویت ۱</span> شمارنده و ثبات</a></li>
+    <li><a href="#fsm"><span class="prio p1">اولویت ۱</span> ماشین حالت <span class="m">Moore/Mealy</span> و آشکارساز دنباله</a></li>
+    <li><a href="#verilog"><span class="prio p2">اولویت ۲</span> <span class="m">Verilog/RTL</span> و استنتاج مدار از کد</a></li>
+    <li><a href="#cmos"><span class="prio p2">اولویت ۲</span> سطح گیت و <span class="m">CMOS/NMOS/PMOS</span></a></li>
+    <li><a href="#comb"><span class="prio p3">اولویت ۳</span> بلوک‌های ترکیبی و مدار حسابی</a></li>
+    <li><a href="#datapath"><span class="prio p3">اولویت ۳</span> ردیابی <span class="m">Datapath/Register Transfer</span></a></li>
+    <li><a href="#lowprio"><span class="prio p4">کم‌اولویت</span> <span class="m">Float</span>، حافظه و <span class="m">PLA</span> — فقط در وقت اضافه</a></li>
+    <li><a href="#appendix">ضمیمه — نقشهٔ سؤال‌های ۱۴۰۰ تا ۱۴۰۵ و نقشهٔ صفحات منابع</a></li>
+  </ul>
+  <div class="note"><b>روش استفاده:</b> اول کل «بیس» را یک دور سریع بخوان (بیشترش مرور است). بعد سراغ اولویت ۱ برو. مثال‌های حل‌شدهٔ این جزوه را با دستِ خودت یک بار بازحل کن؛ بعد برو سراغ صفحات تمرینیِ ارجاع‌شده در جزوهٔ اصلی. شماره‌صفحه‌ها در همهٔ ارجاع‌ها «صفحهٔ PDF» هستند، نه شمارهٔ چاپیِ پایین برگه.</div>
+</section>
+
+<!-- ============ BASE 0 ============ -->
+<section id="base0" class="topic">
+  <h2>بخش صفر — قرارداد خواندن سؤال؛ قبل از هر فرمولی</h2>
+  <p>نیمی از غلط‌های مدار منطقی از «نخواندن قرارداد سؤال» است، نه از بلد نبودن مبحث. قبل از حل هر سؤال این پنج چیز را از صورت سؤال بیرون بکش:</p>
+  <ol class="steps">
+    <li><b>ترکیبی است یا ترتیبی؟</b> اگر کلاک، فلیپ‌فلاپ یا «حالت قبلی» دارد ← ترتیبی؛ خروجی تابعِ حالت فعلی و ورودی است. اگر ندارد ← ترکیبی؛ خروجی فقط تابع ورودی‌های همین لحظه است.</li>
+    <li><b>لبه و سطح فعال را پیدا کن:</b> <span class="m">posedge/negedge</span>، تحریک با سطحِ ۱ یا ۰؟ <span class="m">PRE/CLR</span> فعال‌بالا یا فعال‌پایین؟ روی نماد فلیپ‌فلاپ دنبال مثلث لبه و دایرهٔ سطح فعال بگرد.</li>
+    <li><b>حالت اولیه را مشخص کن:</b> از <span class="m">Reset/Preset</span>؟ از لحظهٔ <span class="m">t=0</span> شکل‌موج؟ اگر نداده، سؤال معمولاً «دنبالهٔ حالت‌های قابل دسترس» می‌خواهد؛ حالت اولیه را فرض نکن.</li>
+    <li><b>تأخیرها را از کجا بدهی؟</b> اگر برای هر گیت عدد داده، تأخیر تجمعی روی مسیر است. اگر فقط «<span class="m">t<sub>pd</sub></span>» کلی داده، معمولاً هر گیت یک <span class="m">t<sub>pd</sub></span> می‌خورد (گاهی <span class="m">NOT/AND2/AND3</span> جدا داده می‌شود؛ دقیقاً همان را استفاده کن).</li>
+    <li><b>خروجی <span class="m">Mealy</span> را با خروجی <span class="m">Moore</span> قاطی نکن:</b> در <span class="m">Mealy</span> خروجی وسط سیکل با تغییر ورودی عوض می‌شود؛ در <span class="m">Moore</span> فقط بعد از لبهٔ کلاک (تغییر حالت).</li>
+  </ol>
+  <table>
+    <tr><th>نشانه در صورت سؤال</th><th>یعنی باید سراغ این تکنیک بروی</th></tr>
+    <tr><td>«مدار زیر را تحلیل کنید» + کلاک و گیت</td><td>معادلهٔ حالت بعدیِ هر فلیپ‌فلاپ ← جدول حالت ← دنباله/شکل‌موج</td></tr>
+    <tr><td>«شکل‌موج خروجی را رسم کنید» + تأخیر گیت‌ها</td><td>زمان رسیدن (arrival) روی هر سیم ← مسیر حساس‌شده</td></tr>
+    <tr><td>«کدام گذار <i>Glitch/Hazard</i> دارد؟»</td><td>کارنو + دو implicant جدا روی دو خانهٔ مجاور (+جملهٔ Consensus برای حذف)</td></tr>
+    <tr><td>کد <span class="m">Verilog</span> داده شده</td><td>قاعدهٔ استنتاج: <span class="m">always@*</span> ← ترکیبی؛ لبهٔ کلاک ← فلیپ‌فلاپ؛ ناقص ← لچ</td></tr>
+    <tr><td>«حداکثر فرکانس کلاک؟»</td><td><span class="m">T<sub>clk</sub> ≥ t<sub>setup</sub> + t<sub>cq</sub> + t<sub>logic,max</sub></span> (+ <span class="m">t<sub>hold</sub></span> برای شرط hold)</td></tr>
+    <tr><td>«چند <i>Prime Implicant</i> دارد؟»</td><td>همهٔ گروه‌های بیشینهٔ کارنو را بشمار؛ بعد خانه‌های تک‌پوشش = <span class="m">EPI</span></td></tr>
+  </table>
+  <div class="ok"><b>قانون طلاییِ ردّیابی ترتیبی:</b> در هر لبهٔ کلاک، همهٔ فلیپ‌فلاپ‌ها <b>هم‌زمان</b> با مقدارِ «قبل از لبه» نمونه‌برداری می‌کنند. اگر در جدول R-to-R دیدی که مقدارِ «بعد از لبه» را در همان لبه به فلیپ‌فلاپ بعدی داده‌اند، آن حل غلط است (خطای رایجِ سؤال‌های انتقال بین ثبات‌ها).</div>
+</section>
+
+<!-- ============ BASE 1 numbers ============ -->
+<section id="base1">
+  <h2>بیس ۱ — سیستم‌های عددی: مبنا، مکمل دو، سرریز</h2>
+  <div class="grid2">
+    <div>
+      <h3>تبدیل مبنا</h3>
+      <div class="formula"><span class="lbl">مقدار عدد در مبنای r:</span>
+        (a<sub>n</sub>a<sub>n−1</sub>…a<sub>0</sub>.a<sub>−1</sub>…)<sub>r</sub> = Σ a<sub>i</sub> r<sup>i</sup></div>
+      <ul>
+        <li>از مبنای <span class="m">2/8/16</span> به هم: گروه‌های ۳تایی/۴تایی بیت‌ها.</li>
+        <li>اعشاری به دودویی (بخش کسری): ضرب‌های پی‌درپی در ۲ و برداشتن قسمت صحیح؛ دور تناوب را با دیدن تکرار حالت بگیر.</li>
+        <li>دودویی به اعشاری: جمع توان‌های ۲.</li>
+      </ul>
+      <h3>علامت‌دار: مکمل دو (رایج‌ترین قرارداد آزمون)</h3>
+      <div class="formula"><span class="lbl">بازهٔ n بیت مکمل دو و تبدیل منفی:</span>
+        −2<sup>n−1</sup> ≤ x ≤ 2<sup>n−1</sup>−1 &nbsp;|&nbsp; −x = (¬x)+1 &nbsp;|&nbsp; بیت علامت = 1 یعنی منفی</div>
+      <ul>
+        <li>مکمل یک: <span class="m">−x = ¬x</span> و دو نمایش برای صفر (<span class="m">+0</span> و <span class="m">−0</span>) دارد.</li>
+        <li>جمع علامت‌دار: بعد از عمل، <span class="m">MSB</span> نتیجه را با بیت علامتِ بعد از بیت <span class="m">MSB</span> مقایسه کن؛ اگر نابرابر بودند سرریز (<span class="m">V=1</span>) است.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>پرچم‌های <span class="m">ALU</span> (در سؤال‌های جمع/تفریق)</h3>
+      <table class="ltrtab">
+        <tr><th>Flag</th><th>معنا</th><th>شرط</th></tr>
+        <tr><td>C</td><td>Carry-out (بدون علامت)</td><td>حمل خروجی از MSB</td></tr>
+        <tr><td>V</td><td>Overflow (علامت‌دار)</td><td>دو ورودی هم‌علامت، خروجی ناهم‌علامت</td></tr>
+        <tr><td>N</td><td>Negative</td><td>MSB نتیجه = 1</td></tr>
+        <tr><td>Z</td><td>Zero</td><td>همهٔ بیت‌های نتیجه = 0</td></tr>
+      </table>
+      <div class="ref"><b>منبع تمرینی:</b> <span class="m">md1</span> صفحات ۶ تا ۱۸ (مبنا، مکمل، جمع با پرچم‌ها). سبک بخوان؛ سؤال مستقیمِ نمایش عدد فقط یک بار در ۱۴۰۰ آمده.</div>
+      <div class="note"><b>دام:</b> در تفریقِ مکمل دو، <span class="m">A−B = A + (¬B) + 1</span>؛ پس از عمل، پرچم Carry در قرارداد بعضی <span class="m">ALU</span>ها «وام» (<span class="m">Borrow</span>) را نشان می‌دهد (<span class="m">C = ¬carry-out</span>). صورت سؤال اگر قرارداد را گفته، همان را برو؛ اگر نگفته، <span class="m">V</span> و <span class="m">Z/N</span> قراردادِ ثابت دارند و فقط <span class="m">C</span> مبهم است.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BASE 2 gates ============ -->
+<section id="base2">
+  <h2>بیس ۲ — گیت‌ها: نماد استاندارد، شکل‌های مختلف و جدول درستی</h2>
+  <p>دو خانواده نماد در منابع فارسی/انگلیسی می‌بینی: نماد <b>متمایز (<span class="m">ANSI</span>)</b> — همان شکل‌های کلاسیک — و نماد <b>مستطیلی (<span class="m">IEC</span>)</b> با برچسب داخل مستطیل. معنی هر دو یکی است؛ در سؤال کنکور تقریباً همیشه نماد متمایز می‌آید، ولی شکل مستطیلی را هم باید بشناسی.</p>
+  <div class="fig">
+    <svg viewBox="0 0 760 540" role="img" aria-label="Logic gate symbols" style="font-family:'Cambria Math',serif;direction:ltr">
+      <g fill="none" stroke="#17202a" stroke-width="2.4">
+        <g><path d="M35 65 H90 M35 105 H90 M90 40 V130 H115 A45 45 0 0 0 115 40 Z M160 85 H195"/><text x="105" y="162" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">AND</text></g>
+        <g><path d="M225 65 H280 M225 105 H280 M280 40 Q293 85 280 130 Q315 123 340 85 Q315 47 280 40 Z M340 85 H375"/><text x="295" y="162" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">OR</text></g>
+        <g><path d="M415 65 H470 M415 105 H470 M470 40 V130 H495 A45 45 0 0 0 495 40 Z"/><circle cx="548" cy="85" r="8"/><path d="M540 85 H556 M556 85 H565"/><text x="485" y="162" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">NAND</text></g>
+        <g><path d="M605 65 H660 M605 105 H660 M660 40 Q673 85 660 130 Q695 123 715 85 Q695 47 660 40 Z"/><circle cx="723" cy="85" r="8"/><path d="M715 85 H731 M731 85 H745"/><text x="670" y="162" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">NOR</text></g>
+        <g><path d="M35 235 H80 M35 275 H80 M67 210 Q80 255 67 300 M80 210 Q93 255 80 300 Q115 293 140 255 Q115 217 80 210 Z M140 255 H185"/><text x="105" y="332" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">XOR</text></g>
+        <g><path d="M225 235 H270 M225 275 H270 M257 210 Q270 255 257 300 M270 210 Q283 255 270 300 Q305 293 330 255 Q305 217 270 210 Z"/><circle cx="338" cy="255" r="8"/><path d="M330 255 H346 M346 255 H375"/><text x="295" y="332" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">XNOR</text></g>
+        <g><path d="M415 255 H460 M460 215 V295 L520 255 Z"/><circle cx="528" cy="255" r="8"/><path d="M536 255 H565"/><text x="485" y="332" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">NOT</text></g>
+        <g><path d="M605 255 H650 M650 215 V295 L710 255 Z M710 255 H745"/><text x="670" y="332" fill="#17202a" stroke="none" font-size="17" text-anchor="middle">BUFFER</text></g>
+        <g><rect x="25" y="385" width="125" height="75"/><path d="M10 405 H25 M10 440 H25 M150 422 H185"/><text x="87" y="430" fill="#17202a" stroke="none" font-size="20" text-anchor="middle">&amp;</text><text x="87" y="485" fill="#17202a" stroke="none" font-size="16" text-anchor="middle">IEC AND</text></g>
+        <g><rect x="215" y="385" width="125" height="75"/><path d="M200 405 H215 M200 440 H215 M340 422 H356"/><circle cx="364" cy="422" r="8"/><path d="M372 422 H375"/><text x="277" y="430" fill="#17202a" stroke="none" font-size="20" text-anchor="middle">&#8805;1</text><text x="277" y="485" fill="#17202a" stroke="none" font-size="16" text-anchor="middle">IEC NOR</text></g>
+        <g><rect x="405" y="385" width="125" height="75"/><path d="M390 405 H405 M390 440 H405 M530 422 H546"/><circle cx="554" cy="422" r="8"/><path d="M562 422 H565"/><text x="467" y="430" fill="#17202a" stroke="none" font-size="20" text-anchor="middle">=1</text><text x="467" y="485" fill="#17202a" stroke="none" font-size="16" text-anchor="middle">IEC XNOR</text></g>
+        <g><rect x="595" y="385" width="125" height="75"/><path d="M580 422 H595"/><circle cx="728" cy="422" r="8"/><path d="M736 422 H745"/><text x="657" y="430" fill="#17202a" stroke="none" font-size="20" text-anchor="middle">1</text><text x="657" y="485" fill="#17202a" stroke="none" font-size="16" text-anchor="middle">IEC NOT</text></g>
+      </g>
+    </svg>
+    <div class="cap">ردیف بالا و وسط: نماد متمایز (<span class="m">ANSI</span>) — دایرهٔ کوچک روی خروجی یعنی «متمم». ردیف پایین: نماد مستطیلی (<span class="m">IEC</span>): <span class="m">&amp;</span> = <span class="m">AND</span>، <span class="m">≥1</span> = <span class="m">OR</span>، <span class="m">=1</span> = <span class="m">XOR</span>، <span class="m">1</span> = <span class="m">NOT</span>؛ دایره باز هم یعنی نفی.</div>
+  </div>
+
+  <h3>جدول درستی همهٔ گیت‌های دوورودی در یک نگاه</h3>
+  <table class="ltrtab">
+    <tr><th>A</th><th>B</th><th>AND<br>A·B</th><th>OR<br>A+B</th><th>NAND</th><th>NOR</th><th>XOR<br>A⊕B</th><th>XNOR</th></tr>
+    <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+    <tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+  </table>
+  <div class="grid2">
+    <div class="formula"><span class="lbl">تعریف‌ها و هویت‌های سریع:</span>
+      NOT: Y = Ā &nbsp;|&nbsp; XOR: A⊕B = A·B̄ + Ā·B ≠ &nbsp;|&nbsp; XNOR = (A⊕B)′ = AB + ĀB̄</div>
+    <div class="formula"><span class="lbl">حافظهٔ یک‌خطی برای جدول:</span>
+      AND و NOR فقط در یک سطر 1 می‌دهند/می‌گیرند؛ XOR یعنی «نابرابری دو ورودی»، XNOR یعنی «برابری».</div>
+  </div>
+  <div class="ref"><b>منبع تمرینی:</b> <span class="m">md1</span> صفحات ۲۴ تا ۴۲ (از مدل سوییچی تا گیت‌های <span class="m">CMOS</span>). <span class="m">Verilog</span>: اسلایدهای ۲ و ۳ (سطح گیت).</div>
+</section>
+
+<!-- ============ BASE 3 boolean ============ -->
+<section id="base3">
+  <h2>بیس ۳ — جبر بول، <span class="m">SOP/POS</span> و قانون‌های اولیه</h2>
+  <div class="grid2">
+    <div>
+      <h3>قانون‌های پرکاربرد (هر قانون دوگان هم دارد)</h3>
+      <table class="ltrtab">
+        <tr><th>قانون</th><th>فرم</th><th>فرم دوگان (جای · با +)</th></tr>
+        <tr><td>همانی</td><td>A+0=A · A·1=A</td><td>—</td></tr>
+        <tr><td>متمم</td><td>A+Ā=1 · A·Ā=0</td><td>—</td></tr>
+        <tr><td>توزیع</td><td>A(B+C)=AB+AC</td><td>A+BC=(A+B)(A+C)</td></tr>
+        <tr><td>دمورگان</td><td>(AB)′=Ā+B̄</td><td>(A+B)′=Ā·B̄</td></tr>
+        <tr><td>جذب</td><td>A+AB=A</td><td>A(A+B)=A</td></tr>
+        <tr><td>افزونگی</td><td>A+ĀB=A+B</td><td>A(Ā+B)=A·B</td></tr>
+        <tr><td><b>اجماع (Consensus)</b></td><td>AB+ĀC+BC = AB+ĀC</td><td>دوگان: (A+B)(Ā+C)(B+C)=(A+B)(Ā+C)</td></tr>
+      </table>
+      <div class="note"><b>چرا اجماع مهم‌ترین قانون این جزوه است؟</b> جملهٔ اضافهٔ <span class="m">BC</span> از نظر منطقی redundant است، اما جلوی <span class="m">Hazard</span> را می‌گیرد. اولویتی‌ترین مبحث آزمون دقیقاً همین‌جا به بیس وصل می‌شود (بخش ۱).</div>
+    </div>
+    <div>
+      <h3>فرم‌های استاندارد</h3>
+      <div class="formula"><span class="lbl">مین‌ترم، ماکس‌ترم، SOP و POS:</span>
+        m<sub>i</sub>: حاصل‌ضرب همهٔ متغیرها (متغیرِ 1 بدون خط، متغیرِ 0 با خط) برای ردیف i &nbsp;|&nbsp;
+        M<sub>i</sub> = (m<sub>i</sub>)′ &nbsp;|&nbsp; SOP = Σ m<sub>i</sub> &nbsp;|&nbsp; POS = Π M<sub>i</sub></div>
+      <ul>
+        <li>ایندکس مین‌ترم = مقدار باینریِ ردیف جدول درستی (<span class="m">ABC=110 → m<sub>6</sub></span>).</li>
+        <li>جملهٔ ماکس‌ترمِ <span class="m">M<sub>i</sub></span> در همان ردیف صفر است؛ پس <span class="m">POS</span> یعنی حاصل‌ضربِ ماکس‌ترم‌های ردیف‌های صفر.</li>
+        <li>تبدیل سریع: <span class="m">F = Σm(i) ⟺ F′ = Σm(j)</span> که <span class="m">j</span>ها مکمل همان مجموعه در <span class="m">0…2<sup>n</sup>−1</span> هستند؛ و <span class="m">POS</span> تابع، همان <span class="m">SOP</span> متمم است.</li>
+        <li><b><span class="m">Don't Care (d)</span>:</b> در <span class="m">SOP</span> می‌توانی ۱ بگیری یا نگیری؛ در <span class="m">POS</span> می‌توانی ۰ بگیری یا نگیری. در شمارش <span class="m">PI/EPI</span> خانهٔ <span class="m">d</span> فقط برای بزرگ‌کردن گروه می‌آید، هرگز «خانهٔ اجباری» نیست.</li>
+      </ul>
+      <h3>تکنیک ساده‌سازی دستی در ۲۰ ثانیه</h3>
+      <ol>
+        <li>متمم‌ها را با دمورگان به لبه‌ها «هل بده» (push bubbles) تا گیت‌ها یکی‌دست شوند.</li>
+        <li>جمله‌های تکراری و زیرمجموعه را حذف کن (<span class="m">A+AB=A</span>).</li>
+        <li>اگر دو جمله فقط در یک متغیر فرق دارند (<span class="m">AB+ĀB</span>) آن متغیر حذف می‌شود (<span class="m">=B</span>).</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BASE 4 universal ============ -->
+<section id="base4">
+  <h2>بیس ۴ — پیاده‌سازی با گیت محدود، کامل‌بودن تابعی و سه‌حالته</h2>
+  <div class="grid2">
+    <div>
+      <h3>فقط <span class="m">NAND</span> یا فقط <span class="m">NOR</span></h3>
+      <div class="formula"><span class="lbl">ساخت هر گیت با NAND تنها:</span>
+        NOT: A′ = NAND(A,A) &nbsp;|&nbsp; AND: (AB)′′ &nbsp;|&nbsp; OR: A+B = Ā′ · B̄′ (بعد NAND)</div>
+      <ul>
+        <li><b><span class="m">NAND-only</span> برای <span class="m">SOP</span>:</b> هر حاصل‌ضرب را با <span class="m">NAND</span> بساز (متممِ جمله)، بعد بین جمله‌ها باز <span class="m">NAND</span> بگذار (دمورگان: جمعِ جمله‌ها = <span class="m">NAND</span> متممِ جمله‌ها). اینترترها را با <span class="m">NAND</span> دوورودیِ مقید به هم بساز.</li>
+        <li><b><span class="m">NOR-only</span> برای <span class="m">POS</span>:</b> تصویرِ دوگانِ بالا؛ هر جمع را با <span class="m">NOR</span> بساز و بین جمع‌ها <span class="m">NOR</span> بگذار.</li>
+        <li><b>هل‌دادن حباب:</b> <span class="m">AND</span> با حباب روی خروجی + حباب روی ورودی‌ها = <span class="m">OR</span>. در سؤال‌های «پیاده‌سازی کمینه با <span class="m">NOT/NAND2/NAND3</span>» شمارش گیت و تأخیر هر دو از همین تبدیل درمی‌آید (نگاه کن به سؤال ۱۴۰۳).</li>
+      </ul>
+      <h3>کامل‌بودن تابعی (<span class="m">Functional Completeness</span>)</h3>
+      <div class="formula"><span class="lbl">معیار عملی:</span>
+        مجموعه کامل است ⟺ بتوان با آن NOT و AND (یا معادل) ساخت. &nbsp;{NAND} و {NOR} تنها کامل‌اند؛ {AND,OR} و {XOR} تنها ناقص‌اند.</div>
+    </div>
+    <div>
+      <h3>بافر سه‌حالته و مالتی‌پلکس با سیم مشترک</h3>
+      <table class="ltrtab">
+        <tr><th>E</th><th>Y</th><th>تفسیر</th></tr>
+        <tr><td>1</td><td>Y = A</td><td>فعال: خروجی = ورودی</td></tr>
+        <tr><td>0</td><td>Y = Z</td><td>غیرفعال: امپدانس بالا (شناور)</td></tr>
+      </table>
+      <ul>
+        <li>چند بافر روی یک سیم: فقط <b>یک</b> <span class="m">E</span> باید ۱ باشد؛ دو تا هم‌زمان ← اتصال کوتاه/مقدار نامعین، هیچ‌کدام ← سیم شناور (<span class="m">Z</span>).</li>
+        <li>با <span class="m">E</span> و <span class="m">Ē</span> همین بافر یک <span class="m">MUX 2-to-1</span> می‌سازد (ایدهٔ سؤال ۱۴۰۰).</li>
+        <li>در <span class="m">Verilog</span> خروجی شناور را با <span class="m">1'bz</span> نشان می‌دهند؛ تأخیرهای <span class="m">to-Z</span> در بخش <span class="m">Verilog/CMOS</span> می‌آید.</li>
+      </ul>
+      <div class="ref"><b>منبع تمرینی:</b> <span class="m">md1</span> صفحات ۳۰ تا ۴۲ و ۹۶ به بعد (پیاده‌سازی با <span class="m">NAND/NOR</span>)؛ <span class="m">md2</span> صفحهٔ ۲: ساختار <span class="m">PLA</span> (سطح پایینِ اولویت، فقط ایدهٔ «<span class="m">decoder + OR</span>»).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BASE 5 Kmap ============ -->
+<section id="base5">
+  <h2>بیس ۵ — کارنو، <span class="m">PI/EPI</span> و <span class="m">Don't Care</span>: تکنیک پایه</h2>
+  <div class="grid2">
+    <div>
+      <h3>قوانین گروه‌بندی (۵ قانون)</h3>
+      <ol class="steps">
+        <li>جهت محورها را <b>گری (<span class="m">Gray</span>)</b> بچین: <span class="m">00, 01, 11, 10</span> — هر دو خانهٔ مجاور فقط در یک بیت فرق دارند.</li>
+        <li>گروه فقط اندازهٔ توانِ دو می‌گیرد: ۱، ۲، ۴، ۸… و فقط روی خانه‌های ۱ (و <span class="m">d</span>).</li>
+        <li>لبه‌های چپ/راست و بالا/پایین نقشه به هم «چسبیده»‌اند (پیچش توروئیدی).</li>
+        <li>گروه را تا جایی بزرگ کن که دیگر همهٔ خانه‌هایش ۱ نباشند؛ هر گروهِ بیشینه یک <b><span class="m">Prime Implicant (PI)</span></b> است.</li>
+        <li>خانهٔ ۱ای که فقط در یک <span class="m">PI</span> هست ← آن ایده <b><span class="m">Essential (EPI)</span></b> است و حتماً در جواب نهایی می‌آید.</li>
+      </ol>
+      <div class="formula"><span class="lbl">ترجمهٔ گروه به جمله:</span>
+        بیتِ ثابتِ 1 در گروه ← متغیرِ بدون خط؛ بیتِ ثابتِ 0 ← متغیرِ خط‌دار؛ بیتِ متغیر ← حذف از جمله.</div>
+      <h3>الگوریتم حل سؤال PI/EPI</h3>
+      <ol>
+        <li>همهٔ <span class="m">PI</span>ها را فهرست کن (گروه‌های بیشینه).</li>
+        <li>برای هر خانهٔ ۱ مشخص کن در کدام <span class="m">PI</span>ها هست؛ خانهٔ تک‌پوشش ← <span class="m">EPI</span>.</li>
+        <li>بعد از انتخاب <span class="m">EPI</span>ها، خانه‌های باقی‌مانده را با کم‌ترین <span class="m"> تعداد PI</span> بپوشان (خانه‌های <span class="m">d</span> اجبار ندارند).</li>
+        <li>برای <span class="m">POS</span> دقیقاً همین کار را با خانه‌های ۰ انجام بده.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>مثال کامل: <span class="m">F(A,B,C)=Σm(1,3,4,5,7)</span></h3>
+      <table class="ltrtab">
+        <tr><th>A \ BC</th><th>00</th><th>01</th><th>11</th><th>10</th></tr>
+        <tr><td>0</td><td>0 (m0)</td><td><b>1 (m1)</b></td><td><b>1 (m3)</b></td><td>0 (m2)</td></tr>
+        <tr><td>1</td><td><b>1 (m4)</b></td><td><b>1 (m5)</b></td><td><b>1 (m7)</b></td><td>0 (m6)</td></tr>
+      </table>
+      <ul>
+        <li><span class="m">PI</span>ها: <span class="m">ĀC</span> ‏(<span class="m">m1,m3</span>)، <span class="m">AB̄</span> ‏(<span class="m">m4,m5</span>)، <span class="m">BC</span> ‏(<span class="m">m3,m7</span>)، <span class="m">AC</span> ‏(<span class="m">m5,m7</span>) ← <b>۴ تا <span class="m">PI</span></b>.</li>
+        <li><span class="m">m4</span> فقط در <span class="m">AB̄</span> و <span class="m">m1</span> فقط در <span class="m">ĀC</span> است ← <b>۲ تا <span class="m">EPI</span></b>: <span class="m">AB̄</span> و <span class="m">ĀC</span>.</li>
+        <li>بعد از این دو، فقط <span class="m">m7</span> می‌ماند؛ انتخاب آزاد بین <span class="m">BC</span> و <span class="m">AC</span>:</li>
+      </ul>
+      <div class="formula"><span class="lbl">دو جواب کمینه (هر دو درست‌اند):</span>
+        F = AB̄ + ĀC + BC &nbsp;&nbsp;یا&nbsp;&nbsp; F = AB̄ + ĀC + AC</div>
+      
+    </div>
+  </div>
+    <div class="fig">
+        <img style="width:84%" src="assets/kmap_pi_md1_p60.jpg" alt="Kmap PI EPI از جزوه اصلی">
+        <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۶۰): تعریف <span class="m">Implicant/PI/EPI</span> و مثال گروه‌بندی با هایلایت. <span class="m">md1</span> صفحات ۴۸ تا ۶۶ = کارنو و <span class="m">PI/EPI</span>؛ صفحات ۶۶ تا ۶۸ سؤال‌های شمارش <span class="m">PI/EPI</span> (الگوی ۱۴۰۰Q71 و ۱۴۰۱Q70).</div>
+      </div>
+  <div class="note"><b>دام شمارش:</b> گروهی که زیرمجموعهٔ گروه بزرگ‌تری است <span class="m">PI</span> نیست (مثلاً <span class="m">ĀB̄C</span> زیرمجموعهٔ <span class="m">ĀC</span> است و شمرده نمی‌شود). خانهٔ <span class="m">d</span> را در گروه «حاضر» حساب کن ولی برای <span class="m">EPI</span> بودن، فقط خانه‌های ۱ ملاک‌اند.</div>
+</section>
+
+<!-- ============ 1 HAZARD / TIMING ============ -->
+<section id="hazard" class="topic">
+  <h2>۱ — تایمینگ و <span class="m">Hazard</span> ‌<span class="prio p1">اولویت ۱ — پرتکرارترین خانوادهٔ اخیر</span></h2>
+  <p><span class="tag">۱۴۰۰Q72</span><span class="tag">۱۴۰۱Q71</span><span class="tag">۱۴۰۲Q66</span><span class="tag">۱۴۰۳Q70</span><span class="tag">۱۴۰۴Q66</span><span class="tag">۱۴۰۵Q67/Q68</span> — در هر شش سال سؤال تأخیر آمده و از ۱۴۰۲ به بعد سؤال صریح <span class="m">Hazard</span> هم هر سال تکرار شده است.</p>
+
+  <h3>۱-الف) قضیه‌ها و تعریف‌ها</h3>
+  <div class="grid2">
+    <div class="formula"><span class="lbl">تأخیر انتشار:</span>
+      t<sub>PLH</sub>: زمان 0→1 خروجی &nbsp;|&nbsp; t<sub>PHL</sub>: زمان 1→0 &nbsp;|&nbsp; اگر جدا نداده: هر گیت یک عدد مشترک (مثلاً t<sub>pd</sub>)</div>
+    <div class="formula"><span class="lbl">قضیهٔ خطر ایستا (Static Hazard):</span>
+      در فرم SOP اگر گذار روی یک متغیر بین دو خانهٔ ۱ِ مجاور باشد که در دو implicant متفاوت‌اند و هیچ implicantای هر دو را با هم پوشش نمی‌دهد ← خروجی لحظه‌ای 0 می‌شود (Glitch).</div>
+  </div>
+  <ul>
+    <li><b>Static-1:</b> خروجی باید ۱ بماند ولی یک پالس ۰ می‌زند (در <span class="m">SOP</span>).</li>
+    <li><b>Static-0:</b> خروجی باید ۰ بماند ولی یک پالس ۱ می‌زند (دوگانِ بالا در <span class="m">POS</span>: دو خانهٔ ۰ِ مجاور با clauseهای متفاوت).</li>
+    <li><b>Dynamic:</b> خروجی منطقاً فقط یک بار باید عوض شود ولی به‌علت مسیرهای نابرابرِ همگرا چند بار بالا/پایین می‌شود.</li>
+    <li><b>شرط لازم:</b> مسیرهای همگرا تأخیر نابرابر داشته باشند. با تأخیر صفرِ ایده‌آل Hazard «دیده» نمی‌شود، با تأخیر واقعی همیشه در گذارهای حساس هست.</li>
+  </ul>
+  <div class="formula"><span class="lbl">حذف Hazard ایستاِ ۱ با جملهٔ اجماع (Consensus):</span>
+    F = AB + ĀC &nbsp;→&nbsp; F<sub>hf</sub> = AB + ĀC + BC &nbsp;|&nbsp; قانون: AB + ĀC + BC = AB + ĀC (منطقاً یکی، زمانی متفاوت)</div>
+
+  <h3>۱-ب) تکنیک حل — الگوریتم زمان‌رسیدن (Arrival-Time)</h3>
+  <ol class="steps">
+    <li>برای هر سیم «زودترین/دیرترین زمان تغییر» را بنویس: ورودیِ در حال تغییر در <span class="m">t=0</span>، بقیه ثابت.</li>
+    <li>از ورودی‌ها به‌سمت خروجی جلو برو: زمان خروجی هر گیت = زمان رسیدنِ تغییرِ ورودیِ «حساس‌شده» + تأخیر گیت. گیت فقط وقتی تغییر را رد می‌کند که ورودی‌های دیگرش در سطحِ فعال‌کننده باشند (<span class="m">AND</span>: بقیه ۱؛ <span class="m">OR</span>: بقیه ۰؛ <span class="m">XOR</span>: همیشه حساس).</li>
+    <li>اگر دو مسیر همگرا روی یک گیت رسیدند، خروجی هر دو زمان را می‌بیند؛ فاصلهٔ بین آن‌ها = پهنای <span class="m">Glitch</span>.</li>
+    <li>برای سؤال Hazard اول کارنو را بکش: گذار ورودی را مشخص کن، بعد دو خانهٔ قبل/بعد را پیدا کن و ببین در یک گروه‌اند یا نه.</li>
+  </ol>
+  <div class="formula"><span class="lbl">مسیر بحرانی و حداکثر فرکانس (برای سؤال‌های Setup/Hold):</span>
+    T<sub>clk</sub> ≥ t<sub>setup</sub> + t<sub>logic,max</sub> + t<sub>cq/clk-to-Q</sub> &nbsp;|&nbsp; f<sub>max</sub> = 1/T<sub>clk,min</sub> &nbsp;|&nbsp; شرط Hold: t<sub>cq,min</sub>+t<sub>logic,min</sub> ≥ t<sub>hold</sub></div>
+
+  <h3>۱-ج) مثال حل‌شدهٔ کامل — همان مثال کلاسیک جزوهٔ اصلی</h3>
+  <p><b>صورت:</b> <span class="m">F = AB + ĀC</span> با تأخیر <span class="m">AND = NOT = 1ns</span> و <span class="m">OR = 2ns</span>. ورودی <span class="m">A</span> از ۱ به ۰ می‌افتد و <span class="m">B=C=1</span> ثابت‌اند. <span class="m">Glitch</span> را پیدا و حذف کن.</p>
+  <div class="fig">
+    <svg viewBox="0 0 720 280" role="img" aria-label="Hazard circuit" style="font-family:'Cambria Math',serif;direction:ltr">
+      <g fill="none" stroke="#17202a" stroke-width="2.4">
+        <path d="M60 50 H190 M60 80 H190 M60 198 H150 V228 H248 V198 H260"/>
+        <path d="M120 50 V190 H170"/>
+        <rect x="190" y="35" width="75" height="60"/><circle cx="265" cy="62" r="0"/>
+        <path d="M265 62 H315 V115 H360"/>
+        <rect x="170" y="165" width="50" height="50"/><circle cx="228" cy="190" r="7"/><path d="M235 190 H248 V165 H260"/>
+        <rect x="260" y="145" width="75" height="70"/>
+        <path d="M335 180 H345 V155 H360"/>
+        <rect x="360" y="85" width="75" height="100"/>
+        <path d="M435 135 H505"/>
+        <circle cx="120" cy="50" r="4" fill="#17202a"/>
+      </g>
+      <g font-size="19" fill="#17202a">
+        <text x="38" y="57">A</text><text x="38" y="87">B</text><text x="38" y="205">C</text>
+        <text x="218" y="72" text-anchor="middle">&amp;</text>
+        <text x="195" y="197" text-anchor="middle" font-size="17">1</text>
+        <text x="297" y="187" text-anchor="middle">&amp;</text>
+        <text x="397" y="142" text-anchor="middle" font-size="17">&#8805;1</text>
+        <text x="272" y="52" fill="#0b6e4f">e=AB</text>
+        <text x="300" y="132" fill="#8a6100">f=&#256;C</text>
+        <text x="512" y="142">F</text>
+        <text x="115" y="245" font-size="16">NOT 1ns</text>
+        <text x="190" y="115" font-size="16">AND 1ns</text>
+        <text x="265" y="238" font-size="16">AND 1ns</text>
+        <text x="445" y="205" font-size="16">OR 2ns</text>
+      </g>
+    </svg>
+    <div class="cap">مدار مثال با نماد مستطیلی: گیت بالایی <span class="m">e=AB</span>، گیت پایینی <span class="m">f=ĀC</span> و خروجی <span class="m">F=e+f</span>.</div>
+  </div>
+  <div class="fig">
+    <svg viewBox="0 0 720 270" role="img" aria-label="Hazard waveform" style="font-family:'Cambria Math',serif;direction:ltr">
+      <g fill="none" stroke="#17202a" stroke-width="2.4">
+        <path d="M100 45 H150 V71 H620"/>
+        <path d="M100 95 H230 V121 H620"/>
+        <path d="M100 171 H310 V145 H620"/>
+        <path d="M100 195 H340 V221 H380 V195 H620"/>
+        <path d="M100 195 H620" stroke="#b42318" stroke-dasharray="8 6"/>
+        <path d="M150 25 V235 M230 25 V235 M310 25 V235 M340 25 V235 M380 25 V235" stroke="#90a4b8" stroke-width="1.3" stroke-dasharray="4 4"/>
+      </g>
+      <g font-size="19" fill="#17202a">
+        <text x="68" y="52">A</text><text x="68" y="102">e</text><text x="68" y="152">f</text><text x="68" y="202">F</text>
+        <text x="143" y="18" font-size="16">0</text><text x="223" y="18" font-size="16">1</text><text x="303" y="18" font-size="16">2</text><text x="333" y="18" font-size="16">3</text><text x="373" y="18" font-size="16">4</text><text x="410" y="18" font-size="16">ns</text>
+        <text x="460" y="215" fill="#b42318" font-size="17">F with BC term</text>
+      </g>
+    </svg>
+    <div class="cap">شکل‌موج: <span class="m">e</span> در <span class="m">1ns</span> می‌افتد (مسیر مستقیم)، <span class="m">f</span> در <span class="m">2ns</span> بالا می‌رود (مسیر <span class="m">NOT</span>). خروجی <span class="m">OR</span> با تأخیر ۲نانوثانیهٔ خودش بین ۳ تا ۴ نانوثانیه ۰ می‌شود؛ خط‌چین قرمز پایین یعنی F پس از اضافه‌کردن جملهٔ اجماعِ <span class="m">BC</span>.</div>
+  </div>
+  <ol class="steps">
+    <li><b>کارنو:</b> گذار <span class="m">111 → 011</span> (افتادن <span class="m">A</span> با <span class="m">B=C=1</span>). خانهٔ <span class="m">m7</span> در گروه <span class="m">AB</span> و خانهٔ <span class="m">m3</span> در گروه <span class="m">ĀC</span> است؛ گروهِ <span class="m">BC</span> (هر دو خانه) در فرم فعلی وجود ندارد ← <b>Hazard ایستاِ ۱ قطعی است</b>.</li>
+    <li><b>زمان‌بندی:</b> <span class="m">e</span> بعد از <span class="m">1ns</span> می‌افتد؛ <span class="m">f</span> بعد از <span class="m">NOT+AND=2ns</span> بالا می‌رود؛ <span class="m">F</span> ترکیب این دو با <span class="m">OR=2ns</span> است: افت در <span class="m">3ns</span>، برگشت در <span class="m">4ns</span> ← <b>Glitch با پهنای ۱ns</b>.</li>
+    <li><b>حذف:</b> جملهٔ اجماع <span class="m">BC</span> را اضافه کن: <span class="m">F = AB + ĀC + BC</span>. وقتی <span class="m">B=C=1</span> است جملهٔ <span class="m">BC</span> در تمام گذار ۱ می‌ماند و خروجی <span class="m">OR</span> هرگز ۰ نمی‌شود (خط‌چین شکل‌موج).</li>
+  </ol>
+  <div class="grid2">
+    <div>
+      <h4>مثال کوتاهِ تأخیر تجمعی (الگوی ۱۴۰۱Q71)</h4>
+      <p>مدار: <span class="m">y1=Ā</span> (تأخیر ۱)، <span class="m">y2=AND(y1,B)</span> (تأخیر ۲)، <span class="m">y3=OR(y2,C)</span> (تأخیر ۳)، با <span class="m">B=C=1</span>. افتادن <span class="m">A</span> در <span class="m">t=0</span>: <span class="m">y1</span> در ۱، <span class="m">y2</span> در ۳، <span class="m">y3</span> در <b>۶ نیوثانیه</b> بالا می‌رود. مسیر مستقیم <span class="m">C→OR</span> کوتاه‌تر (۳) است ولی <span class="m">C</span> ثابت است و گذار را نمی‌سازد؛ ملاک، مسیرِ حساس‌شده است نه کوتاه‌ترین مسیر گراف.</p>
+    </div>
+    <div class="note"><b>دام طراح در Hazard:</b> باید دو چیز را جدا جواب بدهی: «شرط وقوع» (کدام گذار؟ کدام خانه‌های مجاور؟) و «زمان/پهنای Glitch». خیلی از گزینه‌ها شرط را درست می‌گویند ولی پهنای پالس را با مسیر اشتباه حساب می‌کنند؛ همیشه خط زمانیِ هر شاخه را جدا بنویس.</div>
+  </div>
+  <div class="fig">
+    <img class="tall" src="assets/hazard_md1_p72.jpg" alt="Hazard از جزوه اصلی">
+    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۷۲): دقیقاً همین مثالِ <span class="m">g=ab+āc</span> با مدار، شکل‌موج و گروه‌بندی کارنو. ادامهٔ تمرینِ همین مبحث: <span class="m">md1</span> صفحات ۷۲ تا ۹۰؛ حذف <span class="m">Hazard</span> با اجماع: صفحهٔ ۷۸ (برش زیر).</div>
+  </div>
+  <div class="fig">
+    <img src="assets/hazard_free_md1_p78.jpg" alt="حذف Hazard با جمله اجماع">
+    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۷۸): فرم <span class="m">Hazard-Free</span> و اضافه‌کردن جملهٔ <span class="m">bc</span> روی کارنو.</div>
+  </div>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md1</span> ص ۷۲–۹۰ کامل (Hazard و شمارش تأخیر در شبکه). سؤال‌های واقعی هم‌خانواده: ۱۴۰۲Q66 (شمارش Hazard با <span class="m">Don't Care</span>)، ۱۴۰۴Q66 و ۱۴۰۵Q67 (شرط/زمان/پهنای <span class="m">Static Hazard</span>).</div>
+</section>
+
+<!-- ============ 2 FLIP-FLOPS ============ -->
+<section id="ff" class="topic">
+  <h2>۲ — لچ و فلیپ‌فلاپ، جدول تحریک و تبدیل <span class="prio p1">اولویت ۱</span></h2>
+  <h3>۲-الف) قضیه‌ها</h3>
+  <ul>
+    <li><b>لچ</b> سطح‌حساس است (تا وقتی سطح فعال برقرار است خروجی دنبال ورودی است)؛ <b>فلیپ‌فلاپ</b> لبه‌حساس است (فقط در لحظهٔ لبه نمونه‌برداری می‌کند). لچ <span class="m">SR</span> با <span class="m">NAND</span> متقاطع، ورودی فعال‌صفر می‌گیرد؛ لچ <span class="m">D</span> (S= D، R= D̄) در سطح فعال شفاف است.</li>
+    <li>فلیپ‌فلاپ لبه‌ایِ <span class="m">D</span> از دو لچِ <span class="m">master–slave</span> ساخته می‌شود؛ در لبه نمونه می‌گیرد و خروجی‌اش تا لبهٔ بعدی ثابت می‌ماند. همین ثابت‌ماندن، دلیلِ «record هم‌زمان» در مدارهای ترتیبی است.</li>
+  </ul>
+  <div class="formula"><span class="lbl">معادلهٔ مشخصه (Q⁺ = حالت بعدی):</span>
+    D: Q⁺=D &nbsp;|&nbsp; T: Q⁺=T⊕Q &nbsp;|&nbsp; JK: Q⁺=JQ̄+K̄Q &nbsp;|&nbsp; SR: Q⁺=S+R̄Q ‏(SR≠11 معتبر)</div>
+  <table class="ltrtab">
+    <tr><th>FF</th><th>Q</th><th>Q⁺ خواسته</th><th>ورودی لازم</th><th>توضیح</th></tr>
+    <tr><td>D</td><td>×</td><td>0 / 1</td><td>D = Q⁺</td><td>بی‌قیدوشرط</td></tr>
+    <tr><td>T</td><td>0</td><td>0</td><td>T=0</td><td>بدون تغییر</td></tr>
+    <tr><td>T</td><td>0</td><td>1</td><td>T=1</td><td>تاگل</td></tr>
+    <tr><td>T</td><td>1</td><td>0</td><td>T=1</td><td>تاگل</td></tr>
+    <tr><td>T</td><td>1</td><td>1</td><td>T=0</td><td>بدون تغییر</td></tr>
+    <tr><td>JK</td><td>0</td><td>0</td><td>J=0, K=×</td><td>—</td></tr>
+    <tr><td>JK</td><td>0</td><td>1</td><td>J=1, K=×</td><td>—</td></tr>
+    <tr><td>JK</td><td>1</td><td>0</td><td>J=0, K=1</td><td>—</td></tr>
+    <tr><td>JK</td><td>1</td><td>1</td><td>J=×, K=0</td><td>—</td></tr>
+    <tr><td>SR</td><td>0</td><td>0</td><td>S=0, R=×</td><td>—</td></tr>
+    <tr><td>SR</td><td>0</td><td>1</td><td>S=1, R=0</td><td>—</td></tr>
+    <tr><td>SR</td><td>1</td><td>0</td><td>S=0, R=1</td><td>—</td></tr>
+    <tr><td>SR</td><td>1</td><td>1</td><td>S=×, R=0</td><td>—</td></tr>
+  </table>
+  <p class="small">جدول بالا «جدول تحریک (Excitation)» است: می‌گوید برای رفتن از حالت فعلی به حالت بعدی، ورودیِ FF چه باشد. در طراحی مدار ترتیبی با همین جدول + کارنو، معادلهٔ هر ورودی ساخته می‌شود؛ <span class="m">×</span> یعنی <span class="m">Don't Care</span> (هر دو مقدار جواب می‌دهند).</p>
+
+  <h3>۲-ب) تکنیک حل و تبدیل‌ها</h3>
+  <ol class="steps">
+    <li>نوع FF و لبه را از صورت مشخص کن؛ اگر <span class="m">Preset/Clear</span> ناهمگام دارد اول آن‌ها را در جدول جدا کن (در سطح فعال، کلاک بی‌اثر است).</li>
+    <li>برای تحلیل مدار: از معادلهٔ مشخصه، <span class="m">Q⁺</span> هر FF را به‌صورت تابعِ حالت فعلی و ورودی بنویس.</li>
+    <li>برای طراحی/تبدیل: حالت فعلی → حالت بعدیِ مطلوب را در جدول تحریک بگذار، بعد با کارنو (روی متغیرهای حالت+ورودی) ساده کن.</li>
+  </ol>
+  <div class="formula"><span class="lbl">تبدیل‌های پرکاربرد (از هر FF به FF دیگر):</span>
+    ساخت T با D: D = T⊕Q &nbsp;|&nbsp; ساخت D با T: T = D⊕Q &nbsp;|&nbsp; ساخت SR با JK: S = J·Q̄ ، R = K·Q</div>
+
+  <h3>۲-ج) مثال حل‌شده — شکل‌موج با <span class="m">Reset</span> ناهمگام</h3>
+  <p><b>صورت:</b> فلیپ‌فلاپ <span class="m">D</span> لبه‌بالارونده با <span class="m">Clear</span> ناهمگامِ فعال‌صفر (<span class="m">clr_n</span>). <span class="m">D</span> در بازه‌های متوالی: ۱، ۰، ۱، ۱ و <span class="m">clr_n</span> وسط بازهٔ دوم یک پالس صفرِ کوتاه می‌زند. لبه‌های کلاک در مرز بازه‌ها هستند.</p>
+  <table class="ltrtab">
+    <tr><th>رویداد</th><th>کلاک</th><th>D</th><th>clr_n</th><th>Q بعد از رویداد</th><th>چرا؟</th></tr>
+    <tr><td>بازهٔ ۱</td><td>—</td><td>1</td><td>1</td><td>× (نامشخص)</td><td>هنوز لبه‌ای نیامده</td></tr>
+    <tr><td>لبهٔ ۱</td><td>↑</td><td>1</td><td>1</td><td>1</td><td>نمونه‌برداری D</td></tr>
+    <tr><td>لبهٔ ۲</td><td>↑</td><td>0</td><td>1</td><td>0</td><td>نمونه‌برداری D</td></tr>
+    <tr><td>پالس clr وسط بازهٔ ۳</td><td>—</td><td>1</td><td>0</td><td>0</td><td><b>Clear ناهمگام</b>: بدون کلاک، Q=0</td></tr>
+    <tr><td>لبهٔ ۳</td><td>↑</td><td>1</td><td>1</td><td>1</td><td>نمونه‌برداری D</td></tr>
+    <tr><td>لبهٔ ۴</td><td>↑</td><td>1</td><td>1</td><td>1</td><td>نمونه‌برداری D</td></tr>
+  </table>
+  <div class="note"><b>دام:</b> اگر <span class="m">Reset</span> <b>همگام</b> بود، پالسِ وسط سیکل هیچ اثری نداشت و فقط در لبهٔ بعدی نمونه‌برداری می‌شد. ناهمگام/همگام بودن را همیشه از فهرست حساسیت (<span class="m">Verilog</span>) یا از نماد (<span class="m">PRE/CLR</span> جدا از کلاک) تشخیص بده — این دقیقاً تلهٔ سؤال ۲۰۲۳ (۱۴۰۲) و ۱۴۰۳ است.</div>
+  <div class="fig">
+    <img src="assets/ff_md2_p36.jpg" alt="انواع فلیپ فلاپ و تبدیل">
+    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md2</span>، صفحهٔ PDF ‏۳۶): فلیپ‌فلاپ <span class="m">T</span> و ساخت <span class="m">D</span> با <span class="m">T</span> و برعکس. ادامهٔ مبحث: <span class="m">md2</span> صفحات ۳۶ تا ۴۲ (شکل‌موج‌های <span class="m">Reset</span> ناهمگام و لبه‌ای).</div>
+  </div>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md2</span> ص ۳۶–۴۲ کامل. سؤال واقعی: ۱۴۰۳Q69 (ساخت <span class="m">D</span> لبه‌ای با <span class="m">NAND</span> و شمارش ترانزیستور) و ۱۴۰۴Q65 (شمارندهٔ <span class="m">JK</span> لبه‌پایین‌رونده — لبه را اشتباه بخوانی کل جدول برعکس می‌شود).</div>
+</section>
+
+<!-- ============ 3 COUNTERS ============ -->
+<section id="counter" class="topic">
+  <h2>۳ — شمارنده و ثبات <span class="prio p1">اولویت ۱</span></h2>
+  <h3>۳-الف) قضیه‌ها و فرمول‌ها</h3>
+  <div class="formula"><span class="lbl">مدول و طول دنباله:</span>
+    n فلیپ‌فلاپ ⇒ حداکثر 2<sup>n</sup> حالت &nbsp;|&nbsp; شمارندهٔ دودویی آزاد: Mod = 2<sup>n</sup> &nbsp;|&nbsp; ریپل (آسنکرون): هر FF از لبهٔ FF قبلی کلاک می‌گیرد ⇒ تأخیر خروجی آخر = n·t<sub>FF</sub> و دیکودر در گذارها Glitch دارد</div>
+  <ul>
+    <li><b>شمارندهٔ سنکرون:</b> همه لبهٔ مشترک دارند؛ حالت بعدی = تابعِ ترکیبی از حالت فعلی. تحلیل = نوشتن معادلهٔ <span class="m">D<sub>i</sub>/T<sub>i</sub></span> و ساختن جدول حالت.</li>
+    <li><b>شمارندهٔ ریپل:</b> ساده‌ترین تحلیل: هر <span class="m">FF</span> با لبهٔ مناسب روی <span class="m">Q</span> یا <span class="m">Q̄</span> قبلی تاگل می‌شود؛ شمارش بالا/پایین به انتخاب <span class="m">Q/Q̄</span> و نوع لبه بستگی دارد.</li>
+    <li><b>Mod-N با دیکود و ریست:</b> اگر دیکودِ حالتِ <span class="m">N</span>، ریستِ <b>ناهمگام</b> را بزند، حالتِ <span class="m">N</span> فقط به‌اندازهٔ تأخیر دیکود+ریست دیده می‌شود (نباید در دنبالهٔ اصلی بشماری‌اش)؛ با ریست <b>همگام</b> حالتِ <span class="m">N</span> یک سیکل کامل می‌ماند.</li>
+    <li><b>ثبات شیفت:</b> در هر لبه داده یک بیت جابه‌جا می‌شود؛ بعد از <span class="m">n</span> لبه، کلمهٔ <span class="m">n</span> بیتی کامل وارد شده. <span class="m">SISO/SIPO/PISO/PIPO</span> فقط نامِ جهتِ ورود/خروج‌اند.</li>
+  </ul>
+
+  <h3>۳-ب) تکنیک تحلیل مدار شمارنده (۵ قدم)</h3>
+  <ol class="steps">
+    <li>نوع FF و لبهٔ هرکدام را روی شکل علامت بزن (ریپل است یا مشترک؟).</li>
+    <li>معادلهٔ ورودی هر FF را به‌حسب حالت فعلی بنویس (<span class="m">T<sub>0</sub>, T<sub>1</sub>, …</span> یا <span class="m">D<sub>i</sub></span>).</li>
+    <li>جدول حالت بساز: برای هر حالت فعلی، حالت بعدی و خروجی (اگر تابع حالت است، همان‌جا).</li>
+    <li>دنباله را از حالت اولیه (معمولاً صفر پس از ریست) دنبال کن تا تکرار شود ← مدول و طول دقیق.</li>
+    <li>اگر حالت‌های بلااستفاده هست: بررسی کن مدار به دنبالهٔ اصلی «خودآغازگر (Self-Starting)» است یا در حلقهٔ گیر می‌افتد.</li>
+  </ol>
+
+  <h3>۳-ج) مثال حل‌شده — شمارندهٔ بالاروندهٔ ۳بیتی با <span class="m">T</span></h3>
+  <p>سه فلیپ‌فلاپ <span class="m">T</span> هم‌لبه با <span class="m">T<sub>0</sub>=1</span>، <span class="m">T<sub>1</sub>=Q<sub>0</sub></span>، <span class="m">T<sub>2</sub>=Q<sub>0</sub>Q<sub>1</sub></span>. یعنی بیت صفر همیشه تاگل، بیت یک فقط وقتی بیت صفر ۱ است، بیت دو فقط وقتی هر دو بیت پایین ۱ هستند:</p>
+  <table class="ltrtab">
+    <tr><th>Q<sub>2</sub>Q<sub>1</sub>Q<sub>0</sub> فعلی</th><td>000</td><td>001</td><td>010</td><td>011</td><td>100</td><td>101</td><td>110</td><td>111</td></tr>
+    <tr><td>حالت بعدی</td><td>001</td><td>010</td><td>011</td><td>100</td><td>101</td><td>110</td><td>111</td><td>000</td></tr>
+    <tr><td>عدد اعشاری</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+  </table>
+  <div class="formula"><span class="lbl">الگوی کلی شمارندهٔ دودویی با T:</span>
+    T<sub>0</sub>=1 ، T<sub>1</sub>=Q<sub>0</sub> ، T<sub>2</sub>=Q<sub>0</sub>Q<sub>1</sub> ، … ، T<sub>i</sub>=Q<sub>0</sub>Q<sub>1</sub>…Q<sub>i−1</sub></div>
+  <p><b>نسخهٔ Mod-5:</b> اگر همین شمارنده را با دیکودِ حالتِ ۵ (<span class="m">101</span>) و <span class="m">Clear</span> ناهمگام ببندی، دنبالهٔ اصلی <span class="m">0,1,2,3,4,0,…</span> می‌شود (<span class="m">Mod=5</span>) و حالتِ ۵ فقط یک اسپایکِ تأخیری است. با <span class="m">Clear</span> همگام، حالتِ ۵ یک سیکل کامل می‌ماند و خروجیِ دیکودِ ۵ یک کلاک فعال می‌شود. خیلی از گزینه‌های غلط دقیقاً روی همین «یک سیکل ماندن یا نماندن» فرق دارند (الگوی ۲۰۲۳/۱۴۰۲Q67 و ۱۴۰۴Q65).</p>
+  <div class="note"><b>شمارنده‌های خاص (کم‌حجم ولی سؤال‌ساز):</b> <span class="m">Ring</span> با یک بیت ۱ِ چرخان: <span class="m">Mod=n</span>. <span class="m">Johnson</span> (حلقهٔ پیچیده): <span class="m">Mod=2n</span>. <span class="m">LFSR</span>: دنبالهٔ شبه‌تصادفی با طول <span class="m">2<sup>n</sup>−1</span> (حالت همه‌صفر قفل است و نباید وارد شود).</div>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md2</span> ص ۴۸–۶۶ (تحلیل شمارندهٔ سنکرون و ریپل، جدول حالت بعدی) و ص ۱۰۲ (آی‌سی شمارنده با <span class="m">Load/Up-Down/PRESET/CLR</span>)؛ ثبات شیفت: <span class="m">md2</span> ص ۱۸–۳۰. سؤال واقعی: ۱۴۰۱Q72، ۱۴۰۲Q67، ۱۴۰۴Q65.</div>
+</section>
+
+<!-- ============ 4 FSM ============ -->
+<section id="fsm" class="topic">
+  <h2>۴ — ماشین حالت <span class="m">Moore/Mealy</span> و آشکارساز دنباله <span class="prio p1">اولویت ۱</span></h2>
+  <h3>۴-الف) قضیه‌ها</h3>
+  <div class="grid2">
+    <div class="formula"><span class="lbl">Moore (خروجی = تابع حالت):</span>
+      y = f(s) &nbsp;|&nbsp; خروجی فقط بعد از لبهٔ کلاک عوض می‌شود و با ورودی وسط سیکل تکان نمی‌خورد.</div>
+    <div class="formula"><span class="lbl">Mealy (خروجی = تابع حالت و ورودی):</span>
+      y = f(s, x) &nbsp;|&nbsp; خروجی وسط سیکل با تغییر x عوض می‌شود ⇒ سریع‌تر، ولی در شکل‌موج باید مسیر ترکیبی تا خروجی را هم حساب کنی.</div>
+  </div>
+  <ul>
+    <li>تعداد حالتِ حداقلِ آشکارسازِ الگوی طول <span class="m">L</span> برابر <span class="m">L+1</span> است (پیشوندهای الگو)، مگر هم‌پوشانیِ خاصی حالت‌ها را یکی کند.</li>
+    <li><b>هم‌پوشانی (<span class="m">Overlapping</span>):</b> بعد از تشخیص، پسوندِ انتهای الگو می‌تواند ابتدای تشخیصِ بعدی باشد (مثل الگوی <span class="m">101</span> در رشتهٔ <span class="m">10101</span>). اگر سؤال «بدون هم‌پوشانی» گفت، بعد از تشخیص به حالت صفر برگرد.</li>
+    <li><b>معادل‌سازی حالت‌ها:</b> دو حالت وقتی یکی‌اند که خروجی یکسان دارند و برای هر ورودی به حالت‌های معادل می‌روند. حالت‌های <span class="m">Don't Care</span> (نیمه‌مشخص در <span class="m">RESET</span> و …) می‌توانند ادغام را آسان کنند.</li>
+  </ul>
+
+  <h3>۴-ب) تکنیک طراحی آشکارساز دنباله — روش «طولانی‌ترین پیشوندِ پسوند»</h3>
+  <ol class="steps">
+    <li>حالت‌ها را تعریف کن: <span class="m">S<sub>k</sub></span> یعنی «طولانی‌ترین پسوندِ رشتهٔ دیده‌شده که پیشوندِ الگوست، طولش <span class="m">k</span> است».</li>
+    <li>برای هر حالت و هر ورودی، رشتهٔ «حالت فعلی + ورودی جدید» را بساز و بلندترین پیشوندِ الگو را که پسوندش است پیدا کن ← حالت بعدی.</li>
+    <li>خروجی <span class="m">Moore</span>: فقط حالتِ کامل (<span class="m">S<sub>L</sub></span>) خروجی ۱ دارد. <span class="m">Mealy</span>: روی گذارِ رسیدن به حالت کامل، خروجی ۱ بده (می‌توانی حالت کامل را حذف کنی).</li>
+    <li>جدول را با رشتهٔ نمونهٔ سؤال گام‌به‌گام چک کن (به‌خصوص ادامهٔ هم‌پوشانی بعد از تشخیص).</li>
+  </ol>
+
+  <h3>۴-ج) مثال حل‌شده — آشکارساز هم‌پوشانِ <span class="m">1101</span> (نسخهٔ <span class="m">Moore</span>)</h3>
+  <div class="fig">
+    <svg viewBox="0 0 720 245" role="img" aria-label="FSM 1101" style="font-family:'Cambria Math',serif;direction:ltr">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17202a"/></marker>
+      </defs>
+      <g fill="none" stroke="#17202a" stroke-width="2.2">
+        <path d="M108 105 H172" marker-end="url(#arr)"/>
+        <path d="M228 105 H292" marker-end="url(#arr)"/>
+        <path d="M348 105 H412" marker-end="url(#arr)"/>
+        <path d="M468 105 H532" marker-end="url(#arr)"/>
+        <path d="M68 82 Q52 44 92 52 Q108 56 100 80" marker-end="url(#arr)"/>
+        <path d="M308 82 Q292 44 332 52 Q348 56 340 80" marker-end="url(#arr)"/>
+        <path d="M188 128 Q150 162 114 130" marker-end="url(#arr)"/>
+        <path d="M432 130 Q300 190 108 132" marker-end="url(#arr)"/>
+        <path d="M548 130 Q330 220 96 132" marker-end="url(#arr)"/>
+        <path d="M548 80 Q400 18 228 80" marker-end="url(#arr)"/>
+      </g>
+      <g font-size="18" fill="#17202a">
+        <circle cx="80" cy="105" r="27" fill="#fff"/><text x="80" y="112" text-anchor="middle">S0</text>
+        <circle cx="200" cy="105" r="27" fill="#fff"/><text x="200" y="112" text-anchor="middle">S1</text>
+        <circle cx="320" cy="105" r="27" fill="#fff"/><text x="320" y="112" text-anchor="middle">S2</text>
+        <circle cx="440" cy="105" r="27" fill="#fff"/><text x="440" y="112" text-anchor="middle">S3</text>
+        <circle cx="560" cy="105" r="27" fill="#eaf7ee"/><text x="560" y="112" text-anchor="middle">S4</text>
+        <text x="136" y="96">1</text><text x="256" y="96">1</text><text x="376" y="96">1</text><text x="496" y="96">1</text>
+        <text x="58" y="38">0</text><text x="298" y="38">1</text>
+        <text x="146" y="160">0</text><text x="282" y="184">0</text><text x="316" y="216">0</text>
+        <text x="386" y="34">1</text>
+        <text x="598" y="112" fill="#0b6e4f" font-size="17">out=1</text>
+      </g>
+    </svg>
+    <div class="cap">نمودار حالت آشکارساز <span class="m">1101</span>: پیکان‌های بالا با ورودی ۱ به جلو، پیکان‌های پایین با ورودی ۰ برگشت. از <span class="m">S4</span> با ورودی ۱ برگشت به <span class="m">S1</span> داریم (هم‌پوشانی: پسوند «۱» باقی می‌ماند).</div>
+  </div>
+  <table class="ltrtab">
+    <tr><th>حالت فعلی</th><th>معنا (پیشوند)</th><th>ورودی 0 ← بعدی</th><th>ورودی 1 ← بعدی</th><th>خروجی Moore</th></tr>
+    <tr><td>S0</td><td>“”</td><td>S0</td><td>S1</td><td>0</td></tr>
+    <tr><td>S1</td><td>“1”</td><td>S0</td><td>S2</td><td>0</td></tr>
+    <tr><td>S2</td><td>“11”</td><td>S3</td><td>S2</td><td>0</td></tr>
+    <tr><td>S3</td><td>“110”</td><td>S0</td><td>S4</td><td>0</td></tr>
+    <tr><td>S4</td><td>“1101”</td><td>S0</td><td>S1</td><td><b>1</b></td></tr>
+  </table>
+  <p><b>چک با رشتهٔ <span class="m">1 1 0 1 1</span>:</b> حالت بعد از هر بیت: <span class="m">S1 → S2 → S3 → S4 → S1</span>. خروجی بعد از بیت چهارم یک پالس ۱ می‌دهد (تشخیص <span class="m">1101</span>) و چون بیت پنجم «۱» است، پسوندِ «۱» به‌عنوان شروعِ تشخیص بعدی حفظ می‌شود؛ اگر رشته ادامه داشت <span class="m">101</span>ِ بعدی هم می‌توانست پیدا شود. همین «فراموش نکردنِ پسوند» پر تکرارترین تلهٔ سؤال‌های <span class="m">FSM</span> است.</p>
+  <div class="note"><b>دام شکل‌موج <span class="m">Mealy</span> (الگوی ۱۴۰۵Q66):</b> اگر ورودی وسطِ سیکل عوض شود، خروجیِ <span class="m">Mealy</span> همان وسطِ سیکل (با تأخیر مسیر ترکیبی) عوض می‌شود، نه در لبهٔ بعدی. در جدول دنباله، برای هر بازهٔ بین دو لبه دو سؤال را جدا بپرس: «حالت چیست؟» و «ورودیِ این بازه چیست؟» خروجی از ترکیب این دو درمی‌آید.</div>
+  <div class="fig">
+    <img src="assets/fsm_md2_p84.jpg" alt="نمودار حالت آشکارساز دنباله">
+    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md2</span>، صفحهٔ PDF ‏۸۴): نمودار دستیِ یک آشکارساز دنباله با حلقه‌های هم‌پوشانی. ادامهٔ تمرین: <span class="m">md2</span> ص ۷۲–۹۶ کامل، و مثالِ مدارِ داده‌شده ← جدول حالت در ص ۹۰.</div>
+  </div>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md2</span> ص ۷۲–۹۶ کامل (خودآغازگری، <span class="m">Moore/Mealy</span>، آشکارساز هم‌پوشان). سؤال واقعی: ۱۴۰۱Q73 (الگوی ۱۱۰ سریال)، ۱۴۰۲Q70 (دو الگوی هم‌زمان)، ۱۴۰۳Q65 و ۱۴۰۴Q70 (ترکیب <span class="m">FSM</span> و شمارنده)، ۱۴۰۵Q66 (شکل‌موج <span class="m">Mealy</span>).</div>
+</section>
+
+<!-- ============ 5 VERILOG ============ -->
+<section id="verilog" class="topic">
+  <h2>۵ — <span class="m">Verilog/RTL</span> و استنتاج مدار از کد <span class="prio p2">اولویت ۲ — تقریباً هر سال</span></h2>
+  <h3>۵-الف) قضیه‌ها: کد چه مداری می‌سازد؟</h3>
+  <table>
+    <tr><th>ساختار کد</th><th>مداری که سنتز می‌شود</th><th>نکتهٔ دام</th></tr>
+    <tr><td><span class="m">assign y = f(..)</span> یا <span class="m">always @*</span> با انتساب کامل در همهٔ شاخه‌ها</td><td>منطق ترکیبی (گیت)</td><td>اگر در یک شاخه مقدار نگیرد ← <b>لچ</b> ساخته می‌شود</td></tr>
+    <tr><td><span class="m">always @(posedge clk)</span></td><td>فلیپ‌فلاپ (به تعداد بیت‌های انتساب‌شده)</td><td>متغیری که فقط در همین بلوک و فقط با انتساب <span class="m">&lt;=</span> عوض می‌شود رجیستر است</td></tr>
+    <tr><td><span class="m">always @(posedge clk or posedge/negedge rst)</span></td><td>FF با ریست <b>ناهمگام</b>؛ اولویت با دستور <span class="m">if(rst)</span> اول است</td><td>اگر <span class="m">rst</span> در حساسیت نیست ولی داخل <span class="m">if</span> آمده ← ریست <b>همگام</b></td></tr>
+    <tr><td><span class="m">&lt;=</span> (Nonblocking) در بلوک کلاکی</td><td>نمونه‌برداری هم‌زمانِ مقدارِ «قبل از لبه»</td><td>استفاده از <span class="m">=</span> در بلوک کلاکی ترتیب اجرا را به مدار می‌آورد (Race)</td></tr>
+    <tr><td><span class="m">@*</span> ناقص (حساسیت دستیِ ناقص)</td><td>در شبیه‌سازی ممکن است به‌روزرسانی نشود؛ سنتز همان مداری را می‌سازد که منطق می‌گوید</td><td>سؤال کنکور معمولاً روی «منطقِ قابل سنتز» سوار است، نه باگ شبیه‌سازی؛ ولی اگر صریحاً «شبیه‌سازی» گفت، حساسیت ناقص مهم می‌شود</td></tr>
+  </table>
+  <h3>۵-ب) تکنیک حل در ۳۰ ثانیه</h3>
+  <ol class="steps">
+    <li>اول بلوک‌ها را جدا کن: ترکیبی (<span class="m">@*</span> / <span class="m">assign</span>) در برابر کلاکی (<span class="m">posedge</span>).</li>
+    <li>در بلوک کلاکی: لبه، نوع ریست (همگام/ناهمگام و قطبیتش) و شرط <span class="m">enable</span> را بخوان؛ تعداد FF = مجموع بیت‌های خروجی‌های کلاکی.</li>
+    <li>در بلوک ترکیبی: اگر شاخه‌ای مقدار نمی‌دهد ← لچ؛ اگر <span class="m">case</span> مقدار پیش‌فرض ندارد ← احتمال لچ/نیمه‌مشخص.</li>
+    <li>برای <span class="m">FSM</span> دو بلوکه: بلوک رجیستر حالت (کلاکی، <span class="m">&lt;=</span>) + بلوک حالت بعدی/خروجی (<span class="m">@*</span>). خروجیِ درون بلوک <span class="m">@*</span> و وابسته به ورودی ⇒ <span class="m">Mealy</span>؛ فقط از حالت ⇒ <span class="m">Moore</span>.</li>
+  </ol>
+
+  <h3>۵-ج) مثال حل‌شدهٔ کامل</h3>
+  <pre>module reg_en (
+  input  wire clk, rst_n, en,
+  input  wire [7:0] d,
+  output reg  [7:0] q
+);
+  always @(posedge clk or negedge rst_n) begin
+    if (!rst_n)      q &lt;= 8'b0;
+    else if (en)     q &lt;= d;
+  end
+endmodule</pre>
+  <p><b>استنتاج:</b> ۸ فلیپ‌فلاپ <span class="m">D</span> با <b>ریست ناهمگامِ فعال‌صفر</b> (چون <span class="m">negedge rst_n</span> در حساسیت است و شرط اول بلوک است) + مالتی‌پلکس enable (وقتی <span class="m">en=0</span> مقدار قبلی حفظ می‌شود). اگر حساسیت فقط <span class="m">posedge clk</span> بود، همین کد یک ریستِ <b>همگام</b> می‌داد و پالس ریستِ وسط سیکل بی‌اثر می‌بود.</p>
+  <pre>// simultaneous swap of two registers
+always @(posedge clk) begin
+  a &lt;= b;
+  b &lt;= a;
+end
+// result: a and b really swap</pre>
+  <pre>// wrong version with blocking assignment
+always @(posedge clk) begin
+  a = b;
+  b = a;
+end
+// result: both a and b become the OLD b</pre>
+  <p><b>قاعده:</b> در بلوک کلاکی از <span class="m">&lt;=</span> استفاده کن؛ سمت راست همهٔ انتساب‌ها مقدارِ «قبل از لبه» را می‌بیند. در بلوک ترکیبی <span class="m">@*</span> برعکس، <span class="m">=</span> لازم است تا مقدارِ تازه همان لحظه دیده شود.</p>
+  <h4>عملگرهای پرتکرار سؤال‌ها</h4>
+  <table class="ltrtab">
+    <tr><th>Syntax</th><th>Meaning</th><th>Example / note</th></tr>
+    <tr><td>{a, b}</td><td>Concatenation</td><td>{a,b} puts a above b</td></tr>
+    <tr><td>a[3:0]</td><td>Part-select</td><td>bits 3 down to 0</td></tr>
+    <tr><td>&amp;a</td><td>Reduction AND</td><td>1 only if every bit of a is 1</td></tr>
+    <tr><td>{4{1'b0}}</td><td>Replication</td><td>four zero bits</td></tr>
+    <tr><td>8'hF0 vs 4'hF</td><td>Sized literal</td><td>width matters: extension / truncation</td></tr>
+    <tr><td>sel ? x : y</td><td>Conditional (mux)</td><td>sel ? x : y</td></tr>
+  </table>
+  <h4>قالب دو بلوکهٔ <span class="m">FSM</span> (الگوی ۱۴۰۲Q69 و ۱۴۰۵Q65)</h4>
+  <pre>// current-state register (clocked)
+always @(posedge clk or negedge rst_n)
+  if (!rst_n) state &lt;= S0; else state &lt;= next_state;
+
+// next-state / output (combinational)
+always @* begin
+  next_state = state; out = 0;
+  case (state)
+    S0: if (x) next_state = S1;
+    // ...
+  endcase
+end</pre>
+  <div class="note"><b>دام‌های کلاسیک آزمون:</b> ① ریست را با «لبهٔ اشتباه» خواندن (گاهی در حساسیت <span class="m">posedge rst</span> است ولی شرط <span class="m">if(!rst)</span> داخل بلوک — خودِ کد حکم را می‌دهد، نه اسم سیگنال). ② <span class="m">wire/reg</span> در <span class="m">Verilog</span> کلاسیک: خروجیِ <span class="m">always</span> باید <span class="m">reg</span> باشد؛ این را با «رجیستر بودن سخت‌افزاری» قاطی نکن. ③ علائم <span class="m">nmos/pmos</span> و تأخیرهای <span class="m">to-1/to-0/to-Z</span> (بخش CMOS).</div>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> اسلایدهای <span class="m">Verilog</span> هر ۲۳ اسلاید به ترتیب: ۲–۱۳ سطح گیت و <span class="m">assign</span>/الحاق؛ ۱۴–۱۶ رفتاری و <span class="m">always</span> و تأخیر <span class="m">#</span>؛ ۱۷–۲۳ مدل <span class="m">DFF</span> با <span class="m">Set/Reset/Enable</span>، رجیستر و شمارنده. سؤال واقعی: ۱۴۰۱Q74، ۱۴۰۲Q69، ۱۴۰۳Q67/Q68، ۱۴۰۴Q68/Q69، ۱۴۰۵Q65/Q69.</div>
+</section>
+
+<!-- ============ 6 CMOS ============ -->
+<section id="cmos" class="topic">
+  <h2>۶ — سطح گیت و <span class="m">CMOS/NMOS/PMOS</span> <span class="prio p2">اولویت ۲ — در حال رشد</span></h2>
+  <h3>۶-الف) قضیه‌ها</h3>
+  <ul>
+    <li>گیت <span class="m">CMOS</span> ایستا دو شبکهٔ مکمل دارد: شبکهٔ <b>بالاکشندهٔ <span class="m">PMOS</span></b> به <span class="m">V<sub>DD</sub></span> و شبکهٔ <b>پایین‌کشندهٔ <span class="m">NMOS</span></b> به زمین. خروجی ۱ است اگر/فقط اگر شبکهٔ <span class="m">PMOS</span> وصل باشد؛ خروجی ۰ اگر شبکهٔ <span class="m">NMOS</span> وصل باشد. دو شبکه دقیقاً دوگانِ (متممِ) هم‌اند.</li>
+    <li><span class="m">NMOS</span> با گیتِ ۱ روشن است و ۰ را خوب عبور می‌دهد (ضعیف ۱ را می‌دهد)؛ <span class="m">PMOS</span> با گیتِ ۰ روشن است و ۱ را خوب عبور می‌دهد.</li>
+    <li>در <span class="m">NAND</span>: <span class="m">PMOS</span>ها موازی، <span class="m">NMOS</span>ها سری. در <span class="m">NOR</span>: برعکس. تعداد ترانزیستور: <span class="m">NOT=2</span>، <span class="m">NAND2/NOR2=4</span>، <span class="m">NAND3/NOR3=6</span>.</li>
+    <li>بافر سه‌حالتهٔ <span class="m">CMOS</span>: در سریِ هر شبکه یک ترانزیستور enable می‌نشیند؛ خاموش بودن enable یعنی هر دو شبکه قطع‌اند ← خروجی <span class="m">Z</span>.</li>
+  </ul>
+  <div class="fig">
+    <svg viewBox="0 0 720 300" role="img" aria-label="CMOS NAND switch model" style="font-family:'Cambria Math',serif;direction:ltr">
+      <g fill="none" stroke="#17202a" stroke-width="2.4">
+        <path d="M170 35 H470"/>
+        <path d="M250 35 V65 L278 92 V120 M380 35 V65 L408 92 V120"/>
+        <path d="M170 120 H500 M500 120 H565"/>
+        <path d="M170 70 H250 M170 98 H380"/>
+        <path d="M320 120 V150 L348 177 V185 L320 212 V250"/>
+        <path d="M205 163 H334 M205 205 H334"/>
+        <path d="M240 250 H400"/>
+        <path d="M320 250 V262 M292 262 H348 M304 272 H336 M314 282 H326"/>
+      </g>
+      <g font-size="18" fill="#17202a">
+        <text x="478" y="42">VDD</text>
+        <text x="572" y="127">F</text>
+        <text x="142" y="76">A</text><text x="142" y="104">B</text>
+        <text x="176" y="170">A</text><text x="176" y="212">B</text>
+        <text x="430" y="78" font-size="16">PMOS parallel</text>
+        <text x="430" y="185" font-size="16">NMOS series</text>
+        
+      </g>
+    </svg>
+    <div class="cap">شماتیک ساده‌شدهٔ معادل سوییچیِ <span class="m">NAND2</span> ایستا: خروجی فقط وقتی ۱ است که هر دو <span class="m">PMOS</span> خاموش باشند (هر دو ورودی ۱) — برعکسِ روشن‌بودن مسیر <span class="m">NMOS</span> سری.</div>
+  </div>
+
+  <h3>۶-ب) تکنیک خواندن تابع از روی شبکه</h3>
+  <ol class="steps">
+    <li>شبکهٔ <span class="m">PMOS</span> را با متغیرهای متمم بخوان: روشن بودنِ یک <span class="m">PMOS</span> با ورودیِ گیتِ ۰ است. «مسیر وصل از <span class="m">V<sub>DD</sub></span> تا خروجی» = شرطِ خروجیِ ۱.</li>
+    <li>همان شرط را با دمورگان ساده کن: <span class="m">F = (شرط مسیر PMOS)</span>؛ شبکهٔ <span class="m">NMOS</span> باید دقیقاً complement آن را بدهد (چک کنترل).</li>
+    <li>سری = <span class="m">AND</span> شرط‌ها، موازی = <span class="m">OR</span> شرط‌ها — ولی مراقب متممِ متغیرها در شبکهٔ <span class="m">PMOS</span> باش.</li>
+  </ol>
+  <p><b>مثال:</b> شبکهٔ بالا‌کشنده شامل <span class="m">PMOS(A)</span> موازی با سریِ <span class="m">PMOS(B), PMOS(C)</span> است. مسیر وصل می‌شود اگر <span class="m">Ā + B̄·C̄ = (A·(B+C))′</span> پس <span class="m">F = Ā·(B̄+C̄)</span> و شبکهٔ پایین باید مسیر <span class="m">A</span> سری با موازیِ <span class="m">B,C</span> باشد. در <span class="m">Verilog</span> سطح سوییچ همین ساختار با پریمیتیوهای <span class="m">nmos(out, in, gate)</span> و <span class="m">pmos(out, in, gate)</span> نوشته می‌شود و تأخیر خروجی با سه عدد <span class="m">to-1 / to-0 / to-Z</span> (زمان رفتن به ۱، به ۰، به شناور) داده می‌شود — الگوی ۱۴۰۴Q69 و ۱۴۰۵Q69.</p>
+  <div class="fig">
+    <img src="assets/cmos_md1_p36.jpg" alt="CMOS از جزوه اصلی">
+    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۳۶): تشخیص گیتِ ساخته‌شده با <span class="m">NMOS/PMOS</span> و نوشتن تابع آن (<span class="m">y = ā·s + a·s̄</span> یعنی <span class="m">XOR</span> با <span class="m">XNOR</span> معکوس‌شده).</div>
+  </div>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md1</span> ص ۲۴–۴۲ کامل (مدل سوییچ/منطقی و گیت‌های ترانزیستوری). سؤال واقعی: ۱۴۰۳Q69 (شمارش ترانزیستور <span class="m">DFF</span> ساخته‌شده با <span class="m">NAND</span>)، ۱۴۰۴Q67 (سطح گیت آبشاری)، ۱۴۰۴Q69 و ۱۴۰۵Q69 (تأخیر <span class="m">NMOS/PMOS</span> در <span class="m">Verilog</span>).</div>
+</section>
+
+<!-- ============ 7 COMBINATIONAL ============ -->
+<section id="comb" class="topic">
+  <h2>۷ — بلوک‌های ترکیبی و مدار حسابی <span class="prio p3">اولویت ۳</span></h2>
+  <h3>۷-الف) قضیه‌ها و فرمول‌ها</h3>
+  <div class="grid2">
+    <div>
+      <h4>مالتی‌پلکسر و دیکودر</h4>
+      <div class="formula"><span class="lbl">4-to-1 MUX (انتخاب با S1S0):</span>
+        F = S̄<sub>1</sub>S̄<sub>0</sub>I<sub>0</sub> + S̄<sub>1</sub>S<sub>0</sub>I<sub>1</sub> + S<sub>1</sub>S̄<sub>0</sub>I<sub>2</sub> + S<sub>1</sub>S<sub>0</sub>I<sub>3</sub></div>
+      <ul>
+        <li>هر تابعی با یک <span class="m">MUX 2<sup>n</sup>-to-1</span> ساخته می‌شود: متغیرها را به سلکت بده، بقیه را به ورودی‌ها ۰/۱ ثابت بده (بسط شانون).</li>
+        <li>دیکودر <span class="m">n</span> ورودی، <span class="m">2<sup>n</sup></span> خروجیِ one-hot دارد؛ با <span class="m">OR</span> کردن خروجی‌هایش هر <span class="m">SOP</span>ای ساخته می‌شود (ایدهٔ <span class="m">ROM/PLA</span> — کم‌اولویت).</li>
+        <li><b>Encoder</b> معکوس دیکودر است؛ اگر دو ورودی هم‌زمان ۱ شوند خروجی مبهم است مگر <b><span class="m">Priority Encoder</span></b> باشد که بالاترین اولویت را برمی‌دارد و برای بیت‌های پایین <span class="m">Don't Care</span> می‌گذارد.</li>
+        <li>مقایسه‌گر برابری: <span class="m">A=B ⟺ NOR(A⊕B)</span> روی همهٔ بیت‌ها.</li>
+      </ul>
+    </div>
+    <div>
+      <h4>جمع‌کننده‌ها</h4>
+      <div class="formula"><span class="lbl">Half/Full Adder:</span>
+        HA: S=A⊕B ، C=AB &nbsp;|&nbsp; FA: S=A⊕B⊕C<sub>in</sub> ، C<sub>out</sub>=AB+C<sub>in</sub>(A⊕B)</div>
+      <ul>
+        <li><b>Ripple:</b> حمل از بیت به بیت زنجیر می‌شود؛ بدترین تأخیر تقریباً خطی با تعداد بیت رشد می‌کند.</li>
+        <li><b>Carry Lookahead (CLA):</b> با <span class="m">p<sub>i</sub>=A<sub>i</sub>⊕B<sub>i</sub></span> و <span class="m">g<sub>i</sub>=A<sub>i</sub>B<sub>i</sub></span> می‌توان همهٔ حمل‌ها را موازی و مستقیم از <span class="m">C<sub>in</sub></span> نوشت: <span class="m">C<sub>1</sub>=g<sub>0</sub>+p<sub>0</sub>C<sub>in</sub></span>، <span class="m">C<sub>2</sub>=g<sub>1</sub>+p<sub>1</sub>g<sub>0</sub>+p<sub>1</sub>p<sub>0</sub>C<sub>in</sub></span> و …</li>
+        <li>تأخیر <span class="m">CLA</span> گروهی با <span class="m">G/P</span> تقریباً ثابت می‌ماند؛ در سؤال تأخیر، همیشه «مسیر بحرانیِ واقعی با اعداد داده‌شده» را با روش arrival-time حساب کن، نه فرمول حفظی.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>۷-ب) تکنیک حل</h3>
+  <ol class="steps">
+    <li>در <span class="m">MUX</span>: جدول درستی را برحسب سلکت‌ها گروه کن؛ هر گروه یک ورودی دیتا است. اگر تابع با متغیرهای کمتر خواسته شده، بسط شانون روی همان متغیر.</li>
+    <li>در دیکودر/انکودر: اول مشخص کن خروجی فعال‌بالاست یا فعال‌پایین (دایره روی پایه) — نیمی از گزینه‌های غلط از همین‌جاست.</li>
+    <li>در جمع‌کننده: سؤال تأخیر = سؤال تایمینگ؛ برای هر خروجی (<span class="m">Sum<sub>k</sub></span>، <span class="m">Carry<sub>k</sub></span>) جداگانه arrival-time بنویس (سؤال‌ها خروجی‌ها را جدا می‌خواهند).</li>
+  </ol>
+
+  <h3>۷-ج) مثال کوتاهِ تأخیر جمع‌کننده</h3>
+  <p>جمع‌کنندهٔ <span class="m">FA</span>ای را با تأخیر حملِ هر مرحله <span class="m">t<sub>c</sub>=2</span> و تأخیر تولیدِ <span class="m">Sum</span> از حملِ رسیده <span class="m">t<sub>s</sub>=2</span> بگیر. در یک ریپلِ ۴بیتی بدترین حالت: حملِ نهایی در <span class="m">4×2=8</span> می‌رسد و <span class="m">Sum<sub>3</sub></span> (که وابسته به حملِ ورودیِ مرحلهٔ خودش است) دیرتر از <span class="m">C<sub>4</sub></span> آماده نیست — دقیقاً همین محاسبهٔ مرحله‌ای را باید برای هر بیت جدا انجام بدهی، چون طراح ممکن است تأخیر <span class="m">XOR/AND/OR</span> را جدا بدهد (الگوی ۱۴۰۲Q65 با دو <span class="m">HA</span> و یک <span class="m">OR</span>).</p>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md1</span> ص ۹۶–۱۲۴ (پیاده‌سازی تابع با <span class="m">Decoder/MUX/ROM</span>، سؤال‌های ۸۱ تا ۱۱۳)؛ <span class="m">md2</span> ص ۱۸–۳۰ (<span class="m">HA/FA</span> و <span class="m">BCD Adder</span> — سبک). سؤال واقعی: ۱۴۰۲Q65، ۱۴۰۳Q68 (سنتز <span class="m">ALU</span>)، ۱۴۰۳Q70 و ۱۴۰۴Q67.</div>
+</section>
+
+<!-- ============ 8 DATAPATH ============ -->
+<section id="datapath" class="topic">
+  <h2>۸ — ردیابی <span class="m">Datapath</span> و انتقال ثبات <span class="prio p3">اولویت ۳ — طراحی کامل حذف، ردیابی ماند</span></h2>
+  <h3>۸-الف) قضیه: نمونه‌برداری هم‌زمان</h3>
+  <p>در هر لبهٔ کلاک، همهٔ رجیسترها مقدارِ سمت راستِ انتقال را با <b>مقدارِ قبل از لبه</b> می‌گیرند. پس در ردیابی چندسیکلی، جدول را قدم‌به‌قدم پر کن و هرگز مقدارِ «همین سیکلِ تازه‌بارشده» را در همان سیکل وارد عملیات بعدی نکن.</p>
+  <div class="formula"><span class="lbl">قالب جدول ردیابی:</span>
+    سیکل | سیگنال‌های کنترل | مقدار باس/ALU (با مقادیرِ قبل از لبه) | مقادیر جدید رجیسترها بعد از لبه</div>
+
+  <h3>۸-ب) تکنیک حل</h3>
+  <ol class="steps">
+    <li>برای هر سیکل اول کنترل‌ها را بخوان (<span class="m">Load/Enable/Select</span>)؛ بعد با مقدارهای <b>قبل از لبه</b> عملیات را حساب کن؛ بعد مقصدها را به‌روز کن.</li>
+    <li>روی باس مشترک فقط یک منبع در هر سیکل فعال است (enableهای one-hot)؛ اگر دو منبع فعال دیدی، سؤال روی «برخورد باس» سوار است.</li>
+    <li>در <span class="m">Verilog</span> همین ردیابی با <span class="m">&lt;=</span> خودکار انجام می‌شود؛ در شکل مداری باید دستی جدول بسازی.</li>
+  </ol>
+
+  <h3>۸-ج) مثال حل‌شدهٔ کوچک</h3>
+  <p>رجیسترهای <span class="m">A,B</span> و واحد <span class="m">ALU</span> با خروجی روی باس. مقادیر اولیه <span class="m">A=3</span> و <span class="m">B=5</span>. کنترل‌ها: سیکل ۱: <span class="m">ALU=A+B</span> و <span class="m">LoadA</span>؛ سیکل ۲: <span class="m">ALU=A⊕B</span> و <span class="m">LoadB</span>. سیکل ۳: <span class="m">ALU=A−B</span> و <span class="m">LoadA</span>.</p>
+  <table class="ltrtab">
+    <tr><th>سیکل</th><th>محاسبه با مقادیرِ قبل از لبه</th><th>بعد از لبه: A</th><th>بعد از لبه: B</th></tr>
+    <tr><td>1</td><td>3+5=8 → LoadA</td><td>8</td><td>5</td></tr>
+    <tr><td>2</td><td>8⊕5=13 → LoadB</td><td>8</td><td>13</td></tr>
+    <tr><td>3</td><td>8−13=−5 → LoadA</td><td>−5</td><td>13</td></tr>
+  </table>
+  <p>نکتهٔ کلیدی مثال: در سیکل ۲، <span class="m">A</span> قبلاً ۸ شده و همان ۸ وارد <span class="m">XOR</span> می‌شود؛ این «تأثیر سیکل قبل» است نه خطا. خطا وقتی است که مقدارِ بارِ «همین سیکل» را وسط همان سیکل استفاده کنی.</p>
+  <div class="fig">
+    <img src="assets/datapath_md2_p114.jpg" alt="ردیابی Datapath از جزوه اصلی">
+    <div class="cap">برش از جزوهٔ اصلی (<span class="m">md2</span>، صفحهٔ PDF ‏۱۱۴): ردیابی پنج‌سیکلیِ یک دیتاپت با سیگنال‌های <span class="m">select/LoadR</span> و مقادیر باس <span class="m">XBus/YBus</span> — دقیقاً الگوی سؤال‌های ۱۴۰۰Q74، ۱۴۰۱Q74 و ۱۴۰۵Q70.</div>
+  </div>
+  <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md2</span> ص ۱۱۴ (ردیابی دیتاپت) و ص ۱۰۲ (کنترل‌های شمارنده). سؤال واقعی: ۱۴۰۰Q74، ۱۴۰۱Q74، ۱۴۰۲Q68، ۱۴۰۳Q66، ۱۴۰۵Q70. طراحی کامل <span class="m">Datapath/Control Unit</span> را فعلاً تمرین نکن؛ فقط همین ردیابی را مسلط شو.</div>
+</section>
+
+<!-- ============ LOW PRIORITY ============ -->
+<section id="lowprio" class="topic">
+  <h2>کم‌اولویت — <span class="m">Floating-Point</span>، حافظه و <span class="m">PLA</span> <span class="prio p4">فقط وقت اضافه</span></h2>
+  <div class="grid2">
+    <div>
+      <h3>قالب شناور (فقط ایدهٔ سؤال ۱۴۰۰Q70)</h3>
+      <div class="formula"><span class="lbl">مقدار عدد شناور:</span>
+        x = (−1)<sup>s</sup> · (1+f) · 2<sup>e−bias</sup> &nbsp;|&nbsp; bias = 2<sup>k−1</sup>−1 ‏(k بیت توان)</div>
+      <ul>
+        <li>ایدهٔ «بیت ۱ صریح» یعنی مانتیسِ نرمال‌شده همیشه با ۱ شروع می‌شود و ذخیره نمی‌شود.</li>
+        <li>توانِ واقعی = توانِ ذخیره‌شده منهای بایاس؛ برای مقایسهٔ دو عدد شناور اول توان، بعد مانتیس را مقایسه کن (برای هم‌علامت‌ها).</li>
+        <li>استاندارد کامل (زیرنرمال، گردکردن، <span class="m">NaN/Inf</span>) در بازهٔ ۱۴۰۰–۱۴۰۵ شاهدی نداشته؛ عمیق نشو.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>حافظه و <span class="m">PLA</span> در حد تشخیص</h3>
+      <ul>
+        <li><span class="m">ROM</span>: دیکودرِ آدرس + <span class="m">OR</span> روی کلمات؛ هر <span class="m">SOP</span>ای را می‌سازد. <span class="m">PLA</span>: هر دو صفحهٔ <span class="m">AND</span> و <span class="m">OR</span> قابل برنامه‌ریزی‌اند.</li>
+        <li>ظرفیت RAM: تعداد کلمه × طول کلمه؛ بیت‌های آدرس = <span class="m">log<sub>2</sub></span>(تعداد کلمه).</li>
+        <li>در ۱۴۰۰–۱۴۰۵ سؤال مستقیمی از این خانواده نیست؛ فقط ایدهٔ «دیکودر+OR» را در بخش ترکیبی بلد باش و رد شو.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ref"><b>منبع (اگر وقت اضافه آمد):</b> <span class="m">md2</span> ص ۱–۱۲ (<span class="m">PLA/PAL/ROM/RAM</span> و دیکد آدرس) — طبق نقشهٔ اولویت فعلاً رد می‌شود.</div>
+</section>
+
+<!-- ============ APPENDIX ============ -->
+<section id="appendix" class="topic">
+  <h2>ضمیمه — نقشهٔ سؤال‌های ۱۴۰۰ تا ۱۴۰۵ و نقشهٔ صفحات منابع</h2>
+  <h3>هر سؤال واقعی در این جزوه کجاست؟</h3>
+  <table>
+    <tr><th>سال و سؤال</th><th>موضوع</th><th>بخش این جزوه</th></tr>
+    <tr><td class="c">۱۴۰۰Q70</td><td>ممیز شناورِ بایاس‌دار</td><td>کم‌اولویت</td></tr>
+    <tr><td class="c">۱۴۰۰Q71 · ۱۴۰۱Q70</td><td>شمارش <span class="m">PI/EPI</span></td><td>بیس ۵</td></tr>
+    <tr><td class="c">۱۴۰۰Q72 · ۱۴۰۱Q71</td><td>تأخیر <span class="m">NAND/NOT</span> در شبکه</td><td>۱-ب</td></tr>
+    <tr><td class="c">۱۴۰۰Q73</td><td>کامل‌بودن تابعی با بافر سه‌حالته</td><td>بیس ۴</td></tr>
+    <tr><td class="c">۱۴۰۰Q74 · ۱۴۰۱Q74 · ۱۴۰۵Q70</td><td>ردیابی انتقال بین ثبات‌ها</td><td>۸</td></tr>
+    <tr><td class="c">۱۴۰۰Q75 · ۱۴۰۳Q65 · ۱۴۰۴Q70</td><td><span class="m">FSM</span> + شمارنده/کنترل</td><td>۴ و ۳</td></tr>
+    <tr><td class="c">۱۴۰۱Q72 · ۱۴۰۲Q67 · ۱۴۰۴Q65</td><td>تحلیل شمارندهٔ سنکرون</td><td>۳ و ۲</td></tr>
+    <tr><td class="c">۱۴۰۱Q73</td><td>آشکارساز الگوی ۱۱۰ سریال</td><td>۴</td></tr>
+    <tr><td class="c">۱۴۰۲Q65</td><td>تأخیر <span class="m">Sum/Carry</span> در <span class="m">FA</span></td><td>۷ و ۱</td></tr>
+    <tr><td class="c">۱۴۰۲Q66 · ۱۴۰۴Q66 · ۱۴۰۵Q67/Q68</td><td><span class="m">Hazard</span> و تأخیر انتشار</td><td>۱</td></tr>
+    <tr><td class="c">۱۴۰۲Q69 · ۱۴۰۵Q65</td><td><span class="m">Verilog</span> برای نمودار حالت / بلوک کلاک‌دار</td><td>۵ و ۴</td></tr>
+    <tr><td class="c">۱۴۰۲Q70</td><td><span class="m">FSM</span> تشخیص هم‌زمانِ دو الگو</td><td>۴</td></tr>
+    <tr><td class="c">۱۴۰۳Q67/Q68 · ۱۴۰۴Q68</td><td>استنتاج مدار از کد <span class="m">DFF/ALU</span></td><td>۵</td></tr>
+    <tr><td class="c">۱۴۰۳Q69</td><td>ساخت <span class="m">DFF</span> با <span class="m">NAND</span> + شمارش ترانزیستور</td><td>۶ و ۲</td></tr>
+    <tr><td class="c">۱۴۰۳Q70 · ۱۴۰۴Q67</td><td>پیاده‌سازی کمینه / سطح گیت آبشاری</td><td>بیس ۴ و ۷</td></tr>
+    <tr><td class="c">۱۴۰۴Q69 · ۱۴۰۵Q69</td><td>تأخیر <span class="m">NMOS/PMOS</span> و <span class="m">to-Z</span> در <span class="m">HDL</span></td><td>۶ و ۵</td></tr>
+    <tr><td class="c">۱۴۰۵Q66</td><td>شکل‌موج <span class="m">Mealy</span></td><td>۴</td></tr>
+  </table>
+  <h3>نقشهٔ صفحات منابع اصلی (شمارهٔ صفحهٔ PDF)</h3>
+  <table>
+    <tr><th>منبع</th><th>صفحات</th><th>کاربرد در این جزوه</th></tr>
+    <tr><td><span class="m">md1</span></td><td>۶–۱۸</td><td>بیس ۱ (مبنا و مکمل)</td></tr>
+    <tr><td><span class="m">md1</span></td><td>۲۴–۴۲</td><td>بیس ۲ و بخش ۶ (<span class="m">CMOS</span>)</td></tr>
+    <tr><td><span class="m">md1</span></td><td>۴۸–۶۸</td><td>بیس ۵ (کارنو و <span class="m">PI/EPI</span>)</td></tr>
+    <tr><td><span class="m">md1</span></td><td>۷۲–۹۰</td><td>بخش ۱ (<span class="m">Hazard</span> و تأخیر)</td></tr>
+    <tr><td><span class="m">md1</span></td><td>۹۶–۱۲۴</td><td>بخش ۷ (ترکیبی)</td></tr>
+    <tr><td><span class="m">md2</span></td><td>۱۸–۳۰</td><td>بخش ۷ (<span class="m">HA/FA</span>) و ثبات شیفت</td></tr>
+    <tr><td><span class="m">md2</span></td><td>۳۶–۴۲</td><td>بخش ۲ (<span class="m">FF</span>)</td></tr>
+    <tr><td><span class="m">md2</span></td><td>۴۸–۶۶ · ۱۰۲</td><td>بخش ۳ (شمارنده)</td></tr>
+    <tr><td><span class="m">md2</span></td><td>۷۲–۹۶</td><td>بخش ۴ (<span class="m">FSM</span>)</td></tr>
+    <tr><td><span class="m">md2</span></td><td>۱۰۸</td><td>بخش ۱ (Setup/Hold)</td></tr>
+    <tr><td><span class="m">md2</span></td><td>۱۱۴</td><td>بخش ۸ (ردیابی دیتاپت)</td></tr>
+    <tr><td><span class="m">md2</span></td><td>۱–۱۲</td><td>کم‌اولویت (<span class="m">PLA/RAM</span>)</td></tr>
+    <tr><td>اسلاید <span class="m">Verilog</span></td><td>۱–۲۳</td><td>بخش ۵ کامل</td></tr>
+  </table>
+  <div class="note"><b>محدودیت صداقتِ این نقشه:</b> کدگذاری موضوعیِ بالا از فهرست سؤال‌های آرشیو (۱۴۰۰–۱۴۰۵) است، نه از تصویر تک‌تک دفترچه‌ها. برای ادعای قطعی دربارهٔ «جهت سؤال ۱۴۰۶» باید دفترچه‌های ۱۳۹۶–۱۳۹۹ و دکتری هم کدگذاری شوند؛ این جزوه عمداً روی شش سالِ کدگذاری‌شده سوار است و هر جا داده ندارد، آن را «کم‌اولویتِ اثبات‌نشده» علامت زده، نه «حذف‌شده».</div>
+  <div class="ok"><b>چک‌لیست پایانی قبل از هر تست:</b> ① ترکیبی یا ترتیبی؟ ② لبه و قطبیت‌ها؟ ③ حالت اولیه؟ ④ تأخیر هر گیت از کجا؟ ⑤ <span class="m">Mealy</span> است یا <span class="m">Moore</span>؟ ⑥ در لبهٔ کلاک، همه با مقدارِ قبل از لبه نمونه‌برداری می‌کنند. اگر هر شش سؤال را در ۱۰ ثانیه جواب بدهی، نیمهٔ راه را رفته‌ای.</div>
+</section>
+
+</div>
+</body>
+</html>

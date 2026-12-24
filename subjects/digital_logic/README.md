@@ -17,6 +17,7 @@
 | [historical_questions_1395_1399.md](historical_questions_1395_1399.md) | شواهد ناقص و فهرست کارهای باز ۱۳۹۵ تا ۱۳۹۹ |
 | [trend_and_1406_scenarios.md](trend_and_1406_scenarios.md) | دو سناریوی پیش‌بینی ۱۴۰۶ |
 | [tracker.md](tracker.md) | وضعیت واقعی مطالعه و تسلط |
+| [جزوهٔ PDF مدار منطقی](notes/DIGITAL_LOGIC_PRIORITY_NOTEBOOK.pdf) | جزوهٔ اولویت‌محور شکل‌دار: بیس گیت/بول/کارنو ← Hazard/Timing، ترتیبی/FSM، Verilog، CMOS، ترکیبی، ردیابی Datapath؛ منبع HTML در `notes/DIGITAL_LOGIC_PRIORITY_NOTEBOOK.html` و بازتولید با `notes/make_pdf.py` |
 | [PATTERN_PRIORITY_PLAN_1406.md](PATTERN_PRIORITY_PLAN_1406.md) | الگوی سؤال، فیلتر منابع (md1/md2/Verilog) و ترتیب/عمق مطالعه برای ۱۴۰۶ |
 | [منابع](../../references/SOURCES.md) | فهرست منابع و درجهٔ اعتبار |
 
