@@ -59,7 +59,7 @@
 
 <header class="top">
   <h1>جزوهٔ فرمولی <span class="m">MOSFET</span></h1>
-  <p>بخش ۱ — مبانی <span class="m">NMOS / PMOS</span>، ناحیه‌های کاری، مدل‌های سیگنال کوچک، طبقات <span class="m">CS</span> و <span class="m">CG</span> و <span class="m">CD</span> &nbsp;|&nbsp; نسخهٔ قابل چاپ (<span class="m">A4</span>)؛ قرارداد نمادها مثل جزوهٔ مازفت است (<span class="m">V<sub>eff</sub></span> و <span class="m">k = ½μC<sub>ox</sub>(W/L)</span>) و اسم دوم هر پارامتر در جدول زیر آمده است.</p>
+  <p>جزوهٔ کامل <span class="m">MOSFET</span> (بخش‌های ۱ تا ۴) — مبانی، آینه و زوج تفاضلی، چندطبقه/فیدبک/آپ‌امپ، فرکانس و سوئینگ &nbsp;|&nbsp; نسخهٔ قابل چاپ (<span class="m">A4</span>)؛ قرارداد نمادها مثل جزوهٔ مازفت (<span class="m">V<sub>eff</sub></span> و <span class="m">k = ½μC<sub>ox</sub>(W/L)</span>) و اسم دوم هر پارامتر در بخش ۰ آمده است. بخش <span class="m">BJT</span> جدا و بعد از این می‌آید.</p>
 </header>
 
 <section class="toc">
@@ -74,6 +74,14 @@
     <li><a href="#cg">۶ — گیت مشترک <span class="m">(CG)</span></a></li>
     <li><a href="#cd">۷ — درین مشترک / سورس‌فالوئر <span class="m">(CD)</span></a></li>
     <li><a href="#diode">۸ — اتصال دیودی و کسکود (خلاصهٔ فرمولی)</a></li>
+    <li><a href="#mirrors">۹ — آینه‌های جریان (ساده، کسکود، ویدلر)</a></li>
+    <li><a href="#diff">۱۰ — زوج تفاضلی و CMRR</a></li>
+    <li><a href="#multistage">۱۱ — تقویت‌کنندهٔ چندطبقه و آپ‌امپ دوطبقهٔ میلر</a></li>
+    <li><a href="#feedback">۱۲ — فیدبک (چهار تیپ)</a></li>
+    <li><a href="#opamp">۱۳ — آپ‌امپ ایده‌آل/متناهی، GBW و Slew</a></li>
+    <li><a href="#freq">۱۴ — پاسخ فرکانسی: قطع پایین و بالا</a></li>
+    <li><a href="#swing">۱۵ — سوئینگ و توان</a></li>
+    <li><a href="#transient">۱۶ — گذراهای خازنی و تخلیه با MOSFET</a></li>
   </ul>
 </section>
 
@@ -366,13 +374,211 @@
   <div class="note"><b>دام مشترک این فصل:</b> شاخه‌ای که با منبع جریان ایده‌آل بسته شده، جریان سیگنال ندارد؛ مقاومت دیودیِ آن شاخه در بهره وارد نمی‌شود. قبل از جایگزینی <span class="m">1/g<sub>m</sub></span> بپرس: «جریان از این مقاومت می‌گذرد؟»</div>
 </section>
 
+<!-- ============ PART 2 ============ -->
+<section id="mirrors">
+  <h2>بخش ۲ — آینه‌های جریان و زوج تفاضلی</h2>
+
+  <h3>۹ — آینهٔ جریان ساده (<span class="m">NMOS</span>)</h3>
+  <div class="grid2">
+    <div class="fig">
+      <img class="circ" src="assets/fig_mirror.png" alt="current mirror">
+      <div class="cap">آینهٔ ساده — <span class="m">M1</span> دیودمتصل با <span class="m">I<sub>REF</sub></span>؛ <span class="m">M2</span> خروجی را با همان <span class="m">V<sub>GS</sub></span> کپی می‌کند.</div>
+    </div>
+    <div class="fig">
+      <img class="circ" src="assets/fig_mirror_ss.png" alt="mirror small signal">
+      <div class="cap">سیگنال‌کوچک آینه — ورودی: <span class="m">1/g<sub>m1</sub>∥r<sub>o1</sub></span>؛ خروجی: منبع وابسته موازی با <span class="m">r<sub>o2</sub></span> (پس <span class="m">R<sub>out</sub>=r<sub>o2</sub></span>).</div>
+    </div>
+  </div>
+  <table>
+    <tr><th>کمیت</th><th>فرمول</th></tr>
+    <tr><td>نسبت جریان (با <span class="m">λ</span>)</td><td class="f">I<sub>O</sub>/I<sub>REF</sub> = [(W/L)<sub>2</sub>/(W/L)<sub>1</sub>] · [(1+λ<sub>2</sub>V<sub>DS2</sub>)/(1+λ<sub>1</sub>V<sub>DS1</sub>)]</td></tr>
+    <tr><td>مقاومت خروجی</td><td class="f">R<sub>out</sub> = r<sub>o2</sub></td></tr>
+    <tr><td>حداقل ولتاژ خروجی (<span class="m">NMOS</span>، اشباع <span class="m">M2</span>)</td><td class="f">V<sub>out,min</sub> = V<sub>eff2</sub></td></tr>
+    <tr><td>مقاومت ورودی گره مرجع</td><td class="f">R<sub>in</sub> ≈ 1/g<sub>m1</sub> ∥ r<sub>o1</sub></td></tr>
+  </table>
+  <div class="note"><b>اثر بدنه در آینه:</b> اگر بدنهٔ <span class="m">M2</span> به زمین و سورسش روی زمین باشد (<span class="m">V<sub>SB2</sub>=0</span>) خطایی نیست. اگر سورس <span class="m">M2</span> بالای زمین باشد، <span class="m">V<sub>T2</sub></span> بیشتر می‌شود و با <span class="m">V<sub>GS</sub></span> مشترک، جریان خروجی از نسبت ایده‌آل کمتر می‌شود.</div>
+  <div class="ok"><b>آینهٔ <span class="m">PMOS</span>:</b> سورس‌ها به <span class="m">V<sub>DD</sub></span>؛ همهٔ فرمول‌ها با <span class="m">V<sub>SD</sub></span> و <span class="m">V<sub>eff,p</sub></span>؛ سقف ولتاژ خروجی <span class="m">V<sub>DD</sub>−V<sub>eff,p</sub></span> است. بدنه به <span class="m">V<sub>DD</sub></span> یعنی بدون اثر بدنه.</div>
+
+  <h3>آینهٔ کسکود (<span class="m">Cascode Mirror</span>)</h3>
+  <div class="grid2">
+    <div class="fig">
+      <img class="circ" src="assets/fig_mirror_cascode.png" alt="cascode mirror">
+      <div class="cap">آینهٔ کسکود — <span class="m">M1/M2</span> آینهٔ ساده، <span class="m">M3/M4</span> کسکود با بایاس ثابت <span class="m">V<sub>B</sub></span>.</div>
+    </div>
+    <div>
+      <div class="formula"><span class="lbl">مقاومت خروجی کسکود (ترانزیستور بالایی <span class="m">M4</span>):</span>
+        R<sub>out</sub> ≈ (g<sub>m4</sub>+g<sub>mb4</sub>)·r<sub>o4</sub>·r<sub>o2</sub></div>
+      <ul>
+        <li>حداقل ولتاژ خروجی <span class="m">NMOS</span>: <span class="m">V<sub>out,min</sub> ≈ 2V<sub>eff</sub></span> (هر دو ترانزیستور باید اشباع بمانند) — یعنی <span class="m">R<sub>out</sub></span> بزرگ‌تر، ولی سقفِ نوسان کوچک‌تر.</li>
+        <li><b><span class="m">Regulated Cascode</span> (گین‌بوست):</b> با تقویت‌کنندهٔ کمکی روی گیت کسکود، <span class="m">R<sub>out</sub> ≈ (g<sub>m</sub>r<sub>o</sub>)·r<sub>o</sub></span> — یک مرتبهٔ <span class="m">μ</span> دیگر بزرگ‌تر.</li>
+      </ul>
+      <div class="note"><b>دام:</b> اگر <span class="m">V<sub>out</sub></span> از حداقلِ اشباع پایین‌تر بیاید، ترانزیستور خروجی تریود می‌شود و نسبت جریان و <span class="m">R<sub>out</sub></span> هر دو می‌شکنند. در سؤال آینه اول ناحیهٔ هر دو طرف را چک کن.</div>
+    </div>
+  </div>
+
+  <h3>آینهٔ ویدلر و آینهٔ تخریب‌شده (با مقاومت سورس)</h3>
+  <div class="formula"><span class="lbl">ویدلر (<span class="m">MOSFET</span>، دو ترانزیستور هم‌اندازه با <span class="m">R<sub>S</sub></span> در سورس خروجی):</span>
+    √(I<sub>REF</sub>/k) = √(I<sub>O</sub>/k) + I<sub>O</sub>·R<sub>S</sub> &nbsp;&nbsp;|&nbsp;&nbsp; R<sub>out</sub> ≈ r<sub>o2</sub>[1+(g<sub>m2</sub>+g<sub>mb2</sub>)R<sub>S</sub>]</div>
+  <ul>
+    <li>ویدلر برای جریان‌های خیلی کوچک با نسبت بزرگِ <span class="m">I<sub>REF</sub>/I<sub>O</sub></span> است؛ <span class="m">I<sub>O</sub></span> از معادلهٔ بالا (درجهٔ دو روی <span class="m">√I<sub>O</sub></span>) حل می‌شود.</li>
+    <li>مقاومت سورس (<span class="m">degeneration</span>) در هر آینه‌ای <span class="m">R<sub>out</sub></span> را با ضریب <span class="m">[1+(g<sub>m</sub>+g<sub>mb</sub>)R<sub>S</sub>]</span> بالا می‌برد و نسبت جریان را با افت <span class="m">I<sub>O</sub>R<sub>S</sub></span> روی <span class="m">V<sub>GS</sub></span> اصلاح می‌کند.</li>
+  </ul>
+</section>
+
+<section id="diff">
+  <h3>۱۰ — زوج تفاضلی و نسبت حذف مد مشترک (<span class="m">CMRR</span>)</h3>
+  <div class="grid2">
+    <div class="fig">
+      <img class="circ" src="assets/fig_diff.png" alt="differential pair">
+      <div class="cap">زوج تفاضلی متقارن — دم با منبع جریان <span class="m">I<sub>SS</sub></span>، بارهای <span class="m">R<sub>D1</sub>=R<sub>D2</sub></span>.</div>
+    </div>
+    <div class="fig">
+      <img class="circ" src="assets/fig_diff_half.png" alt="diff half circuit">
+      <div class="cap">نیم‌مدار تفاضلی — در مد تفاضلی سورس‌ها زمین مجازی‌اند؛ هر طرف یک <span class="m">CS</span> با ورودی <span class="m">V<sub>id</sub>/2</span>.</div>
+    </div>
+  </div>
+  <table>
+    <tr><th>کمیت</th><th>فرمول (زوج هم‌اندازه، <span class="m">R<sub>D1</sub>=R<sub>D2</sub>=R<sub>D</sub></span>)</th></tr>
+    <tr><td>جریان DC هر طرف / اضافه‌ولتاژ</td><td class="f">I<sub>D1</sub>=I<sub>D2</sub>=I<sub>SS</sub>/2 ,&nbsp; V<sub>eff,Q</sub>=√(I<sub>SS</sub>/(2k))</td></tr>
+    <tr><td>بهرهٔ تفاضلی (خروجی دوپایانه)</td><td class="f">A<sub>d</sub> = −g<sub>m</sub>·R<sub>D</sub></td></tr>
+    <tr><td>بهرهٔ تک‌پایانه (یک درین)</td><td class="f">A<sub>d,se</sub> = −g<sub>m</sub>·R<sub>D</sub>/2</td></tr>
+    <tr><td>بهرهٔ مد مشترک تک‌پایانه (دم مقاومتی <span class="m">R<sub>SS</sub></span>)</td><td class="f">A<sub>cm,se</sub> = −g<sub>m</sub>R<sub>D</sub>/(1+2g<sub>m</sub>R<sub>SS</sub>) ≈ −R<sub>D</sub>/(2R<sub>SS</sub>)</td></tr>
+    <tr><td><span class="m">CMRR</span> تک‌پایانه</td><td class="f">CMRR = A<sub>d,se</sub>/A<sub>cm,se</sub> = (1+2g<sub>m</sub>R<sub>SS</sub>)/2 ≈ g<sub>m</sub>R<sub>SS</sub></td></tr>
+    <tr><td>محدودهٔ خطی ورودی تفاضلی</td><td class="f">|V<sub>id</sub>| ≤ √2·V<sub>eff,Q</sub></td></tr>
+    <tr><td>بهره با بار آینه‌ای (تک‌پایانه)</td><td class="f">A<sub>d</sub> = −g<sub>m</sub>·(r<sub>o2</sub>∥r<sub>o4</sub>) &nbsp;→&nbsp; بخش ۱۱</td></tr>
+  </table>
+  <div class="note"><b>دام ضریب ۲ (دام موردعلاقهٔ طراح):</b> خروجی «تفاضلی» دو برابر خروجی «تک‌پایانه» است. قبل از هر عددی مشخص کن خروجی از یک درین است یا از اختلاف دو درین. همین‌طور <span class="m">CMRR</span> تک‌پایانه با <span class="m">CMRR</span> تفاضلی فرق دارد.</div>
+  <div class="ok"><b>محدودهٔ مد مشترک ورودی (<span class="m">ICMR</span>):</b> پایینش را اشباع منبع دم تعیین می‌کند (<span class="m">V<sub>CM,min</sub> ≈ V<sub>SS</sub>+|V<sub>DS,sat</sub>|<sub>tail</sub>+V<sub>GS</sub></span> برای <span class="m">NMOS</span>) و بالایش را اشباع ترانزیستورهای ورودی (<span class="m">V<sub>D</sub>≥V<sub>G</sub></span> یعنی <span class="m">V<sub>CM,max</sub> ≈ V<sub>DD</sub>−I<sub>D</sub>R<sub>D</sub></span>).</div>
+</section>
+
+<!-- ============ PART 3 ============ -->
+<section id="multistage">
+  <h2>بخش ۳ — چندطبقه، فیدبک و آپ‌امپ</h2>
+
+  <h3>۱۱ — تقویت‌کنندهٔ چندطبقه و آپ‌امپ دوطبقهٔ میلر</h3>
+  <p>بهرهٔ کل = حاصل‌ضرب بهره‌های طبقات، ولی هر طبقه با مقاومت ورودی طبقهٔ بعد بارگذاری می‌شود؛ اول جایگزینی کن (<span class="m">R<sub>D</sub>′=R<sub>D</sub>∥R<sub>in,next</sub></span>)، بعد ضرب کن.</p>
+  <div class="fig">
+    <img class="circ" src="assets/fig_miller_opamp.png" alt="two-stage Miller op-amp">
+    <div class="cap">آپ‌امپ دوطبقهٔ کلاسیک — طبقهٔ اول: زوج تفاضلی <span class="m">M1/M2</span> با بار آینه‌ای <span class="m">PMOS</span>؛ طبقهٔ دوم: <span class="m">M5</span> سورس‌مشترک؛ <span class="m">C<sub>C</sub></span> خازن میلر بین خروجی و گیت <span class="m">M5</span>.</div>
+  </div>
+  <table>
+    <tr><th>کمیت</th><th>فرمول (<span class="m">MOSFET</span> دوطبقهٔ میلر)</th></tr>
+    <tr><td>بهرهٔ طبقهٔ اول (تک‌پایانه، بار آینه‌ای)</td><td class="f">A<sub>1</sub> = −g<sub>m1</sub>·(r<sub>o1</sub>∥r<sub>o3</sub>)</td></tr>
+    <tr><td>بهرهٔ طبقهٔ دوم</td><td class="f">A<sub>2</sub> = −g<sub>m5</sub>·R′<sub>D5</sub></td></tr>
+    <tr><td>بهرهٔ کل حلقه‌باز</td><td class="f">A<sub>0</sub> = A<sub>1</sub>·A<sub>2</sub> = g<sub>m1</sub>(r<sub>o1</sub>∥r<sub>o3</sub>)·g<sub>m5</sub>R′<sub>D5</sub></td></tr>
+    <tr><td>پهن‌باند بهره×فرکانس</td><td class="f">GBW = g<sub>m1</sub>/(2πC<sub>C</sub>)</td></tr>
+    <tr><td>نرخ چرخش (<span class="m">Slew Rate</span>)</td><td class="f">SR = I<sub>SS</sub>/C<sub>C</sub></td></tr>
+    <tr><td>قطب غالب (تقریبی)</td><td class="f">f<sub>p1</sub> ≈ 1/[2π(r<sub>o1</sub>∥r<sub>o3</sub>)·C<sub>C</sub>·(1+g<sub>m5</sub>R′<sub>D5</sub>)]</td></tr>
+  </table>
+  <div class="note"><b>چرا میلر؟</b> <span class="m">C<sub>C</sub></span> بین خروجی و ورودیِ طبقهٔ دوم قرار می‌گیرد؛ بهرهٔ طبقهٔ دوم آن را در ورودی «ضرب» می‌کند (<span class="m">C<sub>Miller</sub>≈C<sub>C</sub>(1+|A<sub>2</sub>|)</span>) و یک قطب غالبِ پایین می‌سازد (جبران فرکانسی). قاعدهٔ طراحی رایج: <span class="m">C<sub>C</sub>≈0.22·C<sub>L</sub></span> تا <span class="m">0.5·C<sub>L</sub></span> و جریان طبقهٔ دوم چند برابر <span class="m">g<sub>m1</sub>/(2πC<sub>C</sub>)</span> برای اسلو و حاشیهٔ فاز.</div>
+
+  <h3 id="feedback">۱۲ — فیدبک (چهار تیپ)</h3>
+  <div class="grid2">
+    <div class="fig">
+      <img class="circ" src="assets/fig_feedback_block.png" alt="feedback block">
+      <div class="cap">بلوک کلی فیدبک منفی — تیپ‌ها از «نحوهٔ نمونه‌برداری خروجی» (ولتاژ/جریان) و «نحوهٔ ترکیب با ورودی» (سری/شانت) نام می‌گیرند.</div>
+    </div>
+    <div>
+      <div class="formula"><span class="lbl">بهرهٔ حلقه‌بسته (فیدبک منفی):</span>
+        A<sub>f</sub> = A/(1+Aβ)</div>
+      <ul>
+        <li>حلقهٔ قوی (<span class="m">Aβ≫1</span>): <span class="m">A<sub>f</sub>≈1/β</span> — بهره را شبکهٔ فیدبک تعیین می‌کند، نه خود ترانزیستور.</li>
+        <li>پهنای باند ×<span class="m">(1+Aβ)</span>؛ اعوجاج و حساسیت به تغییرات پارامتر ÷<span class="m">(1+Aβ)</span>.</li>
+      </ul>
+    </div>
+  </div>
+  <table>
+    <tr><th>تیپ (ترکیب–نمونه‌برداری)</th><th>مقاومت ورودی</th><th>مقاومت خروجی</th></tr>
+    <tr><td>سری–ولتاژ <span class="m">(Voltage-Series)</span></td><td class="f">R<sub>in,f</sub> = R<sub>in</sub>·(1+Aβ)</td><td class="f">R<sub>out,f</sub> = R<sub>out</sub>/(1+Aβ)</td></tr>
+    <tr><td>سری–جریان <span class="m">(Current-Series)</span></td><td class="f">R<sub>in,f</sub> = R<sub>in</sub>·(1+Aβ)</td><td class="f">R<sub>out,f</sub> = R<sub>out</sub>·(1+Aβ)</td></tr>
+    <tr><td>شانت–ولتاژ <span class="m">(Voltage-Shunt)</span></td><td class="f">R<sub>in,f</sub> = R<sub>in</sub>/(1+Aβ)</td><td class="f">R<sub>out,f</sub> = R<sub>out</sub>/(1+Aβ)</td></tr>
+    <tr><td>شانت–جریان <span class="m">(Current-Shunt)</span></td><td class="f">R<sub>in,f</sub> = R<sub>in</sub>/(1+Aβ)</td><td class="f">R<sub>out,f</sub> = R<sub>out</sub>·(1+Aβ)</td></tr>
+  </table>
+  <div class="note"><b>ترتیب استاندارد حل (حفظ کن):</b> ۱) شبکهٔ فیدبک را با بارگذاری دو-پورتی (<span class="m">Z<sub>x</sub></span>های ورودی/خروجی) پیدا کن. ۲) مدار دو-پورتیِ بارگذاری‌شده را حل کن (<span class="m">A</span>، <span class="m">R<sub>in</sub></span>، <span class="m">R<sub>out</sub></span> همین‌جا). ۳) ضرایب <span class="m">(1+Aβ)</span> جدول را اعمال کن. دام سؤال معمولاً جا انداختن قدم ۱ است.</div>
+
+  <h3 id="opamp">۱۳ — آپ‌امپ ایده‌آل/متناهی، <span class="m">GBW</span> و <span class="m">Slew</span></h3>
+  <div class="grid2">
+    <div class="fig">
+      <img class="circ" src="assets/fig_opamp_inv.png" alt="op-amp inverting">
+      <div class="cap">پیکربندی وارونگر — ورودی از <span class="m">R<sub>1</sub></span> به گره مجازی؛ فیدبک <span class="m">R<sub>f</sub></span> از خروجی.</div>
+    </div>
+    <div>
+      <table>
+        <tr><th>کمیت</th><th>فرمول</th></tr>
+        <tr><td>وارونگر ایده‌آل</td><td class="f">A<sub>v</sub> = −R<sub>f</sub>/R<sub>1</sub></td></tr>
+        <tr><td>ناوارونگر ایده‌آل</td><td class="f">A<sub>v</sub> = 1+R<sub>f</sub>/R<sub>1</sub></td></tr>
+        <tr><td>بهرهٔ نویز</td><td class="f">G<sub>n</sub> = 1+R<sub>f</sub>/R<sub>1</sub></td></tr>
+        <tr><td>وارونگر با <span class="m">A<sub>0</sub></span> متناهی</td><td class="f">A<sub>v</sub> = −(R<sub>f</sub>/R<sub>1</sub>)/[1+G<sub>n</sub>/A<sub>0</sub>]</td></tr>
+        <tr><td>ناوارونگر با <span class="m">A<sub>0</sub></span> متناهی</td><td class="f">A<sub>v</sub> = G<sub>n</sub>/[1+G<sub>n</sub>/A<sub>0</sub>]</td></tr>
+        <tr><td>خروجی آفست</td><td class="f">V<sub>o,os</sub> = G<sub>n</sub>·V<sub>os</sub></td></tr>
+        <tr><td>پهنای باند حلقه‌بسته</td><td class="f">BW = GBW/G<sub>n</sub></td></tr>
+        <tr><td>خطای مد مشترک</td><td class="f">ΔV<sub>o</sub> ≈ G<sub>n</sub>·V<sub>cm</sub>/CMRR</td></tr>
+        <tr><td>ماکزیمم فرکانس بدون محدودیت <span class="m">Slew</span></td><td class="f">f<sub>max</sub> = SR/(2πV<sub>p</sub>)</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="note"><b>دام‌ها:</b> «زمین مجازی» فقط با فیدبک منفی و <span class="m">A<sub>0</sub></span> بزرگ معتبر است. برای بهرهٔ دقیق اول <span class="m">G<sub>n</sub></span> را بنویس: خطای بهرهٔ متناهی همیشه با <span class="m">G<sub>n</sub>/A<sub>0</sub></span> است، نه با بهرهٔ سیگنالِ وارونگر. در <span class="m">GBW</span> ثابت هم ضربِ «بهرهٔ نویز × پهنای باند» ثابت است.</div>
+</section>
+
+<!-- ============ PART 4 ============ -->
+<section id="freq">
+  <h2>بخش ۴ — فرکانس، سوئینگ و گذرا</h2>
+
+  <h3>۱۴ — پاسخ فرکانسی: قطع پایین (<span class="m">SCTC</span>) و قطع بالا (<span class="m">OCT/Miller</span>)</h3>
+  <div class="grid2">
+    <div class="fig">
+      <img class="circ" src="assets/fig_cs_caps.png" alt="CS with caps">
+      <div class="cap">مدار <span class="m">CS</span> با هر سه خازن — برای قطع پایین تک‌تک خازن‌ها با روش تک‌خازنی بررسی می‌شوند.</div>
+    </div>
+    <div>
+      <h3>قطع پایین — روش تک‌خازنی (<span class="m">SCTC</span>)</h3>
+      <ul>
+        <li>هر خازن <span class="m">C<sub>j</sub></span> یکی‌یکی: بقیه اتصال‌کوتاه، منابع مستقل صفر، مقاومت دیده‌شده از دو سرش <span class="m">R<sub>j</sub></span>.</li>
+        <li><span class="m">ω<sub>L</sub> ≈ Σ 1/(R<sub>j</sub>C<sub>j</sub>)</span> و <span class="m">f<sub>L</sub>=ω<sub>L</sub>/2π</span> (اگر یک خازن غالب است، همان <span class="m">1/(2πR<sub>j</sub>C<sub>j</sub>)</span>).</li>
+        <li>در <span class="m">CS</span>: خازن ورودی <span class="m">R≈R<sub>sig</sub>∥R<sub>B</sub></span>؛ خازن خروجی <span class="m">R=R<sub>D</sub>+R<sub>L</sub></span>؛ بای‌پس سورس <span class="m">R≈R<sub>S</sub>∥(1/g<sub>m</sub>)</span> (تقریب رایج).</li>
+      </ul>
+      <h3>قطع بالا — میلر + <span class="m">OCT</span></h3>
+      <div class="formula"><span class="lbl">خازن‌های میلر در <span class="m">CS</span> و جمع <span class="m">OCT</span>:</span>
+        C<sub>in</sub> = C<sub>gd</sub>(1+g<sub>m</sub>R′<sub>D</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; C<sub>out</sub> ≈ C<sub>gd</sub>(1+1/(g<sub>m</sub>R′<sub>D</sub>)) + C<sub>L</sub> + C<sub>db</sub><br>
+        ω<sub>H</sub> ≈ Σ 1/(R<sub>j</sub>C<sub>j</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>H</sub>=ω<sub>H</sub>/2π &nbsp;&nbsp;|&nbsp;&nbsp; f<sub>T</sub>=g<sub>m</sub>/[2π(C<sub>gs</sub>+C<sub>gd</sub>)]</div>
+      <ul>
+        <li>مقاومت همراه خازن ورودی: <span class="m">R<sub>sig</sub>∥R<sub>B1</sub>∥R<sub>B2</sub></span>؛ خروجی: <span class="m">R<sub>D</sub>∥R<sub>L</sub></span>.</li>
+        <li>میلر_in فقط وقتی است که طبقه وارونگر باشد (<span class="m">CS</span>). در <span class="m">CG</span> خازن <span class="m">C<sub>gd</sub></span> در خروجی می‌ماند؛ در <span class="m">CD</span> بهرهٔ گیت‌به‌خروجی نزدیک یک است و میلرِ ورودی نداریم.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 id="swing">۱۵ — سوئینگ (دامنهٔ خروجی بی‌اعوجاج) و توان</h3>
+  <table>
+    <tr><th>کمیت (<span class="m">CS</span> با <span class="m">R′<sub>D</sub>=R<sub>D</sub>∥R<sub>L</sub></span>)</th><th>فرمول</th></tr>
+    <tr><td>حد بالا (رسیدن به قطع)</td><td class="f">ΔV<sub>o</sub><sup>+</sup> = I<sub>DQ</sub>·R′<sub>D</sub></td></tr>
+    <tr><td>حد پایین (ورود به تریود)</td><td class="f">ΔV<sub>o</sub><sup>−</sup> = V<sub>DSQ</sub> − V<sub>eff</sub></td></tr>
+    <tr><td>دامنهٔ متقارن مجاز</td><td class="f">V<sub>p</sub> = min(ΔV<sub>o</sub><sup>+</sup> , ΔV<sub>o</sub><sup>−</sup>)</td></tr>
+    <tr><td>دامنهٔ ورودی متناظر</td><td class="f">V<sub>in,p</sub> = V<sub>p</sub>/(g<sub>m</sub>R′<sub>D</sub>)</td></tr>
+    <tr><td>زوج تفاضلی — حد خطی ورودی</td><td class="f">|V<sub>id</sub>|<sub>max</sub> = √2·V<sub>eff,Q</sub></td></tr>
+    <tr><td>توان خروجی سینوسی / توان بایاس</td><td class="f">P<sub>out</sub> = V<sub>p</sub>²/(2R<sub>L</sub>) ,&nbsp; P<sub>D</sub> = V<sub>DD</sub>·I<sub>DQ</sub></td></tr>
+  </table>
+  <div class="note"><b>قاعدهٔ طراح برای سوئینگ متقارن:</b> نقطهٔ کار را وسطِ دو حدِ بالا و پایین بگذار، نه وسط ریل‌های تغذیه. کسکود یک <span class="m">V<sub>eff</sub></span> اضافه روی حداقل ولتاژ خروجی می‌خواهد (هدروم کمتر از <span class="m">CS</span fashion). بازدهٔ کلاس <span class="m">A</span> با بار مقاومتی حداکثر ۲۵٪ است.</div>
+
+  <h3 id="transient">۱۶ — گذراهای خازنی: تخلیه و شارژ با <span class="m">MOSFET</span></h3>
+  <p>روش همیشه یکی است: <span class="m">KCL</span> روی گره خازن (<span class="m">C·dV/dt = −I<sub>MOS</sub>(V)</span>)، ناحیه را در هر لحظه چک کن، بعد انتگرال بگیر.</p>
+  <div class="formula"><span class="lbl">تخلیهٔ خازن با <span class="m">MOSFET</span> دیودمتصل (ناحیهٔ اشباع، <span class="m">V(t)&gt;V<sub>T</sub></span>):</span>
+    V(t) = V<sub>T</sub> + [ 1/(V<sub>0</sub>−V<sub>T</sub>) + (k/C)·t ]<sup>−1</sup><br>
+    t(V<sub>0</sub>→V<sub>1</sub>) = (C/k)·[ 1/(V<sub>1</sub>−V<sub>T</sub>) − 1/(V<sub>0</sub>−V<sub>T</sub>) ]</div>
+  <table>
+    <tr><th>حالت</th><th>مدل جریان و جواب زمانی</th></tr>
+    <tr><td>گیت با ولتاژ ثابت، <span class="m">V<sub>DS</sub></span> کوچک (تریود)</td><td class="f">R<sub>eq</sub> = 1/[2k(V<sub>GS</sub>−V<sub>T</sub>)] ,&nbsp; τ = R<sub>eq</sub>C</td></tr>
+    <tr><td><span class="m">V<sub>DS</sub></span> بزرگ (اشباع)</td><td class="f">I<sub>D</sub> = k·V<sub>eff</sub>² = const ⇒ رمپ خطی: dV/dt = −I<sub>D</sub>/C</td></tr>
+    <tr><td>پاسخ پلهٔ <span class="m">CS</span> با خازن میلر</td><td class="f">τ = R<sub>eq</sub>·C<sub>Miller</sub> &nbsp;(R<sub>eq</sub> مقاومت دیده‌شده از دو سر خازن میلر)</td></tr>
+  </table>
+  <div class="note"><b>دام کلاسیک:</b> در طول تخلیه ناحیه عوض می‌شود (اشباع ← تریود ← قطع در <span class="m">V<sub>T</sub></span>). بازه‌ها را جدا حساب کن و در نقطهٔ تغییر، ولتاژ خازن را به‌عنوان شرط اولیهٔ بازهٔ بعد بگذار. خازن در لحظهٔ قطع ولتاژ، ولتاژ نهایی‌اش را نگه می‌دارد (دیگر تخلیه نمی‌شود).</div>
+</section>
+
+
 <section>
   <h2>ادامهٔ جزوه (بخش‌های بعدی)</h2>
   <ul>
-    <li><span class="tag">بخش ۲</span> آینه‌های جریان (ساده، کسکود، ویدلر، خودبایاس) + زوج تفاضلی و <span class="m">CMRR</span></li>
-    <li><span class="tag">بخش ۳</span> طبقات چندگانه، فیدبک چهارگونه، آپ‌امپ ایده‌آل/متناهی</li>
-    <li><span class="tag">بخش ۴</span> پاسخ فرکانسی (<span class="m">SCTC/OCT</span>)، سوئینگ و توان، گذراهای خازنی</li>
-    <li><span class="tag">بخش ۵</span> <span class="m">BJT</span> و <span class="m">BiCMOS</span> با همان قالب (شکل + فرمول + نکته)</li>
+    <li><span class="tag">بخش ۵ — بعدی</span> <span class="m">BJT</span> و <span class="m">BiCMOS</span> با همان قالب (شکل + فرمول + نکته) — بعد از تثبیت کامل <span class="m">MOSFET</span> و تمرین‌هایش</li>
   </ul>
   <p style="color:var(--mut);font-size:14px">روش استفاده: این صفحه را چاپ کن و کنار دستت بگذار؛ هر سؤال را اول با موتورِ قدمِ صفر تا ۴ (تشخیص ناحیه ← <span class="m">DC</span> ← مدل <span class="m">AC</span> ← روش ← کنترل) حل کن، بعد گزینه‌ها را ببین. فرمولِ بی‌شرط نزن: کنار هر فرمولِ این جزوه شرط اعتبارش نوشته شده است.</p>
 </section>
