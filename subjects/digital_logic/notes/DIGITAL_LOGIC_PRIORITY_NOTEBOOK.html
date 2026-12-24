@@ -131,7 +131,7 @@
     <tr><td>«شکل‌موج خروجی را رسم کنید» + تأخیر گیت‌ها</td><td>زمان رسیدن (arrival) روی هر سیم ← مسیر حساس‌شده</td></tr>
     <tr><td>«کدام گذار <i>Glitch/Hazard</i> دارد؟»</td><td>کارنو + دو implicant جدا روی دو خانهٔ مجاور (+جملهٔ Consensus برای حذف)</td></tr>
     <tr><td>کد <span class="m">Verilog</span> داده شده</td><td>قاعدهٔ استنتاج: <span class="m">always@*</span> ← ترکیبی؛ لبهٔ کلاک ← فلیپ‌فلاپ؛ ناقص ← لچ</td></tr>
-    <tr><td>«حداکثر فرکانس کلاک؟»</td><td><span class="m">T<sub>clk</sub> ≥ t<sub>setup</sub> + t<sub>cq</sub> + t<sub>logic,max</sub></span> (+ <span class="m">t<sub>hold</sub></span> برای شرط hold)</td></tr>
+    <tr><td>«حداکثر فرکانس کلاک؟»</td><td><span class="m">T<sub>clk</sub> ≥ t<sub>setup</sub> + t<sub>cq</sub> + t<sub>logic,max</sub></span>؛ شرط <span class="m">Hold</span> جدا است: <span class="m">t<sub>cq,min</sub>+t<sub>logic,min</sub> ≥ t<sub>hold</sub></span> (به فرکانس ربط ندارد)</td></tr>
     <tr><td>«چند <i>Prime Implicant</i> دارد؟»</td><td>همهٔ گروه‌های بیشینهٔ کارنو را بشمار؛ بعد خانه‌های تک‌پوشش = <span class="m">EPI</span></td></tr>
   </table>
   <div class="ok"><b>قانون طلاییِ ردّیابی ترتیبی:</b> در هر لبهٔ کلاک، همهٔ فلیپ‌فلاپ‌ها <b>هم‌زمان</b> با مقدارِ «قبل از لبه» نمونه‌برداری می‌کنند. اگر در جدول R-to-R دیدی که مقدارِ «بعد از لبه» را در همان لبه به فلیپ‌فلاپ بعدی داده‌اند، آن حل غلط است (خطای رایجِ سؤال‌های انتقال بین ثبات‌ها).</div>
@@ -163,7 +163,7 @@
       <table class="ltrtab">
         <tr><th>Flag</th><th>معنا</th><th>شرط</th></tr>
         <tr><td>C</td><td>Carry-out (بدون علامت)</td><td>حمل خروجی از MSB</td></tr>
-        <tr><td>V</td><td>Overflow (علامت‌دار)</td><td>دو ورودی هم‌علامت، خروجی ناهم‌علامت</td></tr>
+        <tr><td>V</td><td>Overflow (علامت‌دار)</td><td>در جمع: دو ورودی هم‌علامت، خروجی ناهم‌علامت؛ در تفریق برعکس (دو ورودی ناهم‌علامت، خروجی خلاف علامتِ ورودی اول)</td></tr>
         <tr><td>N</td><td>Negative</td><td>MSB نتیجه = 1</td></tr>
         <tr><td>Z</td><td>Zero</td><td>همهٔ بیت‌های نتیجه = 0</td></tr>
       </table>
@@ -208,7 +208,7 @@
   </table>
   <div class="grid2">
     <div class="formula"><span class="lbl">تعریف‌ها و هویت‌های سریع:</span>
-      NOT: Y = Ā &nbsp;|&nbsp; XOR: A⊕B = A·B̄ + Ā·B ≠ &nbsp;|&nbsp; XNOR = (A⊕B)′ = AB + ĀB̄</div>
+      NOT: Y = Ā &nbsp;|&nbsp; XOR: A⊕B = A·B̄ + Ā·B ≠ XNOR &nbsp;|&nbsp; XNOR = (A⊕B)′ = AB + ĀB̄</div>
     <div class="formula"><span class="lbl">حافظهٔ یک‌خطی برای جدول:</span>
       AND و NOR فقط در یک سطر 1 می‌دهند/می‌گیرند؛ XOR یعنی «نابرابری دو ورودی»، XNOR یعنی «برابری».</div>
   </div>
@@ -241,7 +241,7 @@
       <ul>
         <li>ایندکس مین‌ترم = مقدار باینریِ ردیف جدول درستی (<span class="m">ABC=110 → m<sub>6</sub></span>).</li>
         <li>جملهٔ ماکس‌ترمِ <span class="m">M<sub>i</sub></span> در همان ردیف صفر است؛ پس <span class="m">POS</span> یعنی حاصل‌ضربِ ماکس‌ترم‌های ردیف‌های صفر.</li>
-        <li>تبدیل سریع: <span class="m">F = Σm(i) ⟺ F′ = Σm(j)</span> که <span class="m">j</span>ها مکمل همان مجموعه در <span class="m">0…2<sup>n</sup>−1</span> هستند؛ و <span class="m">POS</span> تابع، همان <span class="m">SOP</span> متمم است.</li>
+        <li>تبدیل سریع: <span class="m">F = Σm(i) ⟺ F′ = Σm(j)</span> که <span class="m">j</span>ها مکمل همان مجموعه در <span class="m">0…2<sup>n</sup>−1</span> هستند؛ و فرم <span class="m">POS</span> تابع برابر متممِ <span class="m">SOP</span> متمم است: <span class="m">POS(F) = [SOP(F′)]′</span> (کلازهای POS، متممِ مین‌ترم‌های یکِ <span class="m">F′</span> یعنی خانه‌های صفرِ <span class="m">F</span> هستند).</li>
         <li><b><span class="m">Don't Care (d)</span>:</b> در <span class="m">SOP</span> می‌توانی ۱ بگیری یا نگیری؛ در <span class="m">POS</span> می‌توانی ۰ بگیری یا نگیری. در شمارش <span class="m">PI/EPI</span> خانهٔ <span class="m">d</span> فقط برای بزرگ‌کردن گروه می‌آید، هرگز «خانهٔ اجباری» نیست.</li>
       </ul>
       <h3>تکنیک ساده‌سازی دستی در ۲۰ ثانیه</h3>
@@ -261,7 +261,7 @@
     <div>
       <h3>فقط <span class="m">NAND</span> یا فقط <span class="m">NOR</span></h3>
       <div class="formula"><span class="lbl">ساخت هر گیت با NAND تنها:</span>
-        NOT: A′ = NAND(A,A) &nbsp;|&nbsp; AND: (AB)′′ &nbsp;|&nbsp; OR: A+B = Ā′ · B̄′ (بعد NAND)</div>
+        NOT: A′ = NAND(A,A) &nbsp;|&nbsp; AND: (AB)′′ &nbsp;|&nbsp; OR: A+B = (Ā·B̄)′</div>
       <ul>
         <li><b><span class="m">NAND-only</span> برای <span class="m">SOP</span>:</b> هر حاصل‌ضرب را با <span class="m">NAND</span> بساز (متممِ جمله)، بعد بین جمله‌ها باز <span class="m">NAND</span> بگذار (دمورگان: جمعِ جمله‌ها = <span class="m">NAND</span> متممِ جمله‌ها). اینترترها را با <span class="m">NAND</span> دوورودیِ مقید به هم بساز.</li>
         <li><b><span class="m">NOR-only</span> برای <span class="m">POS</span>:</b> تصویرِ دوگانِ بالا؛ هر جمع را با <span class="m">NOR</span> بساز و بین جمع‌ها <span class="m">NOR</span> بگذار.</li>
@@ -329,12 +329,12 @@
         <tr><td>1</td><td><b>1 (m4)</b></td><td><b>1 (m5)</b></td><td><b>1 (m7)</b></td><td>0 (m6)</td></tr>
       </table>
       <ul>
-        <li><span class="m">PI</span>ها: <span class="m">ĀC</span> ‏(<span class="m">m1,m3</span>)، <span class="m">AB̄</span> ‏(<span class="m">m4,m5</span>)، <span class="m">BC</span> ‏(<span class="m">m3,m7</span>)، <span class="m">AC</span> ‏(<span class="m">m5,m7</span>) ← <b>۴ تا <span class="m">PI</span></b>.</li>
-        <li><span class="m">m4</span> فقط در <span class="m">AB̄</span> و <span class="m">m1</span> فقط در <span class="m">ĀC</span> است ← <b>۲ تا <span class="m">EPI</span></b>: <span class="m">AB̄</span> و <span class="m">ĀC</span>.</li>
-        <li>بعد از این دو، فقط <span class="m">m7</span> می‌ماند؛ انتخاب آزاد بین <span class="m">BC</span> و <span class="m">AC</span>:</li>
+        <li>اول گروهِ چهارتایی را ببین: ستون‌های <span class="m">BC=01</span> و <span class="m">11</span> در هر دو ردیف پُرند (<span class="m">m1,m3,m5,m7</span>) ← جملهٔ <span class="m">C</span>. زوج‌های داخل آن (<span class="m">ĀC, B̄C, BC, AC</span>) همگی زیرمجموعهٔ <span class="m">C</span> هستند و <span class="m">PI</span> نیستند.</li>
+        <li><span class="m">PI</span>ها: <span class="m">C</span> ‏(<span class="m">m1,m3,m5,m7</span>) و <span class="m">AB̄</span> ‏(<span class="m">m4,m5</span>) ← <b>۲ تا <span class="m">PI</span></b>.</li>
+        <li><span class="m">m4</span> فقط در <span class="m">AB̄</span> است و <span class="m">m1</span> (و <span class="m">m3,m7</span>) فقط در <span class="m">C</span> ← هر دو <span class="m">PI</span>، <span class="m">EPI</span> هستند و جواب کمینه یکتاست:</li>
       </ul>
-      <div class="formula"><span class="lbl">دو جواب کمینه (هر دو درست‌اند):</span>
-        F = AB̄ + ĀC + BC &nbsp;&nbsp;یا&nbsp;&nbsp; F = AB̄ + ĀC + AC</div>
+      <div class="formula"><span class="lbl">جواب کمینهٔ یکتا (۲ جمله، ۳ لیترال):</span>
+        F = C + AB̄</div>
       
     </div>
   </div>
@@ -342,7 +342,7 @@
         <img style="width:84%" src="assets/kmap_pi_md1_p60.jpg" alt="Kmap PI EPI از جزوه اصلی">
         <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۶۰): تعریف <span class="m">Implicant/PI/EPI</span> و مثال گروه‌بندی با هایلایت. <span class="m">md1</span> صفحات ۴۸ تا ۶۶ = کارنو و <span class="m">PI/EPI</span>؛ صفحات ۶۶ تا ۶۸ سؤال‌های شمارش <span class="m">PI/EPI</span> (الگوی ۱۴۰۰Q71 و ۱۴۰۱Q70).</div>
       </div>
-  <div class="note"><b>دام شمارش:</b> گروهی که زیرمجموعهٔ گروه بزرگ‌تری است <span class="m">PI</span> نیست (مثلاً <span class="m">ĀB̄C</span> زیرمجموعهٔ <span class="m">ĀC</span> است و شمرده نمی‌شود). خانهٔ <span class="m">d</span> را در گروه «حاضر» حساب کن ولی برای <span class="m">EPI</span> بودن، فقط خانه‌های ۱ ملاک‌اند.</div>
+  <div class="note"><b>دام شمارش:</b> گروهی که زیرمجموعهٔ گروه بزرگ‌تری است <span class="m">PI</span> نیست (مثلاً <span class="m">ĀC</span> زیرمجموعهٔ گروهِ چهارتاییِ <span class="m">C</span> در مثال بالا است و شمرده نمی‌شود). خانهٔ <span class="m">d</span> را در گروه «حاضر» حساب کن ولی برای <span class="m">EPI</span> بودن، فقط خانه‌های ۱ ملاک‌اند.</div>
 </section>
 
 <!-- ============ 1 HAZARD / TIMING ============ -->
@@ -362,7 +362,7 @@
     <li><b>Static-0:</b> خروجی باید ۰ بماند ولی یک پالس ۱ می‌زند (دوگانِ بالا در <span class="m">POS</span>: دو خانهٔ ۰ِ مجاور با clauseهای متفاوت).</li>
     <li><b>Dynamic:</b> خروجی منطقاً فقط یک بار باید عوض شود ولی به‌علت مسیرهای نابرابرِ همگرا چند بار بالا/پایین می‌شود.</li>
     <li><b>شرط لازم:</b> مسیرهای همگرا تأخیر نابرابر داشته باشند. با تأخیر صفرِ ایده‌آل Hazard «دیده» نمی‌شود، با تأخیر واقعی همیشه در گذارهای حساس هست.</li>
-    <li><b>Static-0 (مثال دوگان):</b> در <span class="m">POS</span>یِ <span class="m">F=(A+B)(Ā+C)</span> گذارِ <span class="m">00→10</span> (بالا رفتن <span class="m">A</span> با <span class="m">B=C=0</span>) بین دو خانهٔ صفرِ مجاور است که در دو clause متفاوت‌اند ← خروجی یک پالس ۱ می‌زند. حذفش با اضافه‌کردن clause-MIRRORِ <span class="m">(B+C)</span> است (دوگانِ جملهٔ اجماع). قانون سرانگشتی: هر جا در فرم مورداستفاده‌ات (SOP برای static-1، POS برای static-0) دو خانهٔ هم‌ارزشِ مجاور با دو گروه جدا پوشش داده شده‌اند، Hazard داری.</li>
+    <li><b>Static-0 (مثال دوگان):</b> در <span class="m">POS</span>یِ <span class="m">F=(A+B)(Ā+C)</span> گذارِ <span class="m">000→100</span> (بالا رفتن <span class="m">A</span> با <span class="m">B=C=0</span>) بین دو خانهٔ صفرِ مجاور است که در دو clause متفاوت‌اند ← خروجی یک پالس ۱ می‌زند. حذفش با اضافه‌کردن clause-MIRRORِ <span class="m">(B+C)</span> است (دوگانِ جملهٔ اجماع). قانون سرانگشتی: هر جا در فرم مورداستفاده‌ات (SOP برای static-1، POS برای static-0) دو خانهٔ هم‌ارزشِ مجاور با دو گروه جدا پوشش داده شده‌اند، Hazard داری.</li>
     <li><b>Dynamic (مثال):</b> تابع <span class="m">F=A⊕B</span> را اگر با شبکهٔ <span class="m">AND/OR/NOT</span> و مسیرهای هم‌طول نساخته باشی، یک گذارِ ورودی می‌تواند چند رفت‌وبرگشتِ خروجی بسازد؛ در عمل با کوتاه‌کردن مسیرِ کندتر نسبت به مسیر سریع‌تر (match کردن تأخیرها) از بین می‌رود، نه با جملهٔ اجماع.</li>
   </ul>
   <div class="formula"><span class="lbl">حذف Hazard ایستاِ ۱ با جملهٔ اجماع (Consensus):</span>
@@ -442,7 +442,7 @@
   <div class="grid2">
     <div>
       <h4>مثال کوتاهِ تأخیر تجمعی (الگوی ۱۴۰۱Q71)</h4>
-      <p>مدار: <span class="m">y1=Ā</span> (تأخیر ۱)، <span class="m">y2=AND(y1,B)</span> (تأخیر ۲)، <span class="m">y3=OR(y2,C)</span> (تأخیر ۳)، با <span class="m">B=C=1</span>. افتادن <span class="m">A</span> در <span class="m">t=0</span>: <span class="m">y1</span> در ۱، <span class="m">y2</span> در ۳، <span class="m">y3</span> در <b>۶ نیوثانیه</b> بالا می‌رود. مسیر مستقیم <span class="m">C→OR</span> کوتاه‌تر (۳) است ولی <span class="m">C</span> ثابت است و گذار را نمی‌سازد؛ ملاک، مسیرِ حساس‌شده است نه کوتاه‌ترین مسیر گراف.</p>
+      <p>مدار: <span class="m">y1=Ā</span> (تأخیر ۱)، <span class="m">y2=AND(y1,B)</span> (تأخیر ۲)، <span class="m">y3=OR(y2,C)</span> (تأخیر ۳)، با <span class="m">B=1</span> (کنترلیِ AND) و <span class="m">C=0</span> (کنترلیِ OR). افتادن <span class="m">A</span> در <span class="m">t=0</span>: <span class="m">y1</span> در ۱ بالا می‌رود، <span class="m">y2</span> در ۳، <span class="m">y3</span> در <b>۶</b> بالا می‌رود. مسیر مستقیم <span class="m">C→OR</span> کوتاه‌تر (۳) است ولی <span class="m">C</span> ثابتِ صفر است و گذار را نمی‌سازد؛ ملاک، مسیرِ حساس‌شده است نه کوتاه‌ترین مسیر گراف. (اگر <span class="m">C=1</span> بود، <span class="m">y3</span> از اول ۱ بود و گذارِ <span class="m">y2</span> اصلاً به خروجی نمی‌رسید.)</p>
     </div>
     <div class="note"><b>دام طراح در Hazard:</b> باید دو چیز را جدا جواب بدهی: «شرط وقوع» (کدام گذار؟ کدام خانه‌های مجاور؟) و «زمان/پهنای Glitch». خیلی از گزینه‌ها شرط را درست می‌گویند ولی پهنای پالس را با مسیر اشتباه حساب می‌کنند؛ همیشه خط زمانیِ هر شاخه را جدا بنویس.</div>
   </div>
@@ -485,7 +485,7 @@
     <tr><td>T</td><td>1</td><td>1</td><td>T=0</td><td>بدون تغییر</td></tr>
     <tr><td>JK</td><td>0</td><td>0</td><td>J=0, K=×</td><td>—</td></tr>
     <tr><td>JK</td><td>0</td><td>1</td><td>J=1, K=×</td><td>—</td></tr>
-    <tr><td>JK</td><td>1</td><td>0</td><td>J=0, K=1</td><td>—</td></tr>
+    <tr><td>JK</td><td>1</td><td>0</td><td>J=×, K=1</td><td>—</td></tr>
     <tr><td>JK</td><td>1</td><td>1</td><td>J=×, K=0</td><td>—</td></tr>
     <tr><td>SR</td><td>0</td><td>0</td><td>S=0, R=×</td><td>—</td></tr>
     <tr><td>SR</td><td>0</td><td>1</td><td>S=1, R=0</td><td>—</td></tr>
@@ -509,8 +509,8 @@
     <tr><th>رویداد</th><th>کلاک</th><th>D</th><th>clr_n</th><th>Q بعد از رویداد</th><th>چرا؟</th></tr>
     <tr><td>بازهٔ ۱</td><td>—</td><td>1</td><td>1</td><td>× (نامشخص)</td><td>هنوز لبه‌ای نیامده</td></tr>
     <tr><td>لبهٔ ۱</td><td>↑</td><td>1</td><td>1</td><td>1</td><td>نمونه‌برداری D</td></tr>
-    <tr><td>لبهٔ ۲</td><td>↑</td><td>0</td><td>1</td><td>0</td><td>نمونه‌برداری D</td></tr>
-    <tr><td>پالس clr وسط بازهٔ ۳</td><td>—</td><td>1</td><td>0</td><td>0</td><td><b>Clear ناهمگام</b>: بدون کلاک، Q=0</td></tr>
+    <tr><td>پالس clr وسط بازهٔ ۲</td><td>—</td><td>0</td><td>0</td><td>0</td><td><b>Clear ناهمگام</b>: بدون کلاک، Q فوری ۰ می‌شود (قبل از لبهٔ ۲)</td></tr>
+    <tr><td>لبهٔ ۲</td><td>↑</td><td>0</td><td>1</td><td>0</td><td>نمونه‌برداری D=0</td></tr>
     <tr><td>لبهٔ ۳</td><td>↑</td><td>1</td><td>1</td><td>1</td><td>نمونه‌برداری D</td></tr>
     <tr><td>لبهٔ ۴</td><td>↑</td><td>1</td><td>1</td><td>1</td><td>نمونه‌برداری D</td></tr>
   </table>
@@ -553,7 +553,7 @@
   </table>
   <div class="formula"><span class="lbl">الگوی کلی شمارندهٔ دودویی با T:</span>
     T<sub>0</sub>=1 ، T<sub>1</sub>=Q<sub>0</sub> ، T<sub>2</sub>=Q<sub>0</sub>Q<sub>1</sub> ، … ، T<sub>i</sub>=Q<sub>0</sub>Q<sub>1</sub>…Q<sub>i−1</sub></div>
-  <p><b>نسخهٔ Mod-5:</b> اگر همین شمارنده را با دیکودِ حالتِ ۵ (<span class="m">101</span>) و <span class="m">Clear</span> ناهمگام ببندی، دنبالهٔ اصلی <span class="m">0,1,2,3,4,0,…</span> می‌شود (<span class="m">Mod=5</span>) و حالتِ ۵ فقط یک اسپایکِ تأخیری است. با <span class="m">Clear</span> همگام، حالتِ ۵ یک سیکل کامل می‌ماند و خروجیِ دیکودِ ۵ یک کلاک فعال می‌شود. خیلی از گزینه‌های غلط دقیقاً روی همین «یک سیکل ماندن یا نماندن» فرق دارند (الگوی ۲۰۲۳/۱۴۰۲Q67 و ۱۴۰۴Q65).</p>
+  <p><b>نسخهٔ Mod-5:</b> اگر همین شمارنده را با دیکودِ حالتِ ۵ (<span class="m">101</span>) و <span class="m">Clear</span> ناهمگام ببندی، دنبالهٔ اصلی <span class="m">0,1,2,3,4,0,…</span> می‌شود (<span class="m">Mod=5</span>) و حالتِ ۵ فقط یک اسپایکِ تأخیری است. با <span class="m">Clear</span> همگام (دیکودِ ۵)، حالتِ ۵ یک سیکل کامل می‌ماند؛ پس دنباله <span class="m">0,1,2,3,4,5,0…</span> و مدول ۶ می‌شود، نه ۵ (برای <span class="m">Mod-5</span> همگام باید حالتِ ۴ دیکود شود تا در لبهٔ بعدی به صفر برگردد) و خروجیِ دیکودِ ۵ یک کلاک کامل فعال است. خیلی از گزینه‌های غلط دقیقاً روی همین «یک سیکل ماندن یا نماندن» فرق دارند (الگوی ۲۰۲۳/۱۴۰۲Q67 و ۱۴۰۴Q65).</p>
   <h4>مثال زمانی شمارندهٔ ریپل (۳بیتی)</h4>
   <p>هر فلیپ‌فلاپ از لبهٔ <span class="m">Q</span> قبلی کلاک می‌گیرد و تأخیر هر مرحله <span class="m">t<sub>FF</sub></span> است. دنبالهٔ عددی همان ۰ تا ۷ است، اما خروجیِ بیت دوم دیرتر از بیت صفر عوض می‌شود:</p>
   <table class="ltrtab">
@@ -570,7 +570,7 @@
     <tr><td>حالت بعدی (Mod-5)</td><td>001</td><td>010</td><td>011</td><td>100</td><td>000</td><td>000</td><td>000</td><td>000</td></tr>
   </table>
   <p class="small">حالت‌های <span class="m">101,110,111</span> بلااستفاده‌اند؛ با قرارداد پایین آن‌ها به <span class="m">000</span> مدار خودآغازگر است (از هر حالت روشن‌شدن به دنبالهٔ اصلی برمی‌گردد). در طراحی با <span class="m">D</span> همین جدول را روی کارنو می‌بری و <span class="m">D<sub>i</sub></span>ها را می‌سازی (خانه‌های بلااستفاده <span class="m">Don't Care</span>‌اند مگر خودآغازگری را با همان قرارداد قفل کرده باشی).</p>
-  <div class="note"><b>شمارنده‌های خاص (کم‌حجم ولی سؤال‌ساز):</b> <span class="m">Ring</span> با یک بیت ۱ِ چرخان: <span class="m">Mod=n</span>. <span class="m">Johnson</span> (حلقهٔ پیچیده): <span class="m">Mod=2n</span>. <span class="m">LFSR</span>: دنبالهٔ شبه‌تصادفی با طول <span class="m">2<sup>n</sup>−1</span> (حالت همه‌صفر قفل است و نباید وارد شود).</div>
+  <div class="note"><b>شمارنده‌های خاص (کم‌حجم ولی سؤال‌ساز):</b> <span class="m">Ring</span> با یک بیت ۱ِ چرخان: <span class="m">Mod=n</span>. <span class="m">Johnson</span> (حلقهٔ پیچیده): <span class="m">Mod=2n</span>. <span class="m">LFSR</span> از نوع XOR: دنبالهٔ شبه‌تصادفی با طول <span class="m">2<sup>n</sup>−1</span> (حالت همه‌صفر قفل است و نباید وارد شود؛ در نوع XNOR به‌جایش همه‌یک قفل است).</div>
   <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md2</span> ص ۴۸–۶۶ (تحلیل شمارندهٔ سنکرون و ریپل، جدول حالت بعدی) و ص ۱۰۲ (آی‌سی شمارنده با <span class="m">Load/Up-Down/PRESET/CLR</span>)؛ ثبات شیفت: <span class="m">md2</span> ص ۱۸–۳۰. سؤال واقعی: ۱۴۰۱Q72، ۱۴۰۲Q67، ۱۴۰۴Q65.</div>
 </section>
 
@@ -614,7 +614,7 @@
         <path d="M188 128 Q150 162 114 130" marker-end="url(#arr)"/>
         <path d="M432 130 Q300 190 108 132" marker-end="url(#arr)"/>
         <path d="M548 130 Q330 220 96 132" marker-end="url(#arr)"/>
-        <path d="M548 80 Q400 18 228 80" marker-end="url(#arr)"/>
+        <path d="M548 80 Q460 18 352 82" marker-end="url(#arr)"/>
       </g>
       <g font-size="18" fill="#17202a">
         <circle cx="80" cy="105" r="27" fill="#fff"/><text x="80" y="112" text-anchor="middle">S0</text>
@@ -625,11 +625,11 @@
         <text x="136" y="96">1</text><text x="256" y="96">1</text><text x="376" y="96">1</text><text x="496" y="96">1</text>
         <text x="58" y="38">0</text><text x="298" y="38">1</text>
         <text x="146" y="160">0</text><text x="282" y="184">0</text><text x="316" y="216">0</text>
-        <text x="386" y="34">1</text>
+        <text x="445" y="30">1</text>
         <text x="598" y="112" fill="#0b6e4f" font-size="17">out=1</text>
       </g>
     </svg>
-    <div class="cap">نمودار حالت آشکارساز <span class="m">1101</span>: پیکان‌های بالا با ورودی ۱ به جلو، پیکان‌های پایین با ورودی ۰ برگشت. از <span class="m">S4</span> با ورودی ۱ برگشت به <span class="m">S1</span> داریم (هم‌پوشانی: پسوند «۱» باقی می‌ماند).</div>
+    <div class="cap">نمودار حالت آشکارساز <span class="m">1101</span>: پیکان‌های بالا با ورودی ۱ به جلو، پیکان‌های پایین با ورودی ۰ برگشت. از <span class="m">S4</span> با ورودی ۱ برگشت به <span class="m">S2</span> داریم (هم‌پوشانی: پسوندِ «۱۱» یعنی بیت‌های چهارم و پنجم، پیشوندِ تشخیص بعدی است).</div>
   </div>
   <table class="ltrtab">
     <tr><th>حالت فعلی</th><th>معنا (پیشوند)</th><th>ورودی 0 ← بعدی</th><th>ورودی 1 ← بعدی</th><th>خروجی Moore</th></tr>
@@ -637,9 +637,9 @@
     <tr><td>S1</td><td>“1”</td><td>S0</td><td>S2</td><td>0</td></tr>
     <tr><td>S2</td><td>“11”</td><td>S3</td><td>S2</td><td>0</td></tr>
     <tr><td>S3</td><td>“110”</td><td>S0</td><td>S4</td><td>0</td></tr>
-    <tr><td>S4</td><td>“1101”</td><td>S0</td><td>S1</td><td><b>1</b></td></tr>
+    <tr><td>S4</td><td>“1101”</td><td>S0</td><td>S2</td><td><b>1</b></td></tr>
   </table>
-  <p><b>چک با رشتهٔ <span class="m">1 1 0 1 1</span>:</b> حالت بعد از هر بیت: <span class="m">S1 → S2 → S3 → S4 → S1</span>. خروجی بعد از بیت چهارم یک پالس ۱ می‌دهد (تشخیص <span class="m">1101</span>) و چون بیت پنجم «۱» است، پسوندِ «۱» به‌عنوان شروعِ تشخیص بعدی حفظ می‌شود؛ اگر رشته ادامه داشت <span class="m">101</span>ِ بعدی هم می‌توانست پیدا شود. همین «فراموش نکردنِ پسوند» پر تکرارترین تلهٔ سؤال‌های <span class="m">FSM</span> است.</p>
+  <p><b>چک با رشتهٔ <span class="m">1 1 0 1 1 0 1</span>:</b> حالت بعد از هر بیت: <span class="m">S1 → S2 → S3 → S4 → S2 → S3 → S4</span>. خروجی بعد از بیت چهارم یک پالس ۱ می‌دهد (تشخیص <span class="m">1101</span>). چون بیت پنجم «۱» است، تاریخچهٔ <span class="m">11011</span> می‌شود و «۱۱» (بیت‌های چهارم و پنجم، نه فقط بیت پنجم) طولانی‌ترین پسوندی است که پیشوند الگوست ← <span class="m">S2</span>؛ با ادامهٔ <span class="m">01</span> تشخیص هم‌پوشانِ بیت‌های ۴ تا ۷ هم پیدا می‌شود. همین «فراموش نکردنِ پسوندِ درست» پرتکرارترین تلهٔ سؤال‌های <span class="m">FSM</span> است.</p>
   <h4>نسخهٔ <span class="m">Mealy</span>یِ همان آشکارساز (۴ حالت، خروجی روی گذار)</h4>
   <p>اگر خروجی را روی گذارِ <span class="m">S3 —1/1→</span> بگذاری، حالتِ <span class="m">S4</span> لازم نیست؛ خروجی همان سیکلی که بیتِ آخرِ الگو وارد می‌شود ۱ می‌شود (یک سیکل زودتر از <span class="m">Moore</span>):</p>
   <table class="ltrtab">
@@ -649,7 +649,7 @@
     <tr><td>S2</td><td>S3 / 0</td><td>S2 / 0</td></tr>
     <tr><td>S3</td><td>S0 / 0</td><td>S1 / <b>1</b></td></tr>
   </table>
-  <p class="small">در عملِ <span class="m">Mealy</span> چون خروجی تابع ورودیِ همین سیکل هم هست، برگشت از <span class="m">S3</span> با ورودیِ ۱ به <span class="m">S1</span> می‌رود (پسوندِ «۱» حفظ می‌شود). تفاوت زمانیِ <span class="m">Mealy</span> با <span class="m">Moore</span> در شکل‌موج: خروجیِ <span class="m">Mealy</span> وسط همان سیکلِ ورودِ بیتِ آخر بالا می‌رود، خروجیِ <span class="m">Moore</span> یک لبه دیرتر.</p>
+  <p class="small">در عملِ <span class="m">Mealy</span> چون خروجی تابع ورودیِ همین سیکل هم هست، برگشت از <span class="m">S3</span> با ورودیِ ۱ به <span class="m">S1</span> می‌رود (پسوندِ «۱» از خودِ <span class="m">1101</span> حفظ می‌شود). این با <span class="m">S4—1→S2</span> در <span class="m">Moore</span> تناقض نیست: در <span class="m">Moore</span> حالتِ کامل یک سیکل می‌ماند و بیتِ بعدی روی تاریخچهٔ کامل اعمال می‌شود، ولی در <span class="m">Mealy</span> حالتِ کامل حذف شده و همان بیتِ پایانی مستقیم به <span class="m">S1</span> می‌رود. تفاوت زمانیِ <span class="m">Mealy</span> با <span class="m">Moore</span> در شکل‌موج: خروجیِ <span class="m">Mealy</span> وسط همان سیکلِ ورودِ بیتِ آخر بالا می‌رود، خروجیِ <span class="m">Moore</span> یک لبه دیرتر.</p>
   <div class="note"><b>دام شکل‌موج <span class="m">Mealy</span> (الگوی ۱۴۰۵Q66):</b> اگر ورودی وسطِ سیکل عوض شود، خروجیِ <span class="m">Mealy</span> همان وسطِ سیکل (با تأخیر مسیر ترکیبی) عوض می‌شود، نه در لبهٔ بعدی. در جدول دنباله، برای هر بازهٔ بین دو لبه دو سؤال را جدا بپرس: «حالت چیست؟» و «ورودیِ این بازه چیست؟» خروجی از ترکیب این دو درمی‌آید.</div>
   <div class="fig">
     <img src="assets/fsm_md2_p84.jpg" alt="نمودار حالت آشکارساز دنباله">
@@ -766,7 +766,7 @@ end</pre>
         
       </g>
     </svg>
-    <div class="cap">شماتیک ساده‌شدهٔ معادل سوییچیِ <span class="m">NAND2</span> ایستا: خروجی فقط وقتی ۱ است که هر دو <span class="m">PMOS</span> خاموش باشند (هر دو ورودی ۱) — برعکسِ روشن‌بودن مسیر <span class="m">NMOS</span> سری.</div>
+    <div class="cap">شماتیک ساده‌شدهٔ معادل سوییچیِ <span class="m">NAND2</span> ایستا: خروجی <b>۰</b> است وقتی هر دو ورودی ۱ باشند (هر دو <span class="m">PMOS</span> خاموش و مسیر سریِ <span class="m">NMOS</span> وصل)؛ خروجی ۱ است وقتی دست‌کم یک <span class="m">PMOS</span> روشن باشد و مسیر سریِ <span class="m">NMOS</span> قطع باشد.</div>
   </div>
 
   <h3>۶-ب) تکنیک خواندن تابع از روی شبکه</h3>
@@ -775,7 +775,7 @@ end</pre>
     <li>همان شرط را با دمورگان ساده کن: <span class="m">F = (شرط مسیر PMOS)</span>؛ شبکهٔ <span class="m">NMOS</span> باید دقیقاً complement آن را بدهد (چک کنترل).</li>
     <li>سری = <span class="m">AND</span> شرط‌ها، موازی = <span class="m">OR</span> شرط‌ها — ولی مراقب متممِ متغیرها در شبکهٔ <span class="m">PMOS</span> باش.</li>
   </ol>
-  <p><b>مثال:</b> شبکهٔ بالا‌کشنده شامل <span class="m">PMOS(A)</span> موازی با سریِ <span class="m">PMOS(B), PMOS(C)</span> است. مسیر وصل می‌شود اگر <span class="m">Ā + B̄·C̄ = (A·(B+C))′</span> پس <span class="m">F = Ā·(B̄+C̄)</span> و شبکهٔ پایین باید مسیر <span class="m">A</span> سری با موازیِ <span class="m">B,C</span> باشد. در <span class="m">Verilog</span> سطح سوییچ همین ساختار با پریمیتیوهای <span class="m">nmos(out, in, gate)</span> و <span class="m">pmos(out, in, gate)</span> نوشته می‌شود و تأخیر خروجی با سه عدد <span class="m">to-1 / to-0 / to-Z</span> (زمان رفتن به ۱، به ۰، به شناور) داده می‌شود — الگوی ۱۴۰۴Q69 و ۱۴۰۵Q69.</p>
+  <p><b>مثال:</b> شبکهٔ بالا‌کشنده شامل <span class="m">PMOS(A)</span> موازی با سریِ <span class="m">PMOS(B), PMOS(C)</span> است. مسیر وصل می‌شود اگر <span class="m">Ā + B̄·C̄ = (A·(B+C))′</span> پس <span class="m">F = Ā + B̄·C̄ = (A·(B+C))′</span> و شبکهٔ پایین باید دقیقاً مکملش باشد: مسیرِ <span class="m">A</span> سری با موازیِ <span class="m">B,C</span> (شرطِ خروجیِ صفر: <span class="m">A·(B+C)</span>). در <span class="m">Verilog</span> سطح سوییچ همین ساختار با پریمیتیوهای <span class="m">nmos(out, in, gate)</span> و <span class="m">pmos(out, in, gate)</span> نوشته می‌شود و تأخیر خروجی با سه عدد <span class="m">to-1 / to-0 / to-Z</span> (زمان رفتن به ۱، به ۰، به شناور) داده می‌شود — الگوی ۱۴۰۴Q69 و ۱۴۰۵Q69.</p>
   <div class="fig">
     <img src="assets/cmos_md1_p36.jpg" alt="CMOS از جزوه اصلی">
     <div class="cap">برش از جزوهٔ اصلی (<span class="m">md1</span>، صفحهٔ PDF ‏۳۶): تشخیص گیتِ ساخته‌شده با <span class="m">NMOS/PMOS</span> و نوشتن تابع آن (<span class="m">y = ā·s + a·s̄</span> یعنی <span class="m">XOR</span> با <span class="m">XNOR</span> معکوس‌شده).</div>
@@ -819,8 +819,8 @@ end</pre>
   </ol>
 
   <h3>۷-ج) مثال کوتاهِ تأخیر جمع‌کننده</h3>
-  <p>جمع‌کنندهٔ <span class="m">FA</span>ای را با تأخیر حملِ هر مرحله <span class="m">t<sub>c</sub>=2</span> و تأخیر تولیدِ <span class="m">Sum</span> از حملِ رسیده <span class="m">t<sub>s</sub>=2</span> بگیر. در یک ریپلِ ۴بیتی بدترین حالت: حملِ نهایی در <span class="m">4×2=8</span> می‌رسد و <span class="m">Sum<sub>3</sub></span> (که وابسته به حملِ ورودیِ مرحلهٔ خودش است) دیرتر از <span class="m">C<sub>4</sub></span> آماده نیست — دقیقاً همین محاسبهٔ مرحله‌ای را باید برای هر بیت جدا انجام بدهی، چون طراح ممکن است تأخیر <span class="m">XOR/AND/OR</span> را جدا بدهد (الگوی ۱۴۰۲Q65 با دو <span class="m">HA</span> و یک <span class="m">OR</span>).</p>
-  <div class="ok"><b>مثال <span class="m">MUX</span>:</b> تابع <span class="m">F=Σm(0,2,5,7)</span> را با مالتی‌پلکسرِ ۴به۱ و سلکت‌های <span class="m">A,B</span> بساز: برای <span class="m">AB=00</span> فقط <span class="m">m0</span> فعال است پس ورودی <span class="m">I<sub>0</sub>=C̄</span>؛ <span class="m">AB=01</span> ⇒ <span class="m">I<sub>1</sub>=C̄</span> (<span class="m">m2</span>)؛ <span class="m">AB=11</span> ⇒ <span class="m">I<sub>2</sub>=C</span> (<span class="m">m5</span>)؛ <span class="m">AB=10</span> ⇒ <span class="m">I<sub>3</sub>=C</span> (<span class="m">m7</span>). یعنی <span class="m">I=(C̄,C̄,C,C)</span> — روشِ عمومی: جدول را برحسب سلکت گروه بزن، هر گروه یک ورودی دیتاست.</div>
+  <p>جمع‌کنندهٔ <span class="m">FA</span>ای را با تأخیر حملِ هر مرحله <span class="m">t<sub>c</sub>=2</span> و تأخیر تولیدِ <span class="m">Sum</span> از حملِ رسیده <span class="m">t<sub>s</sub>=2</span> بگیر. در یک ریپلِ ۴بیتی بدترین حالت: <span class="m">C<sub>1</sub></span> در ۲، <span class="m">C<sub>3</sub></span> در ۶ و <span class="m">C<sub>4</sub></span> در <span class="m">4×2=8</span> می‌رسد؛ <span class="m">Sum<sub>3</sub></span> که به <span class="m">C<sub>3</sub></span> وابسته است در <span class="m">6+t<sub>s</sub>=8</span> آماده می‌شود — هر دو در ۸، پس تأخیر کل جمع‌کننده ۸ است. دقیقاً همین محاسبهٔ مرحله‌ای را باید برای هر بیت جدا انجام بدهی، چون طراح ممکن است تأخیر <span class="m">XOR/AND/OR</span> را جدا بدهد (الگوی ۱۴۰۲Q65 با دو <span class="m">HA</span> و یک <span class="m">OR</span>).</p>
+  <div class="ok"><b>مثال <span class="m">MUX</span>:</b> تابع <span class="m">F=Σm(0,2,5,7)</span> را با مالتی‌پلکسرِ ۴به۱ و سلکت‌های <span class="m">A,B</span> بساز: برای <span class="m">AB=00</span> فقط <span class="m">m0</span> فعال است پس ورودی <span class="m">I<sub>0</sub>=C̄</span>؛ <span class="m">AB=01</span> ⇒ <span class="m">I<sub>1</sub>=C̄</span> (<span class="m">m2</span>)؛ <span class="m">AB=10</span> ⇒ <span class="m">I<sub>2</sub>=C</span> (<span class="m">m5</span>)؛ <span class="m">AB=11</span> ⇒ <span class="m">I<sub>3</sub>=C</span> (<span class="m">m7</span>). یعنی <span class="m">I=(C̄,C̄,C,C)</span> — روشِ عمومی: جدول را برحسب سلکت گروه بزن، هر گروه یک ورودی دیتاست.</div>
   <div class="ref"><b>تمرین از جزوهٔ اصلی:</b> <span class="m">md1</span> ص ۹۶–۱۲۴ (پیاده‌سازی تابع با <span class="m">Decoder/MUX/ROM</span>، سؤال‌های ۸۱ تا ۱۱۳)؛ <span class="m">md2</span> ص ۱۸–۳۰ (<span class="m">HA/FA</span> و <span class="m">BCD Adder</span> — سبک). سؤال واقعی: ۱۴۰۲Q65، ۱۴۰۳Q68 (سنتز <span class="m">ALU</span>)، ۱۴۰۳Q70 و ۱۴۰۴Q67.</div>
 </section>
 
@@ -840,7 +840,7 @@ end</pre>
   </ol>
 
   <h3>۸-ج) مثال حل‌شدهٔ کوچک</h3>
-  <p>رجیسترهای <span class="m">A,B</span> و واحد <span class="m">ALU</span> با خروجی روی باس. مقادیر اولیه <span class="m">A=3</span> و <span class="m">B=5</span>. کنترل‌ها: سیکل ۱: <span class="m">ALU=A+B</span> و <span class="m">LoadA</span>؛ سیکل ۲: <span class="m">ALU=A⊕B</span> و <span class="m">LoadB</span>. سیکل ۳: <span class="m">ALU=A−B</span> و <span class="m">LoadA</span>.</p>
+  <p>رجیسترهای <span class="m">A,B</span> و واحد <span class="m">ALU</span> با خروجی روی باس (با فرض پهنای کافی و بدون سرریز). مقادیر اولیه <span class="m">A=3</span> و <span class="m">B=5</span>. کنترل‌ها: سیکل ۱: <span class="m">ALU=A+B</span> و <span class="m">LoadA</span>؛ سیکل ۲: <span class="m">ALU=A⊕B</span> و <span class="m">LoadB</span>. سیکل ۳: <span class="m">ALU=A−B</span> و <span class="m">LoadA</span>.</p>
   <table class="ltrtab">
     <tr><th>سیکل</th><th>محاسبه با مقادیرِ قبل از لبه</th><th>بعد از لبه: A</th><th>بعد از لبه: B</th></tr>
     <tr><td>1</td><td>3+5=8 → LoadA</td><td>8</td><td>5</td></tr>
@@ -866,7 +866,7 @@ end</pre>
       <ul>
         <li>ایدهٔ «بیت ۱ صریح» یعنی مانتیسِ نرمال‌شده همیشه با ۱ شروع می‌شود و ذخیره نمی‌شود.</li>
         <li>توانِ واقعی = توانِ ذخیره‌شده منهای بایاس؛ برای مقایسهٔ دو عدد شناور اول توان، بعد مانتیس را مقایسه کن (برای هم‌علامت‌ها).</li>
-        <li><b>مثال خواندن عدد:</b> یک قالب ۸بیتیِ فرضی با بایاس ۱۲۷: علامت ۰، توانِ ذخیره‌شدهٔ <span class="m">01111110=126</span> ⇒ توان واقعی <span class="m">−1</span>، مانتیسِ ذخیره‌شده <span class="m">100…</span> یعنی <span class="m">f=0.5</span>؛ پس عدد <span class="m">+(1.5)×2<sup>−1</sup>=+0.75</span>. همین سه قدم (علامت ← توان−بایاس ← ۱+f) کلِ سؤال ۱۴۰۰Q70 است.</li>
+        <li><b>مثال خواندن عدد:</b> یک قالب با میدان توانِ ۸بیتی و بایاس ۱۲۷ (مثل تک‌دقت <span class="m">IEEE754</span>): علامت ۰، توانِ ذخیره‌شدهٔ <span class="m">01111110=126</span> ⇒ توان واقعی <span class="m">−1</span>، مانتیسِ ذخیره‌شده <span class="m">100…</span> یعنی <span class="m">f=0.5</span>؛ پس عدد <span class="m">+(1.5)×2<sup>−1</sup>=+0.75</span>. همین سه قدم (علامت ← توان−بایاس ← ۱+f) کلِ سؤال ۱۴۰۰Q70 است.</li>
         <li>استاندارد کامل (زیرنرمال، گردکردن، <span class="m">NaN/Inf</span>) در بازهٔ ۱۴۰۰–۱۴۰۵ شاهدی نداشته؛ عمیق نشو.</li>
       </ul>
     </div>
