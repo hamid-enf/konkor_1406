@@ -83,7 +83,7 @@
     <li><a href="#names">۰ — نام‌ها و قراردادها (اسم دوم هر پارامتر)</a></li>
     <li><a href="#nmos">۱ — <span class="m">NMOS</span>: نماد، معادله‌های جریان، ناحیه‌ها</a></li>
     <li><a href="#pmos">۲ — <span class="m">PMOS</span>: همان فرمول‌ها با کمیت‌های مثبت</a></li>
-    <li><a href="#region">۳ — تشخیص ناحیه در ۳ قدم + پشتهٔ سری (<span class="m">M<sub>eq</sub></span>)</a></li>
+    <li><a href="#region">۳ — تشخیص ناحیه در ۳ قدم + پشتهٔ سری و موازی (<span class="m">M<sub>eq</sub></span>)</a></li>
     <li><a href="#models">۴ — مدل‌های سیگنال کوچک (۴ مدل)</a></li>
     <li><a href="#cs">۵ — سورس مشترک <span class="m">(CS)</span></a></li>
     <li><a href="#cg">۶ — گیت مشترک <span class="m">(CG)</span></a></li>
@@ -221,6 +221,15 @@
       </ul>
     </div>
   </div>
+  <h3>پشتهٔ موازی (<span class="m">M<sub>eq</sub></span> موازی)</h3>
+  <div class="formula"><span class="lbl">همهٔ پایانه‌ها مشترک (G و D و S یکی)، هم‌نوع و <span class="m">V<sub>T1</sub>=V<sub>T2</sub>=…=V<sub>T</sub></span>:</span>
+    k<sub>eq</sub>=k<sub>1</sub>+k<sub>2</sub>+… &nbsp;&nbsp;|&nbsp;&nbsp; V<sub>T,eq</sub>=V<sub>T</sub> &nbsp;&nbsp;|&nbsp;&nbsp; I<sub>D</sub>=k<sub>eq</sub>V<sub>eff</sub>²</div>
+  <ul>
+    <li>چرا؟ چون <span class="m">V<sub>GS</sub></span> و <span class="m">V<sub>DS</sub></span> همه یکی‌اند، جریان‌ها جمع می‌شوند: در اشباع <span class="m">I<sub>D</sub>=Σk<sub>i</sub>V<sub>eff</sub>²</span> و در تریود هم جریان هرکدام <span class="m">k<sub>i</sub>(2V<sub>eff</sub>V<sub>DS</sub>−V<sub>DS</sub>²)</span> است؛ پس <span class="m">k<sub>eq</sub>=Σk<sub>i</sub></span> در هر دو ناحیه.</li>
+    <li>سیگنال کوچک: <span class="m">g<sub>m,eq</sub>=Σg<sub>mi</sub></span> و <span class="m">r<sub>o,eq</sub>=r<sub>o1</sub>∥r<sub>o2</sub>∥…</span>؛ برای <span class="m">n</span> ترانزیستور یکسان <span class="m">k<sub>eq</sub>=n·k</span>، <span class="m">g<sub>m,eq</sub>=n·g<sub>m</sub></span>، <span class="m">r<sub>o,eq</sub>=r<sub>o</sub>/n</span>.</li>
+    <li>اگر <span class="m">V<sub>T</sub></span>ها نابرابر باشند معادلِ تک‌ترانزیستوریِ تمیز ندارد؛ در اشباع جریان‌ها را جدا جمع کن: <span class="m">I<sub>D</sub>=Σk<sub>i</sub>(V<sub>GS</sub>−V<sub>Ti</sub>)²</span> (فقط برای آن‌هایی که روشن‌اند).</li>
+  </ul>
+  <div class="note"><b>سری/موازی در یک نگاه:</b> سری = جریان مشترک و <span class="m">1/k<sub>eq</sub></span> جمع (معادل ضعیف‌تر)؛ موازی = ولتاژ مشترک و <span class="m">k<sub>eq</sub></span> جمع (معادل قوی‌تر).</div>
   <div class="note"><b>دام‌ها:</b> <span class="m">V<sub>DS</sub>=0</span> یعنی جریان صفر ولی ناحیه «تریود» است؛ اول روشن/خاموش، بعد ناحیه؛ اگر <span class="m">λ</span> داده نشده، <span class="m">λ=0</span> بگیر؛ سر باتری را دقیق بخوان (یک جابه‌جایی = علامت برعکس).</div>
   <div class="ok"><b>کانال کوتاه و زیرآستانه (بیشتر در سطح دکتری):</b> با اشباع سرعت، <span class="m">I<sub>D,sat</sub> ≈ k·V<sub>eff</sub><sup>α</sup></span> با <span class="m">α</span> بین ۱ (کانال کاملاً کوتاه) تا ۲ (بلند) می‌شود و <span class="m">g<sub>m</sub> = α·I<sub>D</sub>/V<sub>eff</sub></span> (به‌جای <span class="m">2I<sub>D</sub>/V<sub>eff</sub></span>). در زیرآستانه <span class="m">I<sub>D</sub> ∝ exp[V<sub>GS</sub>/(nV<sub>T</sub>)]</span> و <span class="m">g<sub>m</sub>/I<sub>D</sub> = 1/(nV<sub>T</sub>)</span> است؛ اگر سؤال <span class="m">α</span> یا <span class="m">n</span> داد، فقط همین جایگزینی را در <span class="m">g<sub>m</sub></span> بکن و بقیهٔ روش ناحیه‌ها سر جایش می‌ماند.</div>
 </section>
@@ -280,12 +289,13 @@
   <div class="grid2">
     <div class="fig">
       <img class="circ" src="assets/fig_model_d_v3.png" alt="fig_model_d.png">
-      <div class="cap">مدل د — دیودمتصل (<span class="m">D=G</span>): مقاومت معادل <span class="m">1/g<sub>m</sub></span> موازی با <span class="m">r<sub>o</sub></span>.</div>
+      <div class="cap">مدل د — دیودمتصل (<span class="m">D=G</span>): مقاومت معادل <span class="m">1/g<sub>m</sub></span> (با اثر بدنهٔ فعال: <span class="m">1/(g<sub>m</sub>+g<sub>mb</sub>)</span>) موازی با <span class="m">r<sub>o</sub></span>.</div>
     </div>
     <div>
       <h3>مدل د: دیودمتصل (<span class="m">G=D</span>)</h3>
-      <div class="formula"><span class="lbl">مقاومت دیودمتصل (حالت ساده: ≈ 1/g<sub>m</sub>):</span>R<sub>diode</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></div>
-      <div class="note"><b>شرط استفاده از <span class="m">1/g<sub>m</sub></span>:</b> فقط وقتی پایانه‌ها واقعاً دیودی‌اند و جریان شاخه از همان مقاومت می‌گذرد. اگر شاخه با منبع جریان ایده‌آل بسته شده و جریان سیگنالش صفر است، <span class="m">1/g<sub>m</sub></span> آن شاخه «اثر ندارد» — اول مسیر جریان را چک کن.</div>
+      <div class="formula"><span class="lbl">مقاومت دیودمتصل (بدنه هم‌پتانسیل AC سورس: <span class="m">v<sub>bs</sub>=0</span>؛ اثر بدنهٔ فعال جدا):</span>R<sub>diode</sub> = 1/(g<sub>m</sub>+1/r<sub>o</sub>) = (1/g<sub>m</sub>)∥r<sub>o</sub> <br>(body effect) &nbsp;≈&nbsp; 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></div>
+      <div class="note"><b>چرا مقاومت می‌شود؟</b> منبع تست <span class="m">v<sub>t</sub></span> به گره <span class="m">G=D</span> بزن؛ چون <span class="m">v<sub>gs</sub>=v<sub>ds</sub>=v<sub>t</sub></span> و <span class="m">i<sub>g</sub>=0</span>، جریان تست همان <span class="m">i<sub>d</sub></span> است؛ پس رسانایی دیده‌شده <span class="m">g<sub>m</sub></span> است (+ جمله‌های بدنه و <span class="m">r<sub>o</sub></span>).</div>
+      <div class="note"><b>شرط‌ها:</b> (۱) بایاس روشن/اشباع (دیودمتصلِ روشن: <span class="m">V<sub>DS</sub>=V<sub>GS</sub></span>) و پارامترها در همان نقطهٔ کار. (۲) <span class="m">g<sub>mb</sub></span> فقط وقتی می‌آید که بدنه به سورس بسته نباشد و <span class="m">v<sub>bs</sub></span> با سیگنال تغییر کند؛ وگرنه <span class="m">g<sub>mb</sub>=0</span>. (۳) جریان سیگنال باید از همین شاخه بین <span class="m">G=D</span> و سورس بگذرد؛ شاخهٔ سری با منبع جریان ایده‌آل نه — اول مسیر جریان را چک کن.</div>
     </div>
   </div>
 </section>
@@ -360,7 +370,7 @@
     <tr><td>مقاومت خروجی سورس</td><td class="f" colspan="2">R<sub>out</sub> ≈ (1/(g<sub>m</sub>+g<sub>mb</sub>)) ∥ r<sub>o</sub> ∥ R<sub>S</sub></td></tr>
     <tr><td>اثر مقاومت منبع گیت</td><td class="f" colspan="2">در Rout سورسِ MOS ظاهر نمی‌شود (I<sub>G</sub>=0) — برخلاف دنبال‌کنندهٔ امیتر BJT که R<sub>sig</sub>/(β+1) دارد</td></tr>
   </table>
-  <div class="note"><b>نکته‌ها:</b> بهره مثبت و همیشه &lt;۱ است؛ اگر <span class="m">g<sub>m</sub>R′=9</span> باشد بهره دقیقاً <span class="m">0.9</span> است. اثر بدنه بهره را کم می‌کند (چون <span class="m">v<sub>bs</sub>=−v<sub>out</sub></span> می‌شود). <span class="m">CD</span> بافر ولتاژ است: مقاومت ورودی بالا، خروجی پایین.</div>
+  <div class="note"><b>نکته‌ها:</b> بهره مثبت و همیشه &lt;۱ است؛ اگر <span class="m">g<sub>m</sub>R′=9</span> باشد بهره دقیقاً <span class="m">0.9</span> است. اثر بدنه بهره را کم می‌کند، چون با بدنهٔ زمین‌شده <span class="m">v<sub>bs</sub>=−v<sub>out</sub></span> می‌شود؛ اگر بدنه به سورس وصل باشد <span class="m">g<sub>mb</sub>=0</span> و همان ستون بدون اثر بدنه برقرار است. <span class="m">CD</span> بافر ولتاژ است: مقاومت ورودی بالا، خروجی پایین.</div>
   <div class="ok"><b>حفظ سریع برای هر سه طبقه:</b> خروجیِ «جهت جریان» را می‌دهد — سورس مشترک: جریان از مقاومت درین می‌گذرد و علامت منفی می‌شود؛ گیت مشترک: جریانِ ورودیِ سورس مستقیم به درین منتقل می‌شود (مثبت)؛ درین مشترک: ولتاژ سورس دنبالِ گیت می‌رود (مثبت، کمتر از یک).</div>
 <div class="ok"><b>مثال عددی <span class="m">CG/CD</span> با همان نقطهٔ کار بالا</b> (<span class="m">g<sub>m</sub>=1.646mS</span>، <span class="m">r<sub>o</sub>=14.8kΩ</span>، و با فرض <span class="m">g<sub>mb</sub>=0.2g<sub>m</sub></span>): در <span class="m">CG</span> با همان <span class="m">R<sub>D</sub>=5kΩ,R<sub>L</sub>=10kΩ</span> و بدنهٔ زمین‌شده، بهرهٔ جدول (با <span class="m">g<sub>mb</sub></span>) می‌شود <span class="m">A<sub>v</sub>≈+(g<sub>m</sub>+g<sub>mb</sub>)(R<sub>D</sub>∥R<sub>L</sub>∥r<sub>o</sub>)≈+5.37</span> (نه ۴٫۴۸ِ <span class="m">CS</span>؛ آن عدد مالِ <span class="m">g<sub>m</sub></span>ِ خالص است). <span class="m">R<sub>in</sub></span> دقیقِ بخش ۶ با <span class="m">R<sub>D</sub>′=R<sub>D</sub>∥R<sub>L</sub>=3.33kΩ</span>: <span class="m">R<sub>in</sub>=(1+R<sub>D</sub>′/r<sub>o</sub>)/(g<sub>m</sub>+g<sub>mb</sub>+1/r<sub>o</sub>)≈600Ω</span>؛ تقریب <span class="m">1/(g<sub>m</sub>+g<sub>mb</sub>)≈506Ω</span> فقط وقتی <span class="m">R<sub>D</sub>′≪r<sub>o</sub></span> است که اینجا برقرار نیست. در <span class="m">CD</span> با <span class="m">R′=R<sub>S</sub>∥R<sub>L</sub>=2kΩ</span>: <span class="m">A<sub>v</sub>=g<sub>m</sub>R′/(1+(g<sub>m</sub>+g<sub>mb</sub>)R′)=0.665</span> — نزدیک یک ولی کمتر؛ اثر بدنه دقیقاً همین فاصله تا یک است.</div>
 </section>
@@ -393,14 +403,16 @@
   <div class="grid2">
     <div>
       <h3>دیودمتصل (<span class="m">G=D</span>)</h3>
-      <div class="formula"><span class="lbl">مقاومت دیودمتصل (حالت ساده: ≈ 1/g<sub>m</sub>):</span>R<sub>diode</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></div>
+      <div class="formula"><span class="lbl">مقاومت دیودمتصل (بدنه به سورس: <span class="m">v<sub>bs</sub>=0</span>؛ با اثر بدنهٔ فعال):</span>R<sub>diode</sub> = (1/g<sub>m</sub>)∥r<sub>o</sub> <br>(body effect) &nbsp;≈&nbsp; 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></div>
       <ul>
-        <li>همیشه در اشباع است (اگر روشن باشد).</li>
-        <li>به‌عنوان بار <span class="m">CS</span>: بهره ≈ <span class="m">−g<sub>m1</sub>/(g<sub>m2</sub>+g<sub>mb2</sub>)</span> (تقریبِ <span class="m">r<sub>o</sub>=∞</span> از فرمول دقیق زیر).</li>
+        <li>اگر روشن باشد همیشه در اشباع است، چون <span class="m">V<sub>DS</sub>=V<sub>GS</sub>=V<sub>T</sub>+V<sub>eff</sub></span>؛ مدل کوچک فقط دور همان بایاس معتبر است.</li>
+        <li><b>شرط بدنه:</b> اگر بدنه به سورس وصل است <span class="m">v<sub>bs</sub>=0</span> و <span class="m">g<sub>mb</sub>=0</span> بگذار؛ <span class="m">g<sub>mb</sub></span> مال وقتی است که سورس گرهٔ سیگنال و بدنه روی ریل/زمین AC جدا باشد. جریان سیگنال هم باید واقعاً از همین شاخه بگذرد (شاخهٔ سری با منبع جریان ایده‌آل نه).</li>
+        <li>به‌عنوان بار <span class="m">CS</span>: بهره ≈ <span class="m">−g<sub>m1</sub>/(g<sub>m2</sub>+g<sub>mb2</sub>)</span> (تقریبِ <span class="m">r<sub>o</sub>=∞</span> از فرمول دقیق زیر؛ با شرط بدنهٔ بالا).</li>
       </ul>
       <div class="formula"><span class="lbl">بهرهٔ دقیق‌ترِ CS با بار دیودمتصل (بدون تقریب r<sub>o</sub>=∞):</span>
         A<sub>v</sub> = − g<sub>m1</sub> / ( g<sub>m2</sub>+g<sub>mb2</sub> + g<sub>ds1</sub>+g<sub>ds2</sub> )</div>
       <ul>
+        <li>شرط بدنهٔ بالا همین‌جا هم هست: اگر بدنهٔ <span class="m">M2</span> به سورسش وصل است، <span class="m">g<sub>mb2</sub>=0</span> بگذار.</li>
       </ul>
       <h3>کسکود (<span class="m">CS + CG</span>)</h3>
       <div class="formula">A<sub>v</sub> ≈ −G<sub>m</sub>·R<sub>out</sub> &nbsp;,&nbsp; R<sub>out</sub> ≈ (g<sub>m2</sub>+g<sub>mb2</sub>)·r<sub>o2</sub>·r<sub>o1</sub></div>
@@ -449,7 +461,7 @@
     <tr><td>حداقل ولتاژ خروجی (<span class="m">NMOS</span>، اشباع <span class="m">M2</span>)</td><td class="f">V<sub>out,min</sub> = V<sub>eff2</sub></td></tr>
     <tr><td>مقاومت ورودی گره مرجع</td><td class="f">R<sub>in</sub> ≈ 1/g<sub>m1</sub> ∥ r<sub>o1</sub></td></tr>
   </table>
-  <div class="note"><b>اثر بدنه در آینه:</b> اگر بدنهٔ <span class="m">M2</span> به زمین و سورسش روی زمین باشد (<span class="m">V<sub>SB2</sub>=0</span>) خطایی نیست. اگر سورس <span class="m">M2</span> بالای زمین باشد، <span class="m">V<sub>T2</sub></span> بیشتر می‌شود و با <span class="m">V<sub>GS</sub></span> مشترک، جریان خروجی از نسبت ایده‌آل کمتر می‌شود.</div>
+  <div class="note"><b>اثر بدنه در آینه:</b> مقاومت ورودی جدول هم با همین شرط است: سورس <span class="m">M1</span> روی زمین AC و بدنه‌اش هم‌پتانسیل سورس است، پس <span class="m">R<sub>in</sub></span> همان <span class="m">1/g<sub>m1</sub>∥r<sub>o1</sub></span> می‌شود. اگر بدنهٔ <span class="m">M2</span> به زمین و سورسش روی زمین باشد (<span class="m">V<sub>SB2</sub>=0</span>) خطایی نیست. اگر سورس <span class="m">M2</span> بالای زمین باشد، <span class="m">V<sub>T2</sub></span> بیشتر می‌شود و با <span class="m">V<sub>GS</sub></span> مشترک، جریان خروجی از نسبت ایده‌آل کمتر می‌شود.</div>
   <div class="ok"><b>آینهٔ <span class="m">PMOS</span>:</b> سورس‌ها به <span class="m">V<sub>DD</sub></span>؛ همهٔ فرمول‌ها با <span class="m">V<sub>SD</sub></span> و <span class="m">V<sub>eff,p</sub></span>؛ سقف ولتاژ خروجی <span class="m">V<sub>DD</sub>−V<sub>eff,p</sub></span> است. بدنه به <span class="m">V<sub>DD</sub></span> یعنی بدون اثر بدنه.</div>
 
   <div class="ok"><b>مثال عددی خطای <span class="m">λ</span> در آینهٔ ساده:</b> دو ترانزیستور هم‌اندازه، <span class="m">λ=0.05/V</span>، <span class="m">V<sub>DS1</sub>=V<sub>GS</sub>=1.3V</span> و <span class="m">V<sub>out</sub>=5V</span>. نسبت واقعی = <span class="m">(1+0.05×5)/(1+0.05×1.3)=1.174</span>؛ یعنی با <span class="m">I<sub>REF</sub>=100µA</span> خروجی <span class="m">117.4µA</span> است، نه ۱۰۰. همین خطای ۱۷٪ی دلیلِ وجودِ آینهٔ کسکود در سؤال‌هاست (بخش بعد).</div>
@@ -664,9 +676,9 @@
   <h2>۱۷ — چک‌لیست نهایی حل سؤال (موتور ۵ قدم)</h2>
   <ol>
     <li><b>قدم ۰ — پایانه و قطبیت:</b> نوع هر ترانزیستور و سورسش را از فلش مشخص کن؛ در <span class="m">PMOS</span> همه‌چیز را با <span class="m">V<sub>SG</sub>, V<sub>SD</sub></span> مثبت بنویس و آخر کار علامت را برگردان.</li>
-    <li><b>قدم ۱ — DC و ناحیه:</b> جریان‌های سری را برابر بنویس، ناحیه حدس بزن (معمولاً اشباع)، حل کن، شرط ناحیه را چک کن؛ نشد، تریود/قطع را امتحان کن. بعد <span class="m">g<sub>m</sub>=2I<sub>D</sub>/V<sub>eff</sub></span> و <span class="m">r<sub>o</sub></span> را بگیر.</li>
+    <li><b>قدم ۱ — DC و ناحیه:</b> جریان‌های سری را برابر بنویس؛ در موازی ولتاژها یکی‌اند و جریان‌ها جمع می‌شوند (<span class="m">k<sub>eq</sub>=Σk<sub>i</sub></span>، با شرط برابری <span class="m">V<sub>T</sub></span>ها). ناحیه حدس بزن (معمولاً اشباع)، حل کن، شرط ناحیه را چک کن؛ نشد، تریود/قطع را امتحان کن. بعد <span class="m">g<sub>m</sub>=2I<sub>D</sub>/V<sub>eff</sub></span> و <span class="m">r<sub>o</sub></span> را بگیر.</li>
     <li><b>قدم ۲ — مدل AC:</b> منبع ولتاژ DC = اتصال‌کوتاه، جریان DC = مدارباز، گیت = جریان صفر. برای هر مقاومت بپرس: «جریان سیگنال دارد یا نه؟» مقاومتِ بی‌جریان از تقسیم ولتاژ حذف می‌شود.</li>
-    <li><b>قدم ۳ — ارزان‌ترین روشِ معتبر:</b> تقارن + تحریک تفاضلی ← نیم‌مدار؛ درین‌مشترک/دیودمتصل ← <span class="m">1/g<sub>m</sub></span>؛ <span class="m">r<sub>o</sub></span> متناهی ← انتقال <span class="m">μ</span>؛ <span class="m">R<sub>in</sub>/R<sub>out</sub></span> ← تست‌سورس؛ فیدبک ← بارگذاری دوپورتی، بعد <span class="m">(1+Aβ)</span>؛ خازن ← <span class="m">SCTC/OCT</span>. هیچ‌کدام تمیز نبود ← KCL کامل (همیشه جواب می‌دهد).</li>
+    <li><b>قدم ۳ — ارزان‌ترین روشِ معتبر:</b> تقارن + تحریک تفاضلی ← نیم‌مدار؛ درین‌مشترک/دیودمتصل ← <span class="m">1/g<sub>m</sub></span> (با بدنهٔ جدا: <span class="m">1/(g<sub>m</sub>+g<sub>mb</sub>)</span>)؛ <span class="m">r<sub>o</sub></span> متناهی ← انتقال <span class="m">μ</span>؛ <span class="m">R<sub>in</sub>/R<sub>out</sub></span> ← تست‌سورس؛ فیدبک ← بارگذاری دوپورتی، بعد <span class="m">(1+Aβ)</span>؛ خازن ← <span class="m">SCTC/OCT</span>. هیچ‌کدام تمیز نبود ← KCL کامل (همیشه جواب می‌دهد).</li>
     <li><b>قدم ۴ — کنترل ۳۰ثانیه‌ای:</b> واحدها؟ علامت با شهود می‌خواند؟ حدهای <span class="m">λ=0</span> و <span class="m">RD→∞</span>؟ ناحیه در نقاط حدی سوئینگ؟ اگر جوابت دقیقاً یکی از گزینه‌های دامیِ ضریب ۲/علامت است، همان‌جا توقف و قدم ۲ را بازبینی کن.</li>
   </ol>
   <div class="note"><b>دامِ ثابتِ ضریب ۲:</b> اگر سؤال <span class="m">μC<sub>ox</sub>(W/L)</span> داده، یا <span class="m">½</span> سرش بگذار یا <span class="m">k</span> را دو برابر بگیر؛ هر دو به یک <span class="m">I<sub>D</sub></span> می‌رسند. ضریب <span class="m">½</span> را دوبار نیاور (بخش ۰).</div>
@@ -677,7 +689,7 @@
   <p>شماره‌ها از سند مادرِ الگوها (<span class="m">DESIGNER_PATTERNS_AND_BASE_NOTES_1395_1405</span>) و بانک استخراج‌شدهٔ سؤال‌ها آمده‌اند؛ «جزوه Q» یعنی سؤال‌های جزوهٔ مازفت مرجع. این جدول نقشهٔ تمرین است، نه تضمینِ طرح سؤال ۱۴۰۶:</p>
   <table>
     <tr><th>بخش جزوه</th><th>خانوادهٔ سؤال</th><th>نمونه‌های بانک</th></tr>
-    <tr><td>۱ تا ۳</td><td>ناحیه، بایاس و پشتهٔ سری (<span class="m">M<sub>eq</sub></span>)</td><td>جزوه <span class="m">Q32/Q33</span>؛ ارشد ۱۴۰۲/Q58 (بایاس <span class="m">BiCMOS</span>، مشترک با <span class="m">BJT</span>)</td></tr>
+    <tr><td>۱ تا ۳</td><td>ناحیه، بایاس و پشتهٔ سری و موازی (<span class="m">M<sub>eq</sub></span>)</td><td>جزوه <span class="m">Q32/Q33</span>؛ ارشد ۱۴۰۲/Q58 (بایاس <span class="m">BiCMOS</span>، مشترک با <span class="m">BJT</span>)</td></tr>
     <tr><td>۵ تا ۷</td><td>طبقات پایه، بارگذاری و اثر خازن بای‌پس</td><td>جزوه <span class="m">Q44–Q47, Q59–Q64</span>؛ ارشد ۱۴۰۱/Q64؛ ارشد ۱۴۰۵/Q60 (دنبال‌کنندهٔ سورس)؛ دکتری ۱۴۰۴/Q46 (بدنه در <span class="m">CD</span>)</td></tr>
     <tr><td>۸ب</td><td>دیودمتصل، کسکود و <span class="m">R<sub>out</sub></span></td><td><span class="m">Q80, Q93–Q99</span> (حدود <span class="m">122Ω</span>)؛ <span class="m">Q100</span> گین‌بوستینگ (<span class="m">−1364</span>)؛ دکتری <span class="m">۱۴۰۴/Q43</span> (حدود <span class="m">200kΩ</span>)؛ دکتری <span class="m">۱۴۰۵/Q42</span></td></tr>
     <tr><td>۹</td><td>آینه‌ها با <span class="m">λ</span> و دژنراسیون سورس</td><td>ارشد ۱۴۰۳/Q58؛ ارشد ۱۴۰۲/Q57 (حلقهٔ خودبایاس)؛ دکتری ۱۴۰۴/Q44؛ دکتری ۱۴۰۵/Q43</td></tr>
