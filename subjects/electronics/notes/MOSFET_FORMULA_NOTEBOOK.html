@@ -149,8 +149,9 @@
         <tr><td>روشن شدن</td><td class="f">V<sub>SG</sub> &gt; |V<sub>TP</sub>|</td><td class="f">V<sub>GS</sub> &gt; V<sub>TN</sub></td></tr>
       </table>
       <div class="formula"><span class="lbl">جریان‌ها و علامت‌ها:</span>
-        I<sub>D</sub> (ورود به درین در <span class="m">NMOS</span>) &nbsp;⇄&nbsp; I<sub>SD</sub> (ورود به سورس در <span class="m">PMOS</span>)&nbsp;&nbsp;|&nbsp;&nbsp;
+        I<sub>D</sub>  &nbsp;⇄&nbsp; I<sub>SD</sub> &nbsp;&nbsp;|&nbsp;&nbsp;
         g<sub>m</sub> = 2I<sub>SD</sub>/V<sub>eff,p</sub> ,&nbsp; r<sub>o</sub> = 1/(λ<sub>p</sub>I<sub>SD</sub>)</div>
+      <p>در <span class="m">NMOS</span>، <span class="m">I<sub>D</sub></span> وارد درین می‌شود؛ در <span class="m">PMOS</span>، <span class="m">I<sub>SD</sub></span> وارد سورس می‌شود.</p>
     </div>
   </div>
   <div class="note"><b>قاعدهٔ خواندن <span class="m">PMOS</span>:</b> سورس بالاترین پتانسیلِ شاخه است. اول <span class="m">V<sub>SG</sub></span> و <span class="m">V<sub>SD</sub></span> را با کمیت مثبت بنویس، کل حل را مثل <span class="m">NMOS</span> انجام بده، در انتها جهت جریان و علامت ولتاژها را به قرارداد شکل برگردان. علامت بهرهٔ سورس‌مشترک <span class="m">PMOS</span> هم مثل <span class="m">NMOS</span> منفی است (جهت منبع کنترل‌شده عوض می‌شود، نه نتیجه).</div>
@@ -169,7 +170,8 @@
     <tr><th>قدم</th><th><span class="m">NMOS</span></th><th><span class="m">PMOS</span></th></tr>
     <tr><td>① ولتاژ فرمان</td><td class="f">V<sub>GS</sub>=V<sub>G</sub>−V<sub>S</sub> , V<sub>DS</sub>=V<sub>D</sub>−V<sub>S</sub></td><td class="f">V<sub>SG</sub>=V<sub>S</sub>−V<sub>G</sub> , V<sub>SD</sub>=V<sub>S</sub>−V<sub>D</sub></td></tr>
     <tr><td>② روشن؟</td><td class="f">V<sub>eff</sub>=V<sub>GS</sub>−V<sub>T</sub> &gt; 0 ?</td><td class="f">V<sub>eff,p</sub>=V<sub>SG</sub>−|V<sub>T</sub>| &gt; 0 ?</td></tr>
-    <tr><td>③ ناحیه</td><td class="f">V<sub>DS</sub>≥V<sub>eff</sub> ⇒ اشباع&nbsp;|&nbsp;V<sub>DS</sub>&lt;V<sub>eff</sub> ⇒ تریود</td><td class="f">V<sub>SD</sub>≥V<sub>eff,p</sub> ⇒ اشباع&nbsp;|&nbsp;V<sub>SD</sub>&lt;V<sub>eff,p</sub> ⇒ تریود</td></tr>
+    <tr><td>③ الف — اشباع</td><td class="f">V<sub>DS</sub> ≥ V<sub>eff</sub></td><td class="f">V<sub>SD</sub> ≥ V<sub>eff,p</sub></td></tr>
+    <tr><td>③ ب — تریود</td><td class="f">0 ≤ V<sub>DS</sub> &lt; V<sub>eff</sub></td><td class="f">0 ≤ V<sub>SD</sub> &lt; V<sub>eff,p</sub></td></tr>
   </table>
   <h3>اگر ولتاژها معلوم نیستند: فرض ← حل ← کنترل</h3>
   <ol>
@@ -252,7 +254,7 @@
     </div>
     <div>
       <h3>مدل د: دیودمتصل (<span class="m">G=D</span>)</h3>
-      <div class="formula">R<sub>diode</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub> &nbsp;&nbsp;→&nbsp;&nbsp; (حالت ساده) ≈ 1/g<sub>m</sub></div>
+      <div class="formula"><span class="lbl">مقاومت دیودمتصل (حالت ساده: ≈ 1/g<sub>m</sub>):</span>R<sub>diode</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></div>
       <div class="note"><b>شرط استفاده از <span class="m">1/g<sub>m</sub></span>:</b> فقط وقتی پایانه‌ها واقعاً دیودی‌اند و جریان شاخه از همان مقاومت می‌گذرد. اگر شاخه با منبع جریان ایده‌آل بسته شده و جریان سیگنالش صفر است، <span class="m">1/g<sub>m</sub></span> آن شاخه «اثر ندارد» — اول مسیر جریان را چک کن.</div>
     </div>
   </div>
@@ -263,11 +265,11 @@
   <h2>۵ — سورس مشترک <span class="m">(CS)</span></h2>
   <div class="grid2">
     <div class="fig">
-      <img class="circ" src="assets/fig_cs.png" alt="fig_cs.png">
+      <img class="circ" src="assets/fig_cs_v2.png" alt="fig_cs.png">
       <div class="cap">مدار <span class="m">CS</span> — ورودی به گیت، خروجی از درین، سورس زمین (<span class="m">AC</span> و <span class="m">DC</span>). بایاس <span class="m">DC</span> گیت جدا فرض شده است.</div>
     </div>
     <div class="fig">
-      <img class="circ" src="assets/fig_cs_ss.png" alt="fig_cs_ss.png">
+      <img class="circ" src="assets/fig_cs_ss_v2.png" alt="fig_cs_ss.png">
       <div class="cap">سیگنال کوچک <span class="m">CS</span> — <span class="m">V<sub>DD</sub></span> زمین <span class="m">AC</span>؛ منبع وابسته بین درین و سورس.</div>
     </div>
   </div>
@@ -277,7 +279,7 @@
     <tr><th>کمیت</th><th>فرمول (<span class="m">r<sub>o</sub>=∞</span>)</th><th>با <span class="m">r<sub>o</sub></span> متناهی</th></tr>
     <tr><td>بهرهٔ ولتاژ</td><td class="f">A<sub>v</sub> = −g<sub>m</sub>·(R<sub>D</sub>∥R<sub>L</sub>)</td><td class="f">A<sub>v</sub> = −g<sub>m</sub>·(R<sub>D</sub>∥R<sub>L</sub>∥r<sub>o</sub>)</td></tr>
     <tr><td>بهره با مقاومت سورس <span class="m">R<sub>S</sub></span> (بدون بای‌پس)</td><td class="f" colspan="2">A<sub>v</sub> ≈ −g<sub>m</sub>R′<sub>D</sub> / (1+(g<sub>m</sub>+g<sub>mb</sub>)R<sub>S</sub>) &nbsp;,&nbsp; R′<sub>D</sub>=R<sub>D</sub>∥R<sub>L</sub></td></tr>
-    <tr><td>مقاومت ورودی گیت</td><td class="f" colspan="2">R<sub>in,G</sub> = ∞ &nbsp;⇐&nbsp; با تقسیم بایاس: R<sub>B1</sub>∥R<sub>B2</sub></td></tr>
+    <tr><td>مقاومت ورودی گیت (با تقسیم بایاس مقاومتی)</td><td class="f" colspan="2">R<sub>in,G</sub> = ∞ &nbsp;⇐&nbsp; R<sub>B1</sub>∥R<sub>B2</sub></td></tr>
     <tr><td>مقاومت خروجی (درین)</td><td class="f">R<sub>out</sub> = R<sub>D</sub> ∥ R<sub>L</sub></td><td class="f">R<sub>out</sub> ≈ R<sub>D</sub>∥R<sub>L</sub>∥[r<sub>o</sub>(1+(g<sub>m</sub>+g<sub>mb</sub>)R<sub>S</sub>)]</td></tr>
   </table>
   <div class="note"><b>نکته‌ها:</b> علامت منفی یعنی خروجی ۱۸۰° اختلاف فاز دارد. اگر <span class="m">g<sub>m</sub>R<sub>S</sub>≫1</span> باشد <span class="m">A<sub>v</sub>≈−R′<sub>D</sub>/R<sub>S</sub></span> (نسبت مقاومتی، مستقل از <span class="m">g<sub>m</sub></span>). مقاومت سورس فقط وقتی حذف می‌شود که خازن بای‌پس واقعاً آن را در باند موردنظر اتصال‌کوتاه کند.</div>
@@ -288,11 +290,11 @@
   <h2>۶ — گیت مشترک <span class="m">(CG)</span></h2>
   <div class="grid2">
     <div class="fig">
-      <img class="circ" src="assets/fig_cg.png" alt="fig_cg.png">
+      <img class="circ" src="assets/fig_cg_v2.png" alt="fig_cg.png">
       <div class="cap">مدار <span class="m">CG</span> — ورودی از سورس، گیت زمین <span class="m">AC</span>، خروجی از درین.</div>
     </div>
     <div class="fig">
-      <img class="circ" src="assets/fig_cg_ss.png" alt="fig_cg_ss.png">
+      <img class="circ" src="assets/fig_cg_ss_v2.png" alt="fig_cg_ss.png">
       <div class="cap">مدل <span class="m">CG</span> — ورودی به سورس؛ چون گیت زمین <span class="m">AC</span> است: <span class="m">v<sub>gs</sub>=−v<sub>in</sub></span>.</div>
     </div>
   </div>
@@ -300,8 +302,8 @@
   <table>
     <tr><th>کمیت</th><th>فرمول (<span class="m">r<sub>o</sub>=∞</span>، <span class="m">γ=0</span>)</th><th>با اثر بدنه / <span class="m">r<sub>o</sub></span></th></tr>
     <tr><td>بهرهٔ ولتاژ</td><td class="f">A<sub>v</sub> ≈ +g<sub>m</sub>·(R<sub>D</sub>∥R<sub>L</sub>)</td><td class="f">A<sub>v</sub> ≈ +(g<sub>m</sub>+g<sub>mb</sub>)·(R<sub>D</sub>∥R<sub>L</sub>∥r<sub>o</sub>)</td></tr>
-    <tr><td>مقاومت ورودی سورس</td><td class="f">R<sub>in</sub> ≈ 1/g<sub>m</sub></td><td class="f">R<sub>in</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub> &nbsp;(با منبع ایده‌آل)</td></tr>
-    <tr><td>مقاومت خروجی درین</td><td class="f" colspan="2">R<sub>out</sub> ≈ R<sub>D</sub> &nbsp;(با <span class="m">r<sub>o</sub></span> متناهی: مسیر درین ← (μ+۱)× مقاومت سورس دیده می‌شود)</td></tr>
+    <tr><td>مقاومت ورودی سورس</td><td class="f">R<sub>in</sub> ≈ 1/g<sub>m</sub></td><td class="f">R<sub>in</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></td></tr>
+    <tr><td>مقاومت خروجی درین (با <span class="m">r<sub>o</sub></span> متناهی و مقاومت سورس <span class="m">R<sub>S</sub></span>)</td><td class="f" colspan="2">R<sub>out</sub> ≈ R<sub>D</sub> ∥ [r<sub>o</sub>+(μ+1)R<sub>S</sub>]</td></tr>
   </table>
   <div class="note"><b>نکته‌ها:</b> علامت بهره مثبت است (ورودی و خروجی هم‌فاز). مقاومت ورودی سورس کم است (<span class="m">≈1/g<sub>m</sub></span>) پس <span class="m">CG</span> بارِ طبقهٔ قبل را سنگین می‌کند مگر جریان ورودی محرک باشد. دقیقِ مقاومت ورودی با مقاومت سورس <span class="m">R<sub>S</sub></span> و <span class="m">r<sub>o</sub></span> از تست‌سورس به دست می‌آید؛ تقریب <span class="m">1/g<sub>m</sub></span> فقط وقتی <span class="m">R<sub>S</sub>≪1/g<sub>m</sub></span> یا منبع ایده‌آل است.</div>
 </section>
@@ -315,7 +317,7 @@
       <div class="cap">مدار <span class="m">CD</span> — ورودی به گیت، درین روی <span class="m">V<sub>DD</sub></span>، خروجی از سورس روی <span class="m">R<sub>S</sub></span>.</div>
     </div>
     <div class="fig">
-      <img class="circ" src="assets/fig_cd_ss.png" alt="fig_cd_ss.png">
+      <img class="circ" src="assets/fig_cd_ss_v2.png" alt="fig_cd_ss.png">
       <div class="cap">مدل <span class="m">CD</span> — درین زمین <span class="m">AC</span>؛ خروجی روی <span class="m">R′</span>؛ ولتاژ <span class="m">v<sub>gs</sub></span> بین گیت و سورسِ خروجی.</div>
     </div>
   </div>
@@ -323,8 +325,8 @@
   <table>
     <tr><th>کمیت</th><th>بدون اثر بدنه (<span class="m">γ=0</span>)</th><th>با اثر بدنه (بدنه روی زمین)</th></tr>
     <tr><td>بهرهٔ ولتاژ</td><td class="f">A<sub>v</sub> = g<sub>m</sub>R′/(1+g<sub>m</sub>R′)</td><td class="f">A<sub>v</sub> = g<sub>m</sub>R′/(1+(g<sub>m</sub>+g<sub>mb</sub>)R′) , R′=R<sub>S</sub>∥R<sub>L</sub></td></tr>
-    <tr><td>مقاومت ورودی گیت</td><td class="f" colspan="2">R<sub>in,G</sub> = ∞ &nbsp;⇐&nbsp; با تقسیم بایاس: R<sub>B1</sub>∥R<sub>B2</sub> &nbsp;(در عمل با مقاومت منبع و اثر میلرِ بدنه محدود می‌شود)</td></tr>
-    <tr><td>مقاومت خروجی سورس</td><td class="f" colspan="2">R<sub>out</sub> ≈ (1/(g<sub>m</sub>+g<sub>mb</sub>)) ∥ r<sub>o</sub> ∥ R<sub>S</sub> &nbsp;&nbsp;(با مقاومت منبع گیت <span class="m">R<sub>sig</sub></span>: جملهٔ <span class="m">R<sub>sig</sub>/(μ+1)</span> اضافه می‌شود)</td></tr>
+    <tr><td>مقاومت ورودی گیت (با تقسیم بایاس؛ در عمل محدودشده با مقاومت منبع و میلر)</td><td class="f" colspan="2">R<sub>in,G</sub> = ∞ &nbsp;⇐&nbsp; R<sub>B1</sub>∥R<sub>B2</sub></td></tr>
+    <tr><td>مقاومت خروجی سورس (با مقاومت منبع گیت <span class="m">R<sub>sig</sub></span>)</td><td class="f" colspan="2">R<sub>out</sub> ≈ (1/(g<sub>m</sub>+g<sub>mb</sub>)) ∥ r<sub>o</sub> ∥ R<sub>S</sub> ∥ (R<sub>sig</sub>/(μ+1))</td></tr>
   </table>
   <div class="note"><b>نکته‌ها:</b> بهره مثبت و همیشه &lt;۱ است؛ اگر <span class="m">g<sub>m</sub>R′=9</span> باشد بهره دقیقاً <span class="m">0.9</span> است. اثر بدنه بهره را کم می‌کند (چون <span class="m">v<sub>bs</sub>=−v<sub>out</sub></span> می‌شود). <span class="m">CD</span> بافر ولتاژ است: مقاومت ورودی بالا، خروجی پایین.</div>
   <div class="ok"><b>حفظ سریع برای هر سه طبقه:</b> خروجیِ «جهت جریان» را می‌دهد — سورس مشترک: جریان از مقاومت درین می‌گذرد و علامت منفی می‌شود؛ گیت مشترک: جریانِ ورودیِ سورس مستقیم به درین منتقل می‌شود (مثبت)؛ درین مشترک: ولتاژ سورس دنبالِ گیت می‌رود (مثبت، کمتر از یک).</div>
@@ -336,7 +338,7 @@
   <div class="grid2">
     <div>
       <h3>دیودمتصل (<span class="m">G=D</span>)</h3>
-      <div class="formula">R<sub>diode</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub> &nbsp;→&nbsp; 1/g<sub>m</sub> (ساده)</div>
+      <div class="formula"><span class="lbl">مقاومت دیودمتصل (حالت ساده: ≈ 1/g<sub>m</sub>):</span>R<sub>diode</sub> ≈ 1/(g<sub>m</sub>+g<sub>mb</sub>) ∥ r<sub>o</sub></div>
       <ul>
         <li>همیشه در اشباع است (اگر روشن باشد).</li>
         <li>به‌عنوان بار <span class="m">CS</span>: بهره ≈ <span class="m">−g<sub>m1</sub>/g<sub>m2</sub></span>.</li>
@@ -349,13 +351,13 @@
       </ul>
     </div>
     <div class="fig">
-      <img class="circ" src="assets/fig_cascode.png" alt="fig_cascode.png">
+      <img class="circ" src="assets/fig_cascode_v2.png" alt="fig_cascode.png">
       <div class="cap">کسکود — <span class="m">M1</span> طبقهٔ <span class="m">CS</span> ورودی، <span class="m">M2</span> طبقهٔ <span class="m">CG</span> با بایاس ثابت <span class="m">V<sub>B</sub></span>؛ خروجی از درین <span class="m">M2</span>.</div>
     </div>
   </div>
   <h3>مقاومت‌های ورودی/خروجی — فرمول‌های انتقال <span class="m">μ</span></h3>
-  <div class="formula"><span class="lbl">انتقال مقاومت بین درین و سورس (<span class="m">μ = g<sub>m</sub>r<sub>o</sub></span>):</span>
-    مقاومت دیده‌شده از سورس: R<sub>S′</sub> = (r<sub>o</sub>+R<sub>D</sub>)/(μ+1) &nbsp;&nbsp;|&nbsp;&nbsp; مقاومت دیده‌شده از درین: R<sub>D′</sub> = r<sub>o</sub>+(μ+1)R<sub>S</sub></div>
+  <div class="formula"><span class="lbl">انتقال مقاومت بین درین و سورس (<span class="m">μ = g<sub>m</sub>r<sub>o</sub></span>) — <span class="m">R′<sub>S</sub></span> مقاومت دیده‌شده از سورس، <span class="m">R′<sub>D</sub></span> از درین:</span>
+    R<sub>S′</sub> = (r<sub>o</sub>+R<sub>D</sub>)/(μ+1) &nbsp;&nbsp;|&nbsp;&nbsp; R<sub>D′</sub> = r<sub>o</sub>+(μ+1)R<sub>S</sub></div>
   <ul>
     <li>انتقال به درین: ولتاژ و مقاومت ×(<span class="m">μ</span>+۱)؛ به سورس: ÷(<span class="m">μ</span>+۱).</li>
     <li>شرط: گیت با بایاس <span class="m">AC</span> ثابت باشد.</li>
