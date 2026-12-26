@@ -1,211 +1,130 @@
-# آزمایشگاه شبیه‌سازی ابزار دقیق و اتوماسیون
+# آزمایشگاه شبیه‌سازی PLC، HMI و نرم‌افزار صنعتی
 
-**هدف:** انجام بیشترین تمرین عملی ممکن بدون خرید PLC، سنسور، ترانسمیتر، HMI یا کیت آموزشی فیزیکی.
+**بازنگری:** ۱۴۰۵/۱۰/۰۵ — ۲۰۲۶-۱۲-۲۶  
+**هدف:** تمرین برنامه‌نویسی و یکپارچه‌سازی صنعتی بدون PLC و سخت‌افزار فیزیکی.
 
-**تاریخ بررسی منابع نرم‌افزاری:** ۱۴۰۵/۱۰/۰۵ (۲۰۲۶-۱۲-۲۶).
+## ۱. پشتهٔ اصلی پیشنهادی
 
-## ۱. ترکیب اصلی پیشنهادی
+### A. Siemens TIA Portal / STEP 7
+- لینک رسمی: https://sieportal.siemens.com/en-gb/products-services/10314843
+- برای ایجاد پروژهٔ S7-1200، برنامه‌نویسی LAD/FBD، پیکربندی ماژول‌ها، Tagها، Debug، Diagnostics و ارتباط با HMI.
 
-### A. TIA Portal + S7-PLCSIM — شبیه‌سازی PLC زیمنس
+**قاعدهٔ مهم نسخه:** نسخهٔ TIA Portal دورهٔ ماهر را پیش از نصب مشخص کن. طبق اطلاعات جاری Siemens برای STEP 7 V21.1، مدل ارائهٔ شبیه‌ساز تغییر کرده است: S7-PLCSIM از بستهٔ STEP 7 جدا شده و به‌صورت S7-PLCSIM Advanced قابل دریافت است؛ Standard Mode همان کارکرد پایهٔ PLCSIM نسل‌های پیشین را ارائه می‌کند. نسخه‌ها و مجوزها را از صفحهٔ رسمی روز نصب تطبیق بده:
+https://sieportal.siemens.com/en-gb/products-services/10314843
 
-- [Siemens STEP 7 / TIA Portal](https://sieportal.siemens.com/en-gb/products-services/10314843)
-- [راهنمای رسمی S7-PLCSIM](https://support.industry.siemens.com/cs/attachments/109976975/S7-PLCSIM_Help_en-US.pdf)
-- [مستندات S7-PLCSIM](https://docs.tia.siemens.cloud/)
+### B. S7-PLCSIM
+- راهنمای رسمی: https://docs.tia.siemens.cloud/r/en-us/v3.0/automation-framework/automation-framework-v3.0/13.-simulation/13.1.-overview/13.1.1.-simulating-plc-logic-with-s7-plcsim
 
 کاربرد:
-- ساخت پروژهٔ S7-1200 و پیکربندی سخت‌افزار/ماژول‌ها.
-- دانلود برنامه به CPU مجازی.
-- اجرای PLC، Watch Table، Program Status، Diagnostics و تست منطق.
-- تغییر ورودی‌های شبیه‌سازی و بررسی خروجی‌ها.
-- تست منطق interlock، timer، counter، alarm و scaling.
+- اجرای منطق CPU مجازی.
+- مشاهده و تغییر ورودی‌ها، خروجی‌ها و DB Tags با Simulation Tables.
+- ساخت Simulation Sequence برای تغییر ورودی و تست واکنش برنامه.
+- بررسی Watch، Trace و Diagnostics.
 
 محدودیت:
-- S7-PLCSIM معمولی برای اعتبارسنجی منطق PLC و تغییر/مشاهدهٔ تگ‌ها و I/O مجازی مناسب است؛ به‌تنهایی یک کارخانه یا ترانسمیتر واقعی را مدل نمی‌کند.
-- Siemens در مستندات جدید، شبیه‌سازی دقیق‌تر رفتار سیستم/پریفرال و فرایند را به ترکیب S7-PLCSIM Advanced و SIMIT نسبت می‌دهد؛ این سطح به نرم‌افزار و مجوز جداگانه نیاز دارد و برای برنامهٔ فعلی الزام نیست. [مقایسهٔ رویکردهای رسمی شبیه‌سازی](https://docs.tia.siemens.cloud/r/en-us/v2.2/automation-framework/automation-framework-v2.2/16.-simulation/16.1.-overview).
-- نسخهٔ نرم‌افزار باید با نسخهٔ دورهٔ ماهر و CPU انتخابی سازگار باشد. جدیدترین نسخه را صرفاً به دلیل جدیدتر بودن نصب نکن.
-- نکتهٔ نسخه‌ای مهم: در مستندات جاری Siemens برای STEP 7 Basic V21.1، شبیه‌ساز دیگر داخل بستهٔ STEP 7 نیست و S7-PLCSIM Advanced به‌صورت دانلود جداگانه ارائه می‌شود. در نسخه‌های قدیمی‌تر بسته‌بندی متفاوت بوده است. بنابراین تا زمانی که نسخهٔ دقیق TIA Portal دورهٔ ماهر و مدل CPU مشخص نشده، هیچ نسخه‌ای را نصب یا خریداری نکن. [توضیح رسمی Siemens دربارهٔ STEP 7 Basic V21.1](https://sieportal.siemens.com/en-eg/products-services/10314828).
+- PLCSIM به‌تنهایی کارخانه، ترانسمیتر و دینامیک واقعی فرایند را مدل نمی‌کند. کیفیت تست به مدل فرایندی که تعریف می‌کنی بستگی دارد.
+- برای شبیه‌سازی پیچیده‌تر رفتار سیستم/فرایند، Siemens راهکارهای PLCSIM Advanced و SIMIT را معرفی می‌کند؛ برای هدف فعلی لازم نیست.
 
-### B. Factory I/O — کارخانهٔ سه‌بعدی
-
-- [وب‌سایت رسمی](https://factoryio.com/)
-- [امکانات و I/O آنالوگ/دیجیتال](https://factoryio.com/features)
-- [راهنمای اتصال PLC شبیه‌سازی‌شده](https://support.factoryio.com/article/28-do-i-need-to-have-a-plc-to-use-factory-i-o)
-- [آزمایش ۳۰ روزه](https://factoryio.com/start-trial)
+### C. Factory I/O
+- وب‌سایت: https://factoryio.com/
+- Siemens Edition: https://factoryio.com/siemens-edition
+- Driver راه‌اندازی با S7-PLCSIM: https://docs.factoryio.com/manual/drivers/s7-plcsim/
 
 کاربرد:
-- ساخت/اجرای سناریوهای صنعتی سه‌بعدی.
-- مشاهدهٔ واکنش سنسورها و عملگرها.
-- ورودی و خروجی دیجیتال و آنالوگ در سطح داده.
-- اتصال به S7-PLCSIM/PLCSIM Advanced، PLC واقعی، OPC UA یا Modbus TCP بر اساس Edition/Driver.
-- تزریق برخی خرابی‌های سنسور و عملگر برای تمرین عیب‌یابی.
+- کارخانهٔ سه‌بعدی آموزشی، سنسورها، عملگرها و صحنه‌های صنعتی.
+- ورودی/خروجی دیجیتال و آنالوگ در سطح داده.
+- اتصال به PLC زیمنس و S7-PLCSIM بر اساس Edition و Driver.
 
-پیشنهاد استفاده:
-- دورهٔ آزمایشی ۳۰ روزه را زود فعال نکن. آن را برای هفته‌های ۱۴ و ۱۵ نگه دار، زمانی که برنامهٔ PLC آمادهٔ اتصال است.
-- ابتدا سناریوی آمادهٔ Filling Tank را بررسی کن و سپس یک سناریوی مخزن ساده بساز.
-- بعد از اتصال، حالت‌های Low Level، High Level، توقف پمپ، خرابی سنسور و خطای عملگر را تست کن.
+نکات:
+- راهنمای فعلی Driver، Siemens Edition یا Ultimate Edition و نسخه‌های پشتیبانی‌شدهٔ PLCSIM را شرط می‌داند.
+- برای PLCSIM V13 تا V21 ممکن است Template Project مخصوص Factory I/O لازم باشد؛ دقیقاً راهنمای همان Driver را دنبال کن.
+- آزمایش ۳۰ روزه را تا زمان آماده‌بودن PLC فعال نکن.
+- Factory I/O جایگزین جریان واقعی 4–20mA یا کالیبراتور فیزیکی نیست؛ مقدار آنالوگ معمولاً به‌شکل دادهٔ ورودی/خروجی شبیه‌سازی می‌شود.
+- پیش از خرید، Edition و هزینهٔ جاری را بررسی کن؛ قیمت و شرایط مجوز ثابت فرض نشود.
 
-هزینه/محدودیت:
-- نسخهٔ کامل آزمایشی ۳۰ روزه دارد؛ پس از پایان آزمایش رایگان دائمی نیست و Editionها/Driverها متفاوت‌اند. قیمت رسمی و Edition موردنیاز را در روز استفاده دوباره بررسی کن.
-- Factory I/O مدل سه‌بعدی ماشین/فرایند آموزشی است، نه شبیه‌ساز دقیق کارخانهٔ الیاف یا یک DCS.
-- مقدار آنالوگ در نرم‌افزار، دادهٔ مهندسی/PLC است؛ لزوماً جریان الکتریکی واقعی 4–20mA را در سیم فیزیکی تولید نمی‌کند.
-
-### C. WinCC Runtime Simulation — شبیه‌سازی HMI
-
-- [مستندات رسمی WinCC Unified Simulation](https://docs.tia.siemens.cloud/r/en-us/v21/simulate-runtime-rt-unified/simulating-unified-pc-rt-unified/basics-of-simulation-rt-unified)
-- [راهنمای اجرای پروژهٔ WinCC Runtime](https://docs.tia.siemens.cloud/r/en-us/v21/simulate-runtime-rt-unified/simulating-unified-pc-rt-unified/simulating-a-project-rt-unified)
+### D. WinCC Runtime Simulation
+- مستندات رسمی V21: https://docs.tia.siemens.cloud/r/en-us/v21/simulate-runtime-rt-unified/simulating-unified-pc-rt-unified/basics-of-simulation-rt-unified
+- شبیه‌سازی پروژه: https://docs.tia.siemens.cloud/r/en-us/v21/simulate-runtime-rt-unified/simulating-unified-pc-rt-unified/simulating-a-project-rt-unified
 
 کاربرد:
-- تست Layout و Navigation صفحه‌ها.
-- نمایش Tagها، وضعیت تجهیزات، آلارم‌ها و Trend.
-- تست HMI با PLC شبیه‌سازی‌شده در پروژهٔ یکپارچه.
+- تست Navigation و Layout.
+- نمایش Tag و وضعیت تجهیز.
+- تست صفحات، آلارم‌های داخلی و عملکرد Runtime.
+- در صورت تنظیم درست، اتصال پروژهٔ HMI به PLC شبیه‌سازی‌شده.
 
 محدودیت:
-- قابلیت‌های قابل شبیه‌سازی به نوع WinCC و Runtime نصب‌شده وابسته‌اند.
-- شبیه‌سازی HMI بدون PLC واقعی یا PLCSIM ممکن است فقط تگ‌های داخلی و برخی آلارم‌ها را پوشش دهد؛ برای تست end-to-end، مسیر PLC و HMI باید درست پیکربندی شود.
+- قابلیت دقیق Simulation به نوع WinCC و Runtime بستگی دارد.
+- طبق مستندات V21، برای شبیه‌سازی یکپارچه باید PLC و HMI Compile شده باشند و Runtime مورد نیاز نصب باشد؛ ترتیب راه‌اندازی ذکرشده در مستندات را رعایت کن.
+- بعضی توابع فقط با PLC/PLCSIM قابل تست‌اند و برخی امکانات مستقل HMI محدودترند.
 
-## ۲. ابزارهای رایگان یا کم‌هزینهٔ مکمل
+## ۲. ابزارهای مکمل
 
-### D. CODESYS Development System — تمرین IEC 61131-3 بدون PLC
+### E. Scilab / Xcos
+- https://www.scilab.org/
+- https://www.scilab.org/software/xcos
 
-- [دانلود رسمی CODESYS Development System](https://store.codesys.com/en/codesys.html)
-- [راهنمای Simulation Mode](https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_testing_in_simulation_mode.html)
+برای مدل سادهٔ مخزن، رفتار دینامیکی، ثابت زمانی، اغتشاش و PID. رایگان و مستقل از PLC.
 
-مزایا:
-- محیط توسعهٔ CODESYS رایگان است.
-- می‌توان برنامه را روی simulated device اجرا و debug کرد.
-- برای تمرین Ladder، Function Block و Structured Text بدون سخت‌افزار مفید است.
+### F. QElectroTech
+- https://qelectrotech.org/
 
-محدودیت کلیدی:
-- طبق مستندات CODESYS، Simulation Mode داخلی، I/O و field deviceها را شبیه‌سازی نمی‌کند و fieldbus/I/O را از simulation جدا می‌کند.
-- بنابراین جایگزین Factory I/O یا شبیه‌ساز فرایند نیست و جایگزین PLC زیمنس هم نیست.
-- از آن به‌عنوان محیط مکمل IEC 61131-3 استفاده کن، نه مسیر اصلی یادگیری S7-1200.
+برای رسم مدار، بلوک‌دیاگرام و مستندات؛ شبیه‌ساز نیست.
 
-### E. Scilab + Xcos — مدل‌سازی فرایند و PID
+### G. CODESYS
+- https://store.codesys.com/en/codesys.html
+- https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_testing_in_simulation_mode.html
 
-- [Scilab](https://www.scilab.org/)
-- [Xcos](https://www.scilab.org/software/xcos)
+محیط مکمل برای تمرین IEC 61131-3؛ مسیر اصلی کاربر همچنان Siemens/TIA Portal است.
 
-مزایا:
-- Xcos رایگان و همراه Scilab است.
-- برای مدل‌سازی سیستم‌های پیوسته/گسسته، سیستم‌های دینامیکی، هیدرولیک و کنترل مناسب است.
-- می‌توان مدل سطح مخزن، ثابت زمانی، تأخیر، اغتشاش و کنترل‌کنندهٔ PID را ساخت و پاسخ را رسم کرد.
+### H. ابزارهای نرم‌افزاری ارتباطات
+- Modbus TCP: یک شبیه‌ساز Client/Server و در ادامه کتابخانهٔ مناسب C# یا Python.
+- OPC UA: سرور/کلاینت آزمایشی و کتابخانهٔ استاندارد؛ هدف، Browse/Read/Write/Subscription و مدیریت اتصال است.
+- Wireshark: برای مشاهده و تحلیل بسته‌های Modbus TCP و ترافیک شبکه در محیط آزمایشگاهی.
 
-محدودیت:
-- Xcos خودش PLC زیمنس یا کارخانهٔ سه‌بعدی را شبیه‌سازی نمی‌کند.
-- اتصال مستقیم به PLC مجازی به رابط/پل ارتباطی اضافی نیاز دارد؛ برای شروع، مدل فرایند و PID را مستقل تمرین کن.
+انتخاب محصول/نسخهٔ دقیق برای Modbus و OPC UA هنگام رسیدن به هفتهٔ ۱۶ انجام می‌شود تا ابزار زودتر از نیاز نصب نشود.
 
-### F. QElectroTech — نقشه‌کشی، نه شبیه‌سازی
+## ۳. معماری آزمایشگاه نهایی
 
-- [وب‌سایت رسمی](https://qelectrotech.org/test/lang-en/about.php)
+1. Plant: صحنهٔ مخزن در Factory I/O یا مدل ساده در Xcos.
+2. Measurement: مقدار سطح/فشار به‌صورت Process Variable.
+3. Transmitter Model: نگاشت PV به مقدار 4–20mA در سطح داده.
+4. PLC: S7-1200 مجازی؛ Scaling، Alarm، Interlock و Control Logic.
+5. HMI: WinCC برای Overview، PV, SP، Pump/Valve status، Alarm و Trend.
+6. Software Client: در مرحلهٔ اختیاری، خواندن تگ‌ها با Modbus TCP یا OPC UA و ذخیرهٔ داده.
+7. Test: تزریق خطا و ثبت نتیجه.
 
-کاربرد:
-- ترسیم شماتیک برق، مدار فرمان، پنوماتیک/هیدرولیک و برخی مدارک حوزهٔ فرایند.
-- آماده‌کردن نقشهٔ آموزشی Loop و سیم‌بندی.
+## ۴. سناریوهای تست اجباری
 
-محدودیت:
-- QElectroTech قابلیت شبیه‌سازی یا محاسبهٔ مدار را ارائه نمی‌کند. آن را برای مستندسازی استفاده کن، نه اجرای منطق یا مدل فرایند.
+- سطح پایین و بالا.
+- قطع یا نامعتبر شدن سیگنال.
+- ثابت‌ماندن PV.
+- فرمان پمپ بدون تأیید وضعیت.
+- فعال‌شدن Interlock.
+- Manual/Auto.
+- تغییر Setpoint.
+- قطع ارتباط Client/HMI در حدی که شبیه‌ساز اجازه می‌دهد.
+- ثبت Trend و رویدادهای Alarm.
 
-### G. OpenModelica — گزینهٔ پیشرفته‌تر برای مدل فرایند
+## ۵. مرز شبیه‌سازی و کار واقعی
 
-- [OpenModelica](https://openmodelica.org/)
-- [ابزارهای OpenModelica](https://openmodelica.org/useresresources/tools/)
-
-کاربرد:
-- مدل‌سازی معادلاتی و فیزیکی سیستم‌ها.
-- شبیه‌سازی دینامیک و co-simulation مبتنی بر FMI/SSP.
-- گزینهٔ توسعه‌ای برای زمانی که Xcos یا مدل سادهٔ مخزن کافی نباشد.
-
-تصمیم:
-- در پنج ماه اول اجباری نیست. Xcos را اول یاد بگیر؛ به OpenModelica فقط در صورت نیاز واقعی برو.
-
-### H. Ignition Maker Edition — SCADA مکمل، اختیاری
-
-- [مستندات رسمی Maker Edition](https://docs.inductiveautomation.com/docs/8.3/other-editions/ignition-maker-edition)
-
-کاربرد:
-- تمرین طراحی صفحات مانیتورینگ، Data Tagها و ساختار SCADA در محیط آموزشی شخصی.
-
-محدودیت:
-- رایگان است اما طبق مستندات رسمی، فقط برای استفادهٔ شخصی و آموزشی غیرتجاری مجاز است.
-- برای رزومه، ابتدا WinCC را یاد بگیر؛ Ignition در این افق زمانی اختیاری است و جای پروژهٔ WinCC را نمی‌گیرد.
-
-### I. FluidSIM — پنوماتیک/هیدرولیک و مدار فرمان
-
-- [Festo FluidSIM](https://www.festo.com/us/en/e/technical-education/digital-learning/virtual-simulation-and-modeling/fluidsim-id_1663056)
-
-کاربرد:
-- طراحی و شبیه‌سازی مدار پنوماتیک، هیدرولیک، الکتروپنوماتیک و مدارهای الکتریکی.
-
-تصمیم:
-- برای عملگرهای پنوماتیکی و شناخت شیرها می‌تواند مفید باشد، اما نرم‌افزار اصلی ابزار دقیق/PLC نیست و در برنامهٔ پنج‌ماهه اولویت پایین دارد. وضعیت قیمت و مجوز آن باید جداگانه بررسی شود.
-
-## ۳. تمرینگاه‌های تحت وب برای شروع سریع
-
-- [ControlByte PLC Simulator](https://controlbyte.tech/plc-simulator/) — تمرین Ladder و Structured Text و سناریوهای مجازی، از جمله پروفایل آموزشی S7-1200.
-- [Studomate](https://studomate.com/en) — تمرین Ladder و GRAFCET همراه HMI و صحنهٔ سه‌بعدی.
-- [TryPLC](https://tryplc.com/plc-simulator) — تمرین آنلاین Ladder و Structured Text و تست متغیرها.
-
-این ابزارها برای تمرین سریع مفیدند؛ اما نباید آن‌ها را معادل TIA Portal یا firmware واقعی Siemens تلقی کرد. خروجی آن‌ها مدرک تسلط بر S7-1200 نیست.
-
-## ۴. معماری آزمایشگاه مجازی پیشنهادی
-
-### معماری اصلی پروژه
-
-1. **Process/Plant:** مدل مخزن در Factory I/O یا Xcos.
-2. **Measurement:** مقدار سطح/فشار به‌صورت یک PV شبیه‌سازی‌شده.
-3. **Transmitter:** نگاشت مقدار فرایند به بازهٔ 4–20mA در سطح داده.
-4. **PLC:** S7-1200 مجازی در S7-PLCSIM؛ دریافت AI، Scaling، تشخیص fault و منطق کنترل.
-5. **Actuator:** فرمان پمپ/شیر به مدل فرایند.
-6. **HMI:** WinCC برای نمایش PV، SP، خروجی، وضعیت پمپ، آلارم و Trend.
-7. **Test:** تزریق خرابی و ثبت نتیجه.
-
-### آزمایش‌های اجباری
-
-- سطح زیر حد پایین.
-- سطح بالاتر از حد بالا.
-- قطع/خرابی سیگنال اندازه‌گیری.
-- ثابت‌ماندن مقدار PV.
-- روشن‌نشدن پمپ با وجود فرمان.
-- فعال‌شدن interlock.
-- تغییر حالت Manual/Auto.
-- قطع ارتباط HMI یا خطای ارتباطی در حد امکان شبیه‌ساز.
-- تغییر Setpoint و مشاهدهٔ پاسخ فرایند.
-- افزودن اغتشاش و بررسی رفتار On/Off و PID.
-
-## ۵. چه چیزی بدون سخت‌افزار قابل اثبات نیست؟
-
-| موضوع | شبیه‌سازی چه چیزی را نشان می‌دهد؟ | چه چیزی را اثبات نمی‌کند؟ |
+| حوزه | با شبیه‌سازی قابل تمرین | بدون سخت‌افزار اثبات نمی‌شود |
 |---|---|---|
-| 4–20mA | scaling، محدوده و منطق fault | جریان واقعی حلقه، نویز، افت ولتاژ و سیم‌بندی فیزیکی |
-| کالیبراسیون | روش، محاسبه و برگهٔ ثبت | دقت واقعی تجهیز و کار با کالیبراتور |
-| HART | مفهوم و تنظیمات نرم‌افزاری در حد دسترسی | ارتباط واقعی با دستگاه فیلد |
-| Control Valve | منطق فرمان و مدل رفتار | سایزینگ/نصب/تنظیم واقعی ولو |
-| PLC | اجرای منطق و Debug مجازی | رفتار I/O واقعی، نویز و wiring faults |
-| HMI/SCADA | نمایش، Alarm و Trend مجازی | عملکرد در شبکه و Runtime تولیدی واقعی |
-| Commissioning | چک‌لیست و سناریوی تست | تجربهٔ راه‌اندازی کارخانه |
+| PLC | منطق، بلوک‌ها، Tag، Timer، Interlock، Debug | رفتار واقعی ماژول، نویز و خطای Wiring |
+| ابزار دقیق | اصول، محاسبات، Scaling، Fault Logic | جریان واقعی حلقه، کالیبراسیون و نصب |
+| HMI | Layout، Alarm، Trend، تعامل | عملکرد Runtime تولیدی و شبکهٔ سایت |
+| ارتباطات | Client/Server و دادهٔ مجازی | سازگاری/پایداری در شبکهٔ واقعی کارخانه |
+| Factory I/O | منطق فرایند و ورودی/خروجی شبیه‌سازی‌شده | عملکرد فیزیکی ماشین و فرآیند واقعی |
+| PID | پاسخ مدل و تنظیم آموزشی | کیفیت حلقهٔ واقعی با سنسور، ولو و فرایند واقعی |
 
-برای حلقهٔ جریان واقعی و کالیبراسیون عملی، در نهایت به منبع جریان/کالیبراتور، مولتی‌متر، تغذیهٔ مناسب و تجهیز واقعی نیاز است. تا آن زمان، نتیجهٔ کار باید «شبیه‌سازی آموزشی» برچسب بخورد.
+## ۶. ترتیب نصب و مصرف منابع
 
-## ۶. ترتیب نصب/فعال‌سازی
+1. نسخهٔ دورهٔ ماهر و سازگاری TIA را مشخص کن.
+2. TIA Portal را نصب و فقط پروژهٔ پایه بساز.
+3. PLCSIM سازگار را نصب و یک برنامهٔ ساده را اجرا کن.
+4. WinCC را فقط مطابق نسخه و Runtime موجود فعال کن.
+5. نزدیک هفته‌های ۱۴–۱۵، Factory I/O Trial را فعال کن.
+6. Xcos را برای PID نصب/استفاده کن.
+7. Modbus/OPC UA tools و Wireshark را در فاز ارتباطات اضافه کن.
+8. CODESYS و OpenModelica فقط در صورت نیاز؛ اجباری نیستند.
 
-1. ابتدا نسخهٔ سازگار TIA Portal و S7-PLCSIM را بر اساس دورهٔ ماهر مشخص کن.
-2. برنامه‌های سادهٔ PLC را با S7-PLCSIM تست کن.
-3. WinCC Runtime Simulation را به همان پروژه اضافه کن.
-4. پیش از شروع ماه چهارم، Factory I/O را نصب و دورهٔ ۳۰ روزه را فعال کن.
-5. Xcos را برای مدل مستقل مخزن و PID نصب کن.
-6. QElectroTech را برای نقشه‌ها و مستندات پروژه به کار بگیر.
-7. ابزارهای اختیاری CODESYS، OpenModelica، Ignition و FluidSIM فقط در صورت وجود زمان/نیاز اضافه شوند.
-
-## ۷. منابع رسمی بررسی‌شده
-
-- Siemens STEP 7 / TIA Portal: https://sieportal.siemens.com/en-gb/products-services/10314843
-- Siemens S7-PLCSIM Help: https://support.industry.siemens.com/cs/attachments/109976975/S7-PLCSIM_Help_en-US.pdf
-- Factory I/O Features: https://factoryio.com/features
-- Factory I/O Simulator FAQ: https://support.factoryio.com/article/28-do-i-need-to-have-a-plc-to-use-factory-i-o
-- CODESYS Simulation: https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_testing_in_simulation_mode.html
-- Scilab Xcos: https://www.scilab.org/software/xcos
-- QElectroTech: https://qelectrotech.org/test/lang-en/about.php
-- OpenModelica: https://openmodelica.org/
-- Ignition Maker Edition: https://docs.inductiveautomation.com/docs/8.3/other-editions/ignition-maker-edition
-
-هر لینک و وضعیت مجوز پیش از نصب/استفاده باید دوباره بررسی شود؛ نسخه و شرایط نرم‌افزار ممکن است تغییر کنند.
+**اصل:** قبل از تطبیق نسخهٔ دورهٔ ماهر، TIA/PLCSIM یا Factory I/O را خریداری نکن.
