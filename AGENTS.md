@@ -166,3 +166,22 @@ For the current large historical exam-bank research round, read and follow [docs
 - Tool installation is permitted only when needed and should be isolated to the agent workspace/virtual environment; keep credentials and caches out of Git.
 - User-facing progress must distinguish found sources, downloaded files, visually inspected questions, mapped questions, and answers matched to an official key.
 - The external prompt does not relax evidence thresholds or the completion gate. Do not start broad technique extraction before the initial bank passes its documented criteria.
+
+
+
+## زیرپروژهٔ جست‌وجوی استخدام صنعتی خوزستان
+
+این زیرپروژه مستقل از پژوهش آموزشی کنکور است، اما در همین مخزن نگهداری می‌شود. در هر نشست که کاربر جست‌وجوی استخدام/کار صنعتی را ادامه داد:
+
+1. ابتدا `career/khuzestan/SEARCH_PROTOCOL.md` را بخوان.
+2. سپس `career/khuzestan/STATUS.md` و فایل شهر جاری در `career/khuzestan/cities/` را بخوان.
+3. از کاربر نخواه هدف، مدرک، حوزه‌های شغلی یا ترتیب شهرها را دوباره توضیح دهد؛ این اطلاعات در پروتکل ثبت شده‌اند.
+4. فقط شهر جاری را بررسی کن. ترتیب آغاز: گتوند، سپس شوشتر. شهر بعدی فقط پس از تکمیل محدودهٔ فعلی و تعیین اولویت توسط کاربر.
+5. سابقهٔ صریح، سابقهٔ نامشخص و پذیرش قطعی بدون سابقه را از هم جدا نگه دار. `EXPERIENCE_NOT_STATED` معادل `NO_EXPERIENCE_REQUIRED` نیست.
+6. «کارفرمای هدف» را آگهی فعال معرفی نکن. نام، آدرس، تلفن و ایمیل ناشناخته را حدس نزن.
+7. برای هر آگهی، عنوان شغل، محل واقعی کار، رشته/مقطع، سابقه، تاریخ انتشار/بررسی/پایان مهلت و مسیر اقدام را ثبت کن.
+8. برای هر کارخانه/کارگاه، فعالیت صنعتی و ارتباط منطقی آن با برق، الکترونیک، PLC یا ابزار دقیق را ذکر کن؛ واحدهای نامرتبط یا صرفاً فروشگاهی را وارد نکن.
+9. منابع ثانویه را از منابع رسمی تفکیک و اطلاعات تماس را تا حد امکان با سایت/تماس شرکت راستی‌آزمایی کن.
+10. فایل‌های هر شهر را مستقل نگه دار، `STATUS.md` را به‌روز کن و تغییرات را در شاخهٔ مستقل با Pull Request ارائه بده؛ در main خودکار ادغام نکن.
+
+متن شروع مجدد کار در `career/khuzestan/SEARCH_PROTOCOL.md` ثبت شده است.
