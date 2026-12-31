@@ -11,7 +11,10 @@
     "County satellite sites are retained but must not be shown as city-center employers.",
     "No online vacancy is required for employer inclusion.",
     "Unknown coordinates remain null; Plus Codes are held in address/map references when available.",
-    "Secondary directory contacts require direct verification."
+    "Secondary directory contacts require direct verification.",
+    "Second-pass update: expanded from industrial-directory inventory (36 listed units), map/web-based electronics repair and supply, four digital-economy company records, and new official evidence about calibration services.",
+    "directory_inventory is a lead register, not a list of 36 verified operating factories. Each candidate status must remain distinct from employer operating status.",
+    "New or updated records have no assumed vacancies. Hiring_status remains DIRECT_CONTACT_REQUIRED unless an actual current vacancy is independently verified."
   ],
   "records": [
     {
@@ -222,6 +225,24 @@
           "supports": "فعالیت تعمیرات نیروگاه؛ تعمیر ترانس قدرت در ۱۴۰۵",
           "reliability": "MEDIUM",
           "notes": null
+        },
+        {
+          "source_id": "MSL-S44",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-اخبار-2/6464-کالیبراسیون-واحد-های-شماره-1-و-3-نیروگاه-سد-مسجدسلیمان-انجام-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "کالیبراسیون تجهیزات فشار، دما و پارامترهای الکتریکی و وجود آزمایشگاه کالیبراسیون خدمات ثابت/سیار",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S43",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-تعمیرات-نیروگاه-ها-25/4697-تجهیزات-ابزار-دقیق-واحدهای-شماره-1-4-نیروگاه-سد-مسجدسلیمان-کالیبره-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "کالیبراسیون تجهیزات ابزار دقیق واحدهای ۱ و ۴ و تعمیر تجهیزات معیوب",
+          "reliability": "HIGH",
+          "notes": null
         }
       ],
       "fit": {
@@ -248,7 +269,8 @@
       "last_checked": "2026-12-31",
       "notes": [
         "کارفرمای مستقیم اعضای کارگاه از منابع عمومی تفکیک نشده؛ بهره‌بردار و پیمانکار باید شناسایی شوند.",
-        "ورود به سایت زیرساختی نیازمند هماهنگی و مجوز است."
+        "ورود به سایت زیرساختی نیازمند هماهنگی و مجوز است.",
+        "در راند دوم، شواهد رسمی کالیبراسیون فشار/دما/الکتریکی و خدمات ثابت/سیار آزمایشگاه با الزامات ISO/IEC 17025 به پرونده اضافه شد؛ این آزمایشگاه به‌عنوان واحد خدماتی وابسته در رکورد جداگانه MSL-0025 ثبت شده است."
       ]
     },
     {
@@ -331,6 +353,24 @@
           "supports": "حضور پیمانکار در پروژهٔ تعمیرات نیروگاه مسجدسلیمان",
           "reliability": "MEDIUM",
           "notes": null
+        },
+        {
+          "source_id": "MSL-S44",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-اخبار-2/6464-کالیبراسیون-واحد-های-شماره-1-و-3-نیروگاه-سد-مسجدسلیمان-انجام-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "معرفی آزمایشگاه کالیبراسیون شرکت تعمیرات با خدمات ثابت و سیار و الزامات ISO/IEC 17025",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S43",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-تعمیرات-نیروگاه-ها-25/4697-تجهیزات-ابزار-دقیق-واحدهای-شماره-1-4-نیروگاه-سد-مسجدسلیمان-کالیبره-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "فعالیت کارگروه تخصصی کالیبراسیون شرکت تعمیرات در نیروگاه مسجدسلیمان",
+          "reliability": "HIGH",
+          "notes": null
         }
       ],
       "fit": {
@@ -353,7 +393,8 @@
       "first_seen": "2026-12-31",
       "last_checked": "2026-12-31",
       "notes": [
-        "این رکورد در شهر اهواز قرار دارد و فقط به‌عنوان پیمانکار با محل پروژه در مسجدسلیمان به پرونده متصل شده؛ در آمار شرکت‌های مستقر در مسجدسلیمان شمرده نشود."
+        "این رکورد در شهر اهواز قرار دارد و فقط به‌عنوان پیمانکار با محل پروژه در مسجدسلیمان به پرونده متصل شده؛ در آمار شرکت‌های مستقر در مسجدسلیمان شمرده نشود.",
+        "گروه کالیبراسیون و آزمایشگاه خدمات ثابت/سیار با الزامات ISO/IEC 17025 در راند دوم مستند شد؛ برای جزئیات به رکورد فرزند IR-KHZ-MSL-0025 مراجعه شود."
       ]
     },
     {
@@ -1644,10 +1685,11 @@
         "industrial_automation"
       ],
       "products_services": [
-        "آرد و محصولات آسیابانی"
+        "آرد نول",
+        "سبوس گندم (حتی به صورت پودر)"
       ],
       "technical_profile": "واحد آسیابانی؛ موتورهای آسیاب، نوار نقاله، الک، درایو و کنترل خط تولید به‌صورت بالقوه نیازهای فنی هستند.",
-      "address": "شهرک صنعتی مسجدسلیمان",
+      "address": "مسجدسلیمان، جاده مسجدسلیمان–اهواز، شهرک صنعتی مسجدسلیمان؛ دفتر مرکزی ثبت‌شده: اهواز، کیانپارس، خیابان میهن غربی، پلاک ۷۵",
       "industrial_zone": "شهرک صنعتی مسجدسلیمان",
       "district": null,
       "geo": null,
@@ -1676,6 +1718,15 @@
           "supports": "نام کارخانه، شماره و محل صنعتی در دایرکتوری",
           "reliability": "LOW",
           "notes": null
+        },
+        {
+          "source_id": "MSL-S64",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/ared-mesejed-seliman",
+          "accessed_at": "2026-12-31",
+          "supports": "محصولات، محل کارخانه، آدرس دفتر مرکزی و شماره تماس 06143265057",
+          "reliability": "MEDIUM",
+          "notes": null
         }
       ],
       "fit": {
@@ -1696,7 +1747,8 @@
       "first_seen": "2026-12-31",
       "last_checked": "2026-12-31",
       "notes": [
-        "شماره و فعال بودن کارخانه نیازمند تماس است."
+        "شماره و فعال بودن کارخانه نیازمند تماس است.",
+        "آدرس دفتر مرکزی با محل کارخانه متفاوت است؛ تماس باید برای واحد صنعتی/مدیریت کارخانه هدایت شود."
       ]
     },
     {
@@ -1714,8 +1766,10 @@
         "industrial_maintenance"
       ],
       "products_services": [
-        "محصولات بتنی",
-        "بلوک و قطعات ساختمانی"
+        "تیرچه",
+        "بلوک سقفی",
+        "تیر بتنی",
+        "بلوک دیواری سبک لیکا"
       ],
       "technical_profile": "تولید محصولات بتنی؛ میکسر، الکتروموتور، پمپ و تابلو ممکن است نیاز تعمیرات برق داشته باشند.",
       "address": "مقابل شهرک صنعتی مسجدسلیمان؛ نشانی دقیق نامشخص",
@@ -1746,6 +1800,15 @@
           "accessed_at": "2026-12-31",
           "supports": "نام/فعالیت/شماره دایرکتوری",
           "reliability": "LOW",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S65",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/taaoni-mesejedeseliman",
+          "accessed_at": "2026-12-31",
+          "supports": "نوع محصولات بتنی و نشانی مقابل شهرک صنعتی",
+          "reliability": "MEDIUM",
           "notes": null
         }
       ],
@@ -2114,6 +2177,1554 @@
       "notes": [
         "پروژهٔ برنامه‌ریزی‌شده را کارخانه فعال یا کارفرمای در حال جذب محسوب نکن."
       ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0025",
+      "parent_employer_id": "IR-KHZ-MSL-0003",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "کارگروه تخصصی کالیبراسیون شرکت نصب، تعمیر و نگهداری نیروگاه‌های برق‌آبی خوزستان",
+      "brand_name": "کارگروه تخصصی کالیبراسیون و آزمایشگاه کالیبراسیون نیروگاه‌های برق‌آبی خوزستان",
+      "aliases": [],
+      "site_type": "MOBILE_CALIBRATION_SERVICE",
+      "organization_type": "CALIBRATION_SERVICE_UNIT",
+      "categories": [
+        "calibration",
+        "instrumentation",
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "کالیبراسیون فشار",
+        "کالیبراسیون دما",
+        "کالیبراسیون پارامترهای الکتریکی",
+        "تعمیر تجهیزات اندازه‌گیری معیوب"
+      ],
+      "technical_profile": "کارگروه تخصصی کالیبراسیون وابسته به شرکت تعمیرات نیروگاه‌های برق‌آبی خوزستان؛ خدمات ثابت و سیار برای نیروگاه‌ها و تأسیسات آبی. گزارش رسمی کالیبراسیون تجهیزات فشار، دما و الکتریکی واحدهای ۱ تا ۴ نیروگاه مسجدسلیمان را ثبت می‌کند. آزمایشگاه با رعایت الزامات ISO/IEC 17025 معرفی شده است؛ این گزارش به‌تنهایی گواهی تأییدصلاحیت جاری را اثبات نمی‌کند.",
+      "address": "خدمات میدانی در سد و نیروگاه مسجدسلیمان؛ آدرس ثابت آزمایشگاه در این سایت محلی اعلام نشده است.",
+      "industrial_zone": null,
+      "district": "سایت سد و نیروگاه مسجدسلیمان",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=سد+و+نیروگاه+مسجدسلیمان"
+      ],
+      "contacts": [],
+      "website": "https://news.kwpa.ir/",
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_CONFIRMED",
+      "location_confidence": "CITY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S43",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-تعمیرات-نیروگاه-ها-25/4697-تجهیزات-ابزار-دقیق-واحدهای-شماره-1-4-نیروگاه-سد-مسجدسلیمان-کالیبره-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "کالیبراسیون فشار، دما، پارامترهای الکتریکی و همکاری گروه کالیبراسیون با بهره‌برداری نیروگاه مسجدسلیمان",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S44",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-اخبار-2/6464-کالیبراسیون-واحد-های-شماره-1-و-3-نیروگاه-سد-مسجدسلیمان-انجام-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "راه‌اندازی آزمایشگاه کالیبراسیون با رعایت الزامات ISO/IEC 17025 و ارائه خدمات ثابت و سیار",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S45",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-تعمیرات-نیروگاه-ها-25/4232-کالیبراسیون-تجهیزات-ابزار-دقیق-واحد-شماره-2-سد-نیروگاه-مسجدسلیمان-انجام-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "تعمیر و کالیبراسیون تجهیزات فشار، دما و الکتریکی واحد ۲ و کمپرسورهای نیروگاه",
+          "reliability": "HIGH",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 5,
+        "fit_categories": [
+          "calibration",
+          "instrumentation",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "مستقیماً با ابزار اندازه‌گیری، سنسور، فشار/دما، الکتریکال و تعمیر تجهیزات اندازه‌گیری مرتبط است؛ بهترین مسیر مکمل مهارت الکترونیک و اندازه‌گیری.",
+        "entry_roles": [
+          "دستیار کالیبراسیون",
+          "تکنسین ابزار دقیق",
+          "تکنسین تست و اندازه‌گیری",
+          "دستیار تعمیرات تجهیزات اندازه‌گیری"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "کارفرمای مادر/دفتر مرکزی در اهواز است؛ این رکورد برای تیم خدمات میدانی و پروژه‌های مسجدسلیمان است و دفتر مستقل محلی اثبات نشده.",
+        "استاندارد ISO/IEC 17025 به‌عنوان رعایت الزامات گزارش شده؛ اعتبار/دامنه تأییدصلاحیت جاری باید جداگانه استعلام شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0026",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "MIS Electronic / عبدالرضا رضایی",
+      "brand_name": "ام.آی.اس الکترونیک (MIS Electronic)",
+      "aliases": [],
+      "site_type": "REPAIR_WORKSHOP",
+      "organization_type": "ELECTRONICS_REPAIR_TRAINING",
+      "categories": [
+        "pcb_repair",
+        "digital_electronics",
+        "software_it"
+      ],
+      "products_services": [
+        "آموزش الکترونیک کاربردی",
+        "تعمیر و عیب‌یابی بردهای الکترونیکی",
+        "تست قطعات",
+        "تعمیر سخت‌افزار لپ‌تاپ و مادربرد"
+      ],
+      "technical_profile": "کارگاه/مرکز خدمات آموزشی و تعمیراتی الکترونیک؛ وب‌سایت محلی محتوای تازه‌نشرشده دربارهٔ تعمیر و عیب‌یابی مادربرد و سخت‌افزار رایانه دارد. دامنهٔ تعمیر برد صنعتی/PLC در منابع موجود تأیید نشده است.",
+      "address": "خوزستان، مسجدسلیمان، چهاربیشه، پشت استادیوم ورزشی، جنب باغ شمسایی، مجتمع یگانه، طبقه دوم",
+      "industrial_zone": null,
+      "district": "چهاربیشه",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=MIS+Electronic+چهاربیشه+مسجدسلیمان"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "09168218246",
+          "label": "تلفن همراه درج‌شده در وب‌سایت",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        },
+        {
+          "type": "email",
+          "value": "info@miselectronic.ir",
+          "label": "ایمیل رسمی وب‌سایت",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        }
+      ],
+      "website": "https://www.miselectronic.ir/",
+      "email": "info@miselectronic.ir",
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_OFFICIAL",
+      "contact_confidence": "CONTACT_OFFICIAL",
+      "evidence": [
+        {
+          "source_id": "MSL-S46",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://www.miselectronic.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "آدرس، تلفن، ایمیل و خدمات آموزش/تعمیر/عیب‌یابی الکترونیک؛ محتوای قابل مشاهده شامل مطالب فنی تا دسامبر ۲۰۲۵ است",
+          "reliability": "HIGH",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 4,
+        "fit_categories": [
+          "pcb_repair",
+          "digital_electronics"
+        ],
+        "fit_rationale": "مستقیم‌ترین کارگاه تعمیر الکترونیک محلی در شهر؛ تمرکز عمومی قابل مشاهده بر مادربرد و لپ‌تاپ است، نه برد صنعتی.",
+        "entry_roles": [
+          "دستیار تعمیر برد",
+          "تکنسین تست و عیب‌یابی",
+          "همکار فنی آموزش/تعمیر"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "پیش از مراجعه، بپرس آیا تعمیر بردهای صنعتی، منابع تغذیه، کنترلرها یا فقط مادربرد و لوازم IT انجام می‌شود.",
+        "وب‌سایت فعال/دارای محتوای ۲۰۲۵ است؛ فعالیت و پذیرش همکار در تماس مستقیم تأیید شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0027",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "چمروش دیجیتال",
+      "brand_name": "چمروش دیجیتال",
+      "aliases": [],
+      "site_type": "SPECIALIST_ELECTRONICS_SUPPLIER",
+      "organization_type": "ELECTRONICS_AND_SOLAR_SUPPLIER",
+      "categories": [
+        "electronics_supply",
+        "power_electronics",
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "دستگاه کارت‌خوان",
+        "تجهیزات برق خورشیدی",
+        "قطعات الکترونیک",
+        "مشاوره فنی به تعمیرکاران و نصاب‌ها"
+      ],
+      "technical_profile": "تأمین‌کننده تخصصی دستگاه‌های کارت‌خوان، تجهیزات خورشیدی و قطعات الکترونیکی؛ وب‌سایت از قیمت/پشتیبانی همکار برای تعمیرکاران و نصاب‌ها یاد می‌کند. این مرکز فروش/تأمین است، نه سازنده یا آزمایشگاه تعمیر برد تأییدشده.",
+      "address": "مسجدسلیمان، خیابان آزادی، فرعی سه‌راه پشت برج، نبش کوچه پزشکان ۲، فروشگاه چمروش دیجیتال",
+      "industrial_zone": null,
+      "district": "خیابان آزادی",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143221381",
+          "label": "تلفن ثابت شعبه مسجدسلیمان",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        },
+        {
+          "type": "phone",
+          "value": "09165067154",
+          "label": "تلفن همراه وب‌سایت",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        },
+        {
+          "type": "phone",
+          "value": "02191690852",
+          "label": "تلفن دیگر در وب‌سایت",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "email",
+          "value": "chamroshdigital@gmail.com",
+          "label": "ایمیل وب‌سایت",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        }
+      ],
+      "website": "https://www.chamroshdigital.com/",
+      "email": "chamroshdigital@gmail.com",
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_OFFICIAL",
+      "contact_confidence": "CONTACT_OFFICIAL",
+      "evidence": [
+        {
+          "source_id": "MSL-S47",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://www.chamroshdigital.com/",
+          "accessed_at": "2026-12-31",
+          "supports": "آدرس شعبه مسجدسلیمان، تلفن‌ها، ایمیل و دسته محصولات قطعات الکترونیک/خورشیدی/کارت‌خوان",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S48",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/websites/chamroshdigital.ir",
+          "accessed_at": "2026-12-31",
+          "supports": "اطلاعات دامنه ملی و ثبت اینماد/مجوز فروش رایانه و تجهیزات دیجیتال؛ آخرین به‌روزرسانی ثبت‌شده ۱۴۰۵/۰۳/۳۱",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "electronics_supply",
+          "power_electronics"
+        ],
+        "fit_rationale": "ارتباط مستقیم با قطعات الکترونیک، تجهیزات خورشیدی و مشتریان تعمیرکار/نصاب؛ می‌تواند مسیر شبکه‌سازی و همکاری فروش/پشتیبانی باشد.",
+        "entry_roles": [
+          "کارشناس فنی فروش",
+          "پشتیبان فنی قطعات/تجهیزات",
+          "تکنسین نصب و خدمات تجهیزات خورشیدی"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "وب‌سایت درباره همکاری با تعمیرکاران/نصاب‌ها صحبت می‌کند؛ آگهی استخدام یا تولید سخت‌افزار اختصاصی برای این مجموعه تأیید نشده است."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0028",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت خدمات فنی فانوس سبز جنوب",
+      "brand_name": "خدمات فنی فانوس سبز جنوب",
+      "aliases": [],
+      "site_type": "OFFICE",
+      "organization_type": "IT_SERVICES_COMPANY",
+      "categories": [
+        "software_it"
+      ],
+      "products_services": [
+        "خدمات فناوری اطلاعات؛ شرح دقیق خدمات در پروفایل ثبتی عمومی محدود است"
+      ],
+      "technical_profile": "شرکت ثبت‌شده در گروه سایر خدمات فناوری اطلاعات؛ فعالیت اجرایی دقیق و پروژه‌های فعلی نیازمند استعلام است.",
+      "address": "مسجدسلیمان، خیابان آزادی، ساختمان اداره پست مرکزی",
+      "industrial_zone": null,
+      "district": "خیابان آزادی",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143225375",
+          "label": "شماره دایرکتوری ثبتی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S49",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/co/fani-fanus-sabz-jonub",
+          "accessed_at": "2026-12-31",
+          "supports": "نام، تاریخ ثبت ۱۳۸۱/۰۸/۲۱، حوزه IT، آدرس و تلفن",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "software_it"
+        ],
+        "fit_rationale": "هدف مکمل برای مهارت نرم‌افزار/وب؛ نوع پروژه و امکان جذب فنی باید مستقیم روشن شود.",
+        "entry_roles": [
+          "توسعه/پشتیبانی نرم‌افزار",
+          "پشتیبانی IT",
+          "کارشناس شبکه/سیستم در صورت وجود پروژه"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "تاریخ تأسیس ثبت‌شده به‌تنهایی فعالیت جاری را ثابت نمی‌کند؛ شماره و آدرس با تماس تأیید شوند."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0029",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت پرند وب پارسوماش",
+      "brand_name": "پرند وب پارسوماش",
+      "aliases": [],
+      "site_type": "OFFICE",
+      "organization_type": "IT_SERVICES_COMPANY",
+      "categories": [
+        "software_it"
+      ],
+      "products_services": [
+        "سایر خدمات فناوری اطلاعات"
+      ],
+      "technical_profile": "شرکت اقتصاد دیجیتال ثبت‌شده؛ شرح دقیق خدمات و نمونه‌کارهای جاری در صفحه عمومی مشخص نشده است.",
+      "address": "مسجدسلیمان، دره اشکفت، صددستگاه شهرداری",
+      "industrial_zone": null,
+      "district": "دره اشکفت",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143262634",
+          "label": "شماره دایرکتوری ثبتی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S50",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/co/parand-web-parsumash",
+          "accessed_at": "2026-12-31",
+          "supports": "نام، مدیرعامل، تاریخ تأسیس ۱۳۹۳/۰۷/۱۲، دسته خدمات IT، آدرس، تلفن",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "software_it"
+        ],
+        "fit_rationale": "مسیر مکمل برای توسعه وب/IT؛ دامنه واقعی پروژه‌ها باید در تماس روشن شود.",
+        "entry_roles": [
+          "توسعه‌دهنده وب",
+          "پشتیبانی نرم‌افزار",
+          "کارشناس IT"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "وجود ثبت شرکت و شماره دایرکتوری به معنی فعالیت جاری یا vacancy نیست."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0030",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت دهکده امنیت آوران پارسوماش",
+      "brand_name": "دهکده امنیت آوران پارسوماش",
+      "aliases": [],
+      "site_type": "OFFICE",
+      "organization_type": "NETWORK_AND_SECURITY_INTEGRATOR",
+      "categories": [
+        "software_it",
+        "industrial_automation",
+        "electronics_supply"
+      ],
+      "products_services": [
+        "تجهیزات حفاظتی و امنیتی",
+        "تجهیزات اداری و آموزشی",
+        "طراحی و مشاوره شبکه"
+      ],
+      "technical_profile": "شرکت خدمات/تأمین تجهیزات امنیتی و شبکه؛ حوزه ثبت‌شده شامل مشاوره شبکه و تجهیزات حفاظتی است. نصب CCTV/شبکه باید هنگام تماس تأیید شود.",
+      "address": "مسجدسلیمان، اسکاچ، کوچه قمر خورشیدی، پلاک ۱۲، طبقه همکف",
+      "industrial_zone": null,
+      "district": "اسکاچ",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "09160608156",
+          "label": "شماره ثبت‌شده",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": "https://choole.ir/",
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S51",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/co/dehkadeh-amniyat-avaran-parsumash",
+          "accessed_at": "2026-12-31",
+          "supports": "آدرس، تلفن، وب‌سایت و حوزه تجهیزات امنیتی/مشاوره شبکه",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "software_it",
+          "electronics_supply"
+        ],
+        "fit_rationale": "تناسب با شبکه، تجهیزات حفاظتی و سامانه‌های امنیتی؛ برای مسیر الکترونیک سخت‌افزاری مستقیم نیست.",
+        "entry_roles": [
+          "کارشناس نصب و پشتیبانی تجهیزات",
+          "تکنسین شبکه/CCTV",
+          "پشتیبان سیستم‌های امنیتی"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "پیش از مراجعه، هویت وب‌سایت choole.ir و دامنه فعالیت واقعی شرکت را تأیید کن."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0031",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت سفیر کارن یکتا آرامیس",
+      "brand_name": "سفیر کارن یکتا آرامیس",
+      "aliases": [],
+      "site_type": "OFFICE_OR_WORKSHOP_UNVERIFIED",
+      "organization_type": "DIGITAL_DEVICE_PERIPHERALS",
+      "categories": [
+        "digital_electronics",
+        "electronics_supply",
+        "software_it"
+      ],
+      "products_services": [
+        "تولید و ارائه دستگاه‌های جانبی (عنوان ثبتی؛ نوع دستگاه مشخص نشده)"
+      ],
+      "technical_profile": "شرکت اقتصاد دیجیتال ثبت‌شده با حوزه تخصصی «تولید و ارائه دستگاه‌های جانبی»؛ مشخص نیست منظور لوازم جانبی رایانه، تجهیزات الکترونیکی یا دسته دیگری است.",
+      "address": "مسجدسلیمان، محله دره اشکفت، خیابان اصلی دره اشکفت، خیابان فرعی، پلاک ۰، طبقه همکف",
+      "industrial_zone": null,
+      "district": "دره اشکفت",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143268312",
+          "label": "شماره ثبت‌شده",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S52",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/co/safir-karn-yekta-aramis",
+          "accessed_at": "2026-12-31",
+          "supports": "نام مدیرعامل، شناسه ملی، آدرس، تلفن و عنوان ثبت‌شده تولید دستگاه‌های جانبی",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "digital_electronics",
+          "electronics_supply"
+        ],
+        "fit_rationale": "اگر تولید دستگاه جانبی واقعاً الکترونیکی باشد، ممکن است به مونتاژ، تست، پروگرام و پشتیبانی سخت‌افزار مرتبط باشد؛ نوع محصول هنوز نامشخص است.",
+        "entry_roles": [
+          "تکنسین مونتاژ/تست در صورت تولید الکترونیک",
+          "پشتیبانی فنی محصول"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "پیش از هر رتبه‌بندی نهایی باید نوع دقیق محصول و محل کارگاه را از شرکت پرسید."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0032",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تولیدی صنعتی وحدت مسجدسلیمان",
+      "brand_name": "صنعتی وحدت مسجدسلیمان",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "CONCRETE_AND_ASPHALT_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "بلوک دیواری",
+        "جدول سیمانی",
+        "شستشو و دانه‌بندی شن و ماسه",
+        "آسفالت"
+      ],
+      "technical_profile": "واحد تولیدی بتن/مصالح و آسفالت؛ تجهیزات محتمل شامل میکسر، نوار نقاله، سنگ‌شکن/سرند، باسکول، پمپ، موتور و تابلو برق است. این نیاز فنی، تحلیل نوع فرایند است.",
+      "address": "جاده سد، ۷ کیلومتر بعد از سد مسجدسلیمان به‌طرف سد شهید عباسپور",
+      "industrial_zone": null,
+      "district": "جاده سد / مسیر سد شهید عباسپور",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06813330277",
+          "label": "شماره دایرکتوری تولیدی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S53",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/senati-vehedet-mesejedeseliman",
+          "accessed_at": "2026-12-31",
+          "supports": "محصولات، آدرس، دفتر و شماره تماس",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "فرایند مصالح/آسفالت می‌تواند نیاز تعمیرات برق، موتور، تابلو و کنترل داشته باشد؛ با R&D الکترونیک فاصله دارد.",
+        "entry_roles": [
+          "تکنسین برق خط تولید",
+          "دستیار تعمیر و نگهداری"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "آدرس خارج از بافت اصلی شهر و در محور جاده سد است؛ وضعیت تولید و شماره باید تأیید شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0033",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تعاونی بیژن گستر جنوب",
+      "brand_name": "تعاونی بیژن گستر جنوب",
+      "aliases": [],
+      "site_type": "OFFICE_OR_PRODUCTION_SITE_UNVERIFIED",
+      "organization_type": "CONCRETE_PRODUCTS",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "بتن سیال معمولی"
+      ],
+      "technical_profile": "واحد ثبت‌شده در ساخت کالاهای بتونی؛ آدرس ثبت‌شده در پاساژ امام حسین، بنابراین باید روشن شود محل تولید کجاست و آیا نشانی، دفتر فروش/اداری است یا محل تولید.",
+      "address": "مسجدسلیمان، پاساژ امام حسین",
+      "industrial_zone": null,
+      "district": "پاساژ امام حسین",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143266335",
+          "label": "شماره دایرکتوری تولیدی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S54",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/taaoni-bizhen-geseter-jenob",
+          "accessed_at": "2026-12-31",
+          "supports": "نام، محصول بتن سیال، آدرس پاساژ امام حسین و تلفن",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "ارتباط احتمالی محدود به تعمیر تجهیزات تولید بتن؛ محل تولید مستقل هنوز معلوم نیست.",
+        "entry_roles": [
+          "استعلام تکنسین برق/نگهداری در صورت وجود کارگاه"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "به دلیل آدرس پاساژ، پیش از ثبت به‌عنوان کارخانه فعال باید محل تولید واقعی تأیید شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0034",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "یگانه پلاست مسجدسلیمان",
+      "brand_name": "یگانه پلاست مسجدسلیمان",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "PLASTICS_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "درب و پنجره UPVC"
+      ],
+      "technical_profile": "واحد تولید محصولات UPVC؛ فرایند ساخت/برش/مونتاژ می‌تواند ماشین‌آلات برقی، موتور، کمپرسور و ابزارهای کنترلی داشته باشد. تولیدکننده بودن بر اساس رکورد دایرکتوری است و باید تأیید شود.",
+      "address": "مسجدسلیمان، مجتمع صنعتی نزاجا؛ دفتر مرکزی ثبت‌شده: خیابان آزادی، طبقه فوقانی پوشاک قصر رویا",
+      "industrial_zone": null,
+      "district": "مجتمع صنعتی نزاجا",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0612222626",
+          "label": "شماره دایرکتوری تولیدی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S55",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/yegane-pelaset-mesejedeseliman",
+          "accessed_at": "2026-12-31",
+          "supports": "محصول، آدرس کارخانه و دفتر، تلفن",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "تناسب محدود به برق و نگهداری تجهیزات کارگاه تولید UPVC است.",
+        "entry_roles": [
+          "دستیار تعمیرات ماشین‌آلات",
+          "تکنسین برق کارگاه"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "کارخانه و دفتر مرکزی دو نشانی جدا دارند؛ پیش از مراجعه محل تولید را تأیید کن."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0035",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تولیدات صنایع بهداشتی گلدشت سلولز",
+      "brand_name": "تولیدات صنایع بهداشتی گلدشت سلولز",
+      "aliases": [],
+      "site_type": "FACTORY_UNVERIFIED",
+      "organization_type": "PAPER_GOODS_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "دستمال کاغذی جیبی",
+        "دستمال حوله‌ای",
+        "دستمال کاغذی جعبه‌ای",
+        "دستمال توالت"
+      ],
+      "technical_profile": "واحد ثبت‌شده در ساخت محصولات کاغذی و بهداشتی؛ خطوط تولید/تبدیل دستمال می‌توانند ماشین‌آلات رول، برش، بسته‌بندی، موتور و کنترل داشته باشند. وضعیت واقعی راه‌اندازی/تولید در منبع ثانویه تأیید نشده.",
+      "address": "شهرک صنعتی مسجدسلیمان؛ نشانی دقیق ناقص در دایرکتوری",
+      "industrial_zone": null,
+      "district": "شهرک صنعتی",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S56",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/tolidat-senaya-behedasheti-geledeshet-selolez",
+          "accessed_at": "2026-12-31",
+          "supports": "محصولات و نشانی شهرک صنعتی مسجدسلیمان",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "در صورت وجود خط تولید فعال، تعمیرات ماشین‌آلات، موتور/درایو، سنسور و اتوماسیون بسته‌بندی مرتبط است.",
+        "entry_roles": [
+          "تکنسین برق خط تولید",
+          "دستیار نگهداری و تعمیرات"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره تماس و پلاک/فاز موجود نیست؛ این رکورد در صف تکمیل می‌ماند."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0036",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "خاطره کارون خوزستان",
+      "brand_name": "خاطره کارون خوزستان",
+      "aliases": [],
+      "site_type": "FACTORY_UNVERIFIED",
+      "organization_type": "FOOD_PROCESSING_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "ماکارونی",
+        "رشته فرنگی",
+        "محصولات آردی مشابه"
+      ],
+      "technical_profile": "واحد تولید محصولات آردی/ماکارونی ثبت‌شده در شهرک صنعتی؛ خطوط میکس، اکسترودر، خشک‌کن، انتقال مواد و بسته‌بندی در چنین فرایندی می‌توانند نیاز برق و کنترل داشته باشند. نوع واقعی ماشین‌آلات نیازمند تماس است.",
+      "address": "شهرک صنعتی مسجدسلیمان؛ پلاک/فاز نامشخص",
+      "industrial_zone": null,
+      "district": "شهرک صنعتی",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S57",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/khatere-karon-khozesetan",
+          "accessed_at": "2026-12-31",
+          "supports": "نوع محصول و محل ثبت‌شده",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "صنایع غذایی با خطوط موتوری و بسته‌بندی؛ تناسب در نگهداری برق/اتوماسیون، نه طراحی برد.",
+        "entry_roles": [
+          "تکنسین برق خط",
+          "دستیار تعمیرات و نگهداری"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره تماس و وضعیت تولید جاری از منبع قابل دسترس نبود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0037",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "قند جنوب",
+      "brand_name": "قند جنوب مسجدسلیمان",
+      "aliases": [],
+      "site_type": "WORKSHOP_OR_SMALL_FACTORY_UNVERIFIED",
+      "organization_type": "FOOD_PROCESSING_WORKSHOP",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "قند حبه از شکر"
+      ],
+      "technical_profile": "واحد تولید قند حبه ثبت‌شده؛ مقیاس تولید و نوع تجهیزات نامعلوم است. امکان نیاز به دستگاه بسته‌بندی، موتور و تابلو باید هنگام تماس بررسی شود.",
+      "address": "مسجدسلیمان، چهاربیشه، روبه‌روی درمانگاه ارتش، کارگاه سنگبری زمانی",
+      "industrial_zone": null,
+      "district": "چهاربیشه",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S58",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/ghened-jenob",
+          "accessed_at": "2026-12-31",
+          "supports": "محصول و نشانی کارگاه",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "ارتباط فنی محدود به دستگاه‌های فرآوری و بسته‌بندی؛ اولویت پایین.",
+        "entry_roles": [
+          "استعلام تعمیرات برق دستگاه‌های تولید/بسته‌بندی"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره تماس و مقیاس تولید مشخص نیست."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0038",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تعاونی دیبا بافت مسجد سلیمان",
+      "brand_name": "تعاونی دیبا بافت مسجدسلیمان",
+      "aliases": [],
+      "site_type": "WORKSHOP",
+      "organization_type": "TEXTILE_AND_GARMENT_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "لباس فرم",
+        "پوشاک منسوجات بی‌بافت",
+        "مانتو و پوشاک دوخته‌شده"
+      ],
+      "technical_profile": "کارگاه تولید پوشاک/لباس فرم؛ ماشین‌های دوخت صنعتی، اتو، برش و تجهیزات کارگاهی می‌توانند نیاز برق و تعمیرات عمومی داشته باشند. ارتباط با الکترونیک تخصصی محدود است.",
+      "address": "مسجدسلیمان، ۵ بنگله، جنب سازمان آب",
+      "industrial_zone": null,
+      "district": "۵ بنگله",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06814444312",
+          "label": "شماره دایرکتوری تولیدی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S59",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/taaoni-diba-bafet-mesejed-seliman",
+          "accessed_at": "2026-12-31",
+          "supports": "محصولات، نشانی و تلفن",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "فرصت احتمالی فقط در تعمیرات برق/ماشین‌های دوخت؛ اولویت پایین.",
+        "entry_roles": [
+          "تکنسین نگهداری کارگاه"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "آدرس و شماره از دایرکتوری؛ فعالیت جاری باید تأیید شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0039",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تعاونی فرهاد دوخت جنوب",
+      "brand_name": "تعاونی فرهاد دوخت جنوب",
+      "aliases": [],
+      "site_type": "WORKSHOP_UNVERIFIED",
+      "organization_type": "TEXTILE_AND_GARMENT_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "لباس کار",
+        "لباس بیمارستانی",
+        "مانتو و شلوار",
+        "ملحفه و محصولات دوخته‌شده"
+      ],
+      "technical_profile": "کارگاه تولید پوشاک و لباس کار؛ ماشین‌های دوخت صنعتی و تجهیزات برش/اتو می‌توانند به تعمیرات برق و نگهداری نیاز داشته باشند.",
+      "address": "مسجدسلیمان، ایستگاه سر مسجد، جی تایپ ۱۳.۴",
+      "industrial_zone": null,
+      "district": "سرمسجد",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0613330928",
+          "label": "شماره در رکورد/دایرکتوری ثانویه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S60",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/taaoni-ferehad-dokhet-jenob",
+          "accessed_at": "2026-12-31",
+          "supports": "محصولات و نشانی؛ شماره در دایرکتوری ثانویه نیازمند تأیید",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "تناسب محدود به نگهداری ماشین‌آلات دوخت و برق کارگاهی.",
+        "entry_roles": [
+          "تکنسین نگهداری کارگاه"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره و فعالیت جاری پیش از مراجعه تأیید شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0040",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "واحد تولیدی سید علیداد موسوی",
+      "brand_name": "سید علیداد موسوی",
+      "aliases": [],
+      "site_type": "METAL_FABRICATION_WORKSHOP",
+      "organization_type": "METAL_PRODUCTS_WORKSHOP",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "کابینت فلزی",
+        "فایل و دراور فلزی",
+        "میز تحریر فلزی",
+        "روکش MDF"
+      ],
+      "technical_profile": "کارگاه ساخت مصنوعات فلزی و کابینت؛ ماشین‌آلات برش/خم/جوش و ابزارهای کارگاهی می‌توانند نیاز برق و نگهداری داشته باشند.",
+      "address": "مسجدسلیمان، ناحیه صنعتی مال‌کریم",
+      "industrial_zone": null,
+      "district": "ناحیه صنعتی مال‌کریم",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06815559190",
+          "label": "شماره دایرکتوری تولیدی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "phone",
+          "value": "06812224264",
+          "label": "شماره در بانک صنعتی ثانویه با قالب قدیمی",
+          "status": "CONTACT_CONFLICT",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_CONFLICT",
+      "evidence": [
+        {
+          "source_id": "MSL-S61",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/sid-alidad-mosoy",
+          "accessed_at": "2026-12-31",
+          "supports": "محصول، آدرس ناحیه صنعتی و شماره تماس دایرکتوری",
+          "reliability": "MEDIUM",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S62",
+          "source_type": "DIRECTORY",
+          "url": "https://qiccl.com/بانک-اطلاعاتی-واحدهای-صنعتی/خوزستان/",
+          "accessed_at": "2026-12-31",
+          "supports": "شمارهٔ قدیمی/متفاوت و محصول صنایع فلزی",
+          "reliability": "LOW",
+          "notes": "منبع ثانویه باز نشد؛ شماره با رکورد ایران‌گاه اختلاف دارد."
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "کارگاه فلزکاری ممکن است به برق ماشین ابزار، جوشکاری، موتور و کنترل نیاز داشته باشد؛ مسیر الکترونیک محصولی مستقیم نیست.",
+        "entry_roles": [
+          "تکنسین برق کارگاه",
+          "دستیار تعمیرات ماشین‌آلات"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "دو شمارهٔ متفاوت ثبت شده؛ تماس و نام مالک/واحد پیش از مراجعه راستی‌آزمایی شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0041",
+      "parent_employer_id": null,
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "سید علیداد موسوی گورابی و علی حسین محمدی",
+      "brand_name": "سید علیداد موسوی گورابی و علی حسین محمدی",
+      "aliases": [],
+      "site_type": "METAL_FABRICATION_WORKSHOP_UNVERIFIED",
+      "organization_type": "METAL_PRODUCTS_WORKSHOP",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "کابینت فلزی"
+      ],
+      "technical_profile": "واحد ساخت مصنوعات فلزی/کابینت در محدوده ریل وی؛ ممکن است کارگاه جداگانه‌ای از واحد سید علیداد موسوی در ناحیه مال‌کریم باشد، زیرا نشانی متفاوت ثبت شده است.",
+      "address": "مسجدسلیمان، ریل وی، جنب ادوات کشاورزی هاروش",
+      "industrial_zone": null,
+      "district": "ریل وی",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S63",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/sid-alidad-mosoy-gorabi-v-ali-hesin-mehemedi",
+          "accessed_at": "2026-12-31",
+          "supports": "نام شرکا، محصول کابینت فلزی و نشانی متفاوت ریل وی",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "کارگاه فلزکاری؛ فقط برق/نگهداری ماشین‌آلات قابل استعلام است.",
+        "entry_roles": [
+          "استعلام برق کارگاهی"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره تماس عمومی در منبع پیدا نشد؛ به دلیل نشانی متفاوت فعلاً با MSL-0040 ادغام نشود."
+      ]
     }
-  ]
+  ],
+  "directory_inventory_source": {
+    "source_id": "MSL-S66",
+    "source_type": "DIRECTORY",
+    "url": "https://irangaah.ir/factory/city/masjed-soleyman",
+    "accessed_at": "2026-12-31",
+    "reliability": "MEDIUM",
+    "claim": "ایران‌گاه ۳۶ واحد تولیدی و کارخانه را برای شهرستان مسجدسلیمان فهرست کرده است؛ فهرست خام برای کشف نام است و فعالیت جاری/محل دقیق هر واحد را ثابت نمی‌کند."
+  },
+  "directory_inventory": [
+    {
+      "name": "ابوالفتح بهرامی",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0017",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "علی بلدی",
+      "industry": "مواد شیمیایی، پلاستیک و لاستیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0016",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "آلومینیوم کاوه خوزستان",
+      "industry": "فلزات اساسی و مصنوعات فلزی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0006",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "آرد مسجد سلیمان",
+      "industry": "صنایع غذایی و آشامیدنی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0018",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "بوتان",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": null,
+      "status": "POSSIBLE_DUPLICATE_OF_MSL-0017",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "چناری",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "فاطمه سلحشوری",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "فرزاد خدادادی",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "گروه تعاونی ۱۱۲",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "قند جنوب",
+      "industry": "صنایع غذایی و آشامیدنی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0037",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "خاطره کارون خوزستان",
+      "industry": "صنایع غذایی و آشامیدنی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0036",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "کیانکار",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": null,
+      "status": "OUTSIDE_CORE_CITY_REVIEW_REQUIRED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "ماه سلطان زیلایی",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0020",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "محمد تقی کاظمی",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": null,
+      "status": "COUNTY_ROADSIDE_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "محمدعلی سلیمانی‌نژاد",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": null,
+      "status": "COUNTY_ROADSIDE_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "مهرشاد کیمیای مسجدسلیمان",
+      "industry": "مواد شیمیایی، پلاستیک و لاستیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0014",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "نیروی پرتوان مسجدسلیمان",
+      "industry": "برق، الکترونیک و فناوری اطلاعات",
+      "promoted_to_record_id": "IR-KHZ-MSL-0007",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "پاکجوروش",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "رهوارپلاستیک مسجدسلیمان",
+      "industry": "مواد شیمیایی، پلاستیک و لاستیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0013",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "سلطانعلی شجاعی برجوئی",
+      "industry": "فلزات اساسی و مصنوعات فلزی",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "صنعتی وحدت مسجدسلیمان",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0032",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "شهناز شهنی حسینی‌زاده",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "شجاعی",
+      "industry": "نساجی، پوشاک، چرم و فرش",
+      "promoted_to_record_id": null,
+      "status": "UNREVIEWED_CANDIDATE",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "شرکت بهره‌برداری نفت و گاز مسجدسلیمان",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0001",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "سید علیداد موسوی",
+      "industry": "فلزات اساسی و مصنوعات فلزی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0040",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "سید علیداد موسوی گورابی و علی حسین محمدی",
+      "industry": "فلزات اساسی و مصنوعات فلزی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0041",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "سیمان کارون",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0005",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تعاونی بتن‌ریزان کورش اندیکا",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": null,
+      "status": "COUNTY_OUTSKIRTS_REVIEW_REQUIRED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تعاونی بیژن گستر جنوب",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0033",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تعاونی دیبا بافت مسجدسلیمان",
+      "industry": "نساجی، پوشاک، چرم و فرش",
+      "promoted_to_record_id": "IR-KHZ-MSL-0038",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تعاونی فرهاد دوخت جنوب",
+      "industry": "نساجی، پوشاک، چرم و فرش",
+      "promoted_to_record_id": "IR-KHZ-MSL-0039",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تعاونی ۱۱۴ مسجدسلیمان",
+      "industry": "کانی‌های غیرفلزی، سیمان و سرامیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0019",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تعاونی صدف فوم خاورمیانه",
+      "industry": "مواد شیمیایی، پلاستیک و لاستیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0015",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تعاونی تولیدی شن و ماسه شن‌سرای مسجدسلیمان",
+      "industry": "استخراج سنگ، شن، ماسه، خاک رس و سایر معادن",
+      "promoted_to_record_id": null,
+      "status": "OUTSIDE_CORE_CITY_REVIEW_REQUIRED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "تولیدات صنایع بهداشتی گلدشت سلولز",
+      "industry": "چوب، کاغذ، چاپ و انرژی",
+      "promoted_to_record_id": "IR-KHZ-MSL-0035",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    },
+    {
+      "name": "یگانه پلاست مسجدسلیمان",
+      "industry": "مواد شیمیایی، پلاستیک و لاستیک",
+      "promoted_to_record_id": "IR-KHZ-MSL-0034",
+      "status": "REVIEWED",
+      "source_id": "MSL-S66"
+    }
+  ],
+  "meta": {
+    "last_round": "Round 2 – calibration, electronics repair/supply, digital economy and expanded manufacturing inventory",
+    "last_checked": "2026-12-31"
+  },
+  "record_count": 41,
+  "directory_inventory_count": 36
 }
