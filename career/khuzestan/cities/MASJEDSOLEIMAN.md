@@ -326,7 +326,7 @@
 - بروشور قدیمی شرکت نفت مسجدسلیمان: https://s3.amazonaws.com/rgi-documents/eb40d801b330b5b0af03e87f37d9263500868323.pdf
 
 ### منابع محلی/دایرکتوری و شواهد ثانویه
-- آلومینیوم کاوه خوزستان، خبر محلی درباره کارخانه و محل شهرک صنعتی شماره ۲: https://asremasjedsoleyman.ir/
+- آلومینیوم کاوه خوزستان، خبر محلی درباره کارخانه و محل شهرک صنعتی شماره ۲ (۱۱ اردیبهشت ۱۴۰۴): https://asremasjedsoleyman.ir/ ؛ صفحه خبر: https://asremasjedsoleyman.ir/بازدید-رئیس-بنیاد-مستضعفان-از-غرفه-شرکت-آلومینیوم-کاوه-خوزستان-در-نمایشگاه-دائمی-بین-المللی-تهران/
 - پروفایل آلومینیوم کاوه: https://irangaah.ir/factory/alominiom-kao-khozesetan
 - تولیدی نیروی پرتوان: https://irangaah.ir/factory/niroy-peretoan-mesejedeseliman
 - رهوار پلاستیک: https://irangaah.ir/factory/rehoarepelasetik-mesejedeseliman
@@ -335,8 +335,9 @@
 - علی بلدی: https://irangaah.ir/factory/ali-beledi
 - پتروشیمی مسجدسلیمان، خبر تولید در ۸ دی ۱۴۰۵: https://didgahnews.ir/masjed-soleyman-petrochemical-urea-production-record/
 - سیمان کارون، مناقصه ۱۴۰۵: https://karooncement.ir/مناقصه-استخراج-حمل-نوبت-دوم1405/
-- نقشهٔ شهرک صنعتی مسجدسلیمان: https://mapcarta.com/
+- نقشهٔ شهرک صنعتی مسجدسلیمان: https://mapcarta.com/ ؛ خبر تفکیک دو شهرک موجود و طرح ۳۷ هکتاری شهرک سوم: https://eghtesaderouz.com/industrial-towns-and-free-zones/77371/ ؛ کلنگ‌زنی کارخانه کارون‌دانه در شهرک شمارهٔ یک (۱۲ مرداد ۱۴۰۳): https://asremasjedsoleyman.ir/?p=28634
 - فهرست و مشخصات شرکت نصب و تعمیر نیروگاه‌های برق‌آبی: https://kareshoma.com/ و https://bilbooard.ir/ahvaz/b/hydro-power-plant-maintenance-company
+- شرکت آب جنوب شرق، گزارش تعمیر مدار قدرت و فرمان الکتروموتور ایستگاه مسجدسلیمان: https://news.kwpa.ir/بخش-آب-3/9258-رفع-اشکال-نصب-مدار-قدرت-مدار-فرمان-الکترو-موتور-شماره-ایستگاه-مسجدسلیمان-شرکت-آب-جنوب-شرق-خوزستان
 
 **یادداشت اعتبار:** دایرکتوری‌های ثانویه برای کشف نام و شماره مفیدند، اما اثبات‌کنندهٔ فعالیت جاری نیستند. شماره‌های قدیمی یا متعارض در همین پرونده با برچسب نیازمند تأیید نگه داشته شده‌اند.
 
