@@ -14,6 +14,8 @@
 - [بانک دزفول](cities/DEZFUL.md)
 - [بانک اندیمشک](cities/ANDIMESHK.md)
 - [بانک اهواز](cities/AHVAZ.md)
+- [بانک مسجدسلیمان](cities/MASJEDSOLEIMAN.md)
+- [داده ساختاریافته مسجدسلیمان](data/masjedsoleyman.json)
 
 ## روش خواندن داده‌ها
 - «فرصت شغلی» با «کارفرمای هدف» فرق دارد.
