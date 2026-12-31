@@ -809,7 +809,7 @@
   - https://www.pgbidboland.ir/
   - https://www.pgbidboland.ir/fa/moamelat/monagheseh
   - https://t.me/s/karyabi_beh?before=1032
-  - https://www.khw arizmico.com/customers/refinery/bid-boland-gas-refining/ (نشانی و شماره‌های مجتمع در منبع شرکت تأمین‌کننده)
+  - https://khwarizmico.com/customers/refinery/bid-boland-gas-refining/ (نشانی و شماره‌های مجتمع در منبع شرکت تأمین‌کننده)
 
 ### ۲۷.۲ نیروگاه خورشیدی بیدبلند — پیمانکار EPC و کار فنی جدید
 
