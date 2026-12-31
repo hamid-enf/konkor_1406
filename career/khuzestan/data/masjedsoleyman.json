@@ -1,0 +1,2127 @@
+{
+  "schema_version": "1.0",
+  "dataset_name": "Khuzestan Employer Atlas — Masjed Soleyman",
+  "generated_at": "2026-12-31",
+  "province": "خوزستان",
+  "province_code": "KHZ",
+  "city": "مسجدسلیمان",
+  "city_code": "MSL",
+  "scope_notes": [
+    "First-pass map-based employer and facility discovery.",
+    "County satellite sites are retained but must not be shown as city-center employers.",
+    "No online vacancy is required for employer inclusion.",
+    "Unknown coordinates remain null; Plus Codes are held in address/map references when available.",
+    "Secondary directory contacts require direct verification."
+  ],
+  "records": [
+    {
+      "employer_id": "IR-KHZ-MSL-0001",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت بهره‌برداری نفت و گاز مسجدسلیمان",
+      "brand_name": "شرکت بهره‌برداری نفت و گاز مسجدسلیمان",
+      "aliases": [
+        "مسجدسلیمان نفت و گاز",
+        "MIS Oil and Gas Production Company"
+      ],
+      "site_type": "HEAD_OFFICE",
+      "organization_type": "INDUSTRIAL_OPERATOR",
+      "categories": [
+        "industrial_maintenance",
+        "instrumentation",
+        "industrial_automation",
+        "industrial_electronics"
+      ],
+      "products_services": [
+        "بهره‌برداری نفت و گاز",
+        "تأسیسات نفتی و گازی",
+        "ایستگاه‌های تقویت/تزریق گاز",
+        "واحدهای نمک‌زدایی"
+      ],
+      "technical_profile": "شرکت بهره‌بردار بالادستی نفت و گاز با واحدهای عملیاتی و تأسیسات فرآیندی؛ تناسب بالقوه برای برق صنعتی، ابزار دقیق، سنسورها، کنترل فرایند و تعمیرات الکترونیک صنعتی.",
+      "address": "مسجدسلیمان، میدان شهدای صنعت نفت، شرکت بهره‌برداری نفت و گاز مسجدسلیمان",
+      "industrial_zone": null,
+      "district": "میدان شهدای صنعت نفت",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=شرکت+بهره+برداری+نفت+و+گاز+مسجدسلیمان"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143328001",
+          "label": "مرکز تلفن ۱۰ خط در بروشور قدیمی",
+          "status": "CONTACT_OFFICIAL_HISTORICAL",
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "phone",
+          "value": "06143327320",
+          "label": "روابط عمومی در بروشور قدیمی",
+          "status": "CONTACT_OFFICIAL_HISTORICAL",
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "phone",
+          "value": "06143228001",
+          "label": "دایرکتوری ثانویه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "+986143211801",
+          "label": "رکورد نقشه با شماره متفاوت",
+          "status": "CONTACT_CONFLICT",
+          "confidence": "LOW"
+        },
+        {
+          "type": "email",
+          "value": "pr.mis@nisoc.ir",
+          "label": "بروشور شرکت",
+          "status": "CONTACT_OFFICIAL_HISTORICAL",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": "https://www.nisoc.ir/",
+      "email": "pr.mis@nisoc.ir",
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_OFFICIAL_HISTORICAL",
+      "contact_confidence": "LOCATION_CONFLICT",
+      "evidence": [
+        {
+          "source_id": "MSL-S01",
+          "source_type": "OFFICIAL_DOCUMENT",
+          "url": "https://s3.amazonaws.com/rgi-documents/eb40d801b330b5b0af03e87f37d9263500868323.pdf",
+          "accessed_at": "2026-12-31",
+          "supports": "آدرس تاریخی، تلفن، ایمیل و شرح ساختار عملیاتی شرکت",
+          "reliability": "MEDIUM",
+          "notes": "بروشور قدیمی؛ شماره‌ها باید مجدداً تأیید شوند."
+        },
+        {
+          "source_id": "MSL-S02",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/shereket-behere-beredari-nefet-v-gaz-mesejed-seliman",
+          "accessed_at": "2026-12-31",
+          "supports": "آدرس میدان شهدای صنعت نفت و شمارهٔ دایرکتوری",
+          "reliability": "LOW",
+          "notes": "شمارهٔ تلفن با بروشور و نقشه اختلاف دارد."
+        },
+        {
+          "source_id": "MSL-S03",
+          "source_type": "NEWS",
+          "url": "https://www.irnpnews.ir/?p=13587",
+          "accessed_at": "2026-12-31",
+          "supports": "فعالیت سازمانی و انتصاب مدیریتی در ۲۰۲۶",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 5,
+        "fit_categories": [
+          "instrumentation",
+          "industrial_maintenance",
+          "industrial_automation",
+          "industrial_electronics"
+        ],
+        "fit_rationale": "نیازهای معمول صنعت نفت/گاز به ابزار دقیق، کنترل فرایند، تعمیرات برق و الکترونیک؛ این تناسب به معنی vacancy باز نیست.",
+        "entry_roles": [
+          "تکنسین ابزار دقیق",
+          "تعمیرات برق و کنترل",
+          "تکنسین الکترونیک صنعتی",
+          "دستیار تست و تعمیرات"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "اطلاعات تلفن متعارض؛ تماس مستقیم قبل از مراجعه ضروری است.",
+        "دفتر مرکزی/شرکت در شهر از تأسیسات پراکندهٔ میادین تفکیک شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0002",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "سد و نیروگاه مسجدسلیمان",
+      "brand_name": "سد و نیروگاه مسجدسلیمان",
+      "aliases": [
+        "Masjed Soleyman Hydroelectric Power Plant"
+      ],
+      "site_type": "POWER_PLANT",
+      "organization_type": "INFRASTRUCTURE_OPERATOR_SITE",
+      "categories": [
+        "industrial_electronics",
+        "power_electronics",
+        "industrial_automation",
+        "industrial_maintenance",
+        "instrumentation"
+      ],
+      "products_services": [
+        "تولید برق‌آبی",
+        "تعمیرات و نگهداری نیروگاه",
+        "کنترل ژنراتور و گاورنر"
+      ],
+      "technical_profile": "سایت نیروگاهی با آزمایشگاه/کارگاه تخصصی الکترونیک در ناحیه تعمیرات؛ تعمیر کارت ورودی دیجیتال ۳۲ کاناله ABB DSD 110، برد پردازنده کنترلر گاورنر و ماژول‌های کنترل اینورتر در گزارش‌های فنی مستند شده است.",
+      "address": "حدود ۲۵ کیلومتر از مرکز مسجدسلیمان؛ سد و نیروگاه مسجدسلیمان، محدوده Nasir، Plus Code 2CG2+JC",
+      "industrial_zone": null,
+      "district": "سایت سد و نیروگاه",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=2CG2%2BJC+Masjed+Soleyman+Dam"
+      ],
+      "contacts": [],
+      "website": "https://news.kwpa.ir/",
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_CONFIRMED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S04",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-تعمیرات-نیروگاه-ها-25/4651-تعمیر-کارت-الکترونیکی-سیستم-کنترل-سد-نیروگاه-مسجدسلیمان",
+          "accessed_at": "2026-12-31",
+          "supports": "تعمیر و تست کارت دیجیتال ABB DSD 110 و بازگرداندن آن به مدار",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S05",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-تعمیرات-نیروگاه-ها-25/4295-تعمیر-برد-الکترونیکی-برنامه-ریزی-های-مربوط-به-پردازنده-اصلی-کنترلر-گاورنر-شرکت-برای-اولین-بار-در-کشور",
+          "accessed_at": "2026-12-31",
+          "supports": "تعمیر/برنامه‌ریزی برد پردازندهٔ کنترلر گاورنر",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S06",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/بخش-برق-4/6295-اینورترهای-معیوب-نیروگاه-مسجدسلیمان-تعمیر-راه-اندازی-شد",
+          "accessed_at": "2026-12-31",
+          "supports": "تعمیر ماژول‌های کنترل اینورتر و راه‌اندازی مجدد",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S07",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "فعالیت تعمیرات نیروگاه؛ تعمیر ترانس قدرت در ۱۴۰۵",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 5,
+        "fit_categories": [
+          "industrial_electronics",
+          "digital_electronics",
+          "power_electronics",
+          "industrial_automation",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "شواهد مستقیم از تعمیر کارت دیجیتال، برد کنترلر و ماژول اینورتر؛ نزدیک‌ترین محیط واقعی به تعمیر/تست الکترونیک صنعتی.",
+        "entry_roles": [
+          "تکنسین تعمیر برد صنعتی",
+          "تکنسین تست الکترونیک",
+          "دستیار تعمیرات کنترلر و اینورتر",
+          "تکنسین ابزار دقیق"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "کارفرمای مستقیم اعضای کارگاه از منابع عمومی تفکیک نشده؛ بهره‌بردار و پیمانکار باید شناسایی شوند.",
+        "ورود به سایت زیرساختی نیازمند هماهنگی و مجوز است."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0003",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "اهواز",
+      "city_code": "AHV",
+      "official_name": "شرکت نصب، تعمیر و نگهداری نیروگاه‌های برق‌آبی خوزستان",
+      "brand_name": "KHPIMC",
+      "aliases": [
+        "شرکت تعمیر و نگهداری نیروگاه‌های برق‌آبی خوزستان"
+      ],
+      "site_type": "HEAD_OFFICE",
+      "organization_type": "INDUSTRIAL_MAINTENANCE_CONTRACTOR",
+      "categories": [
+        "industrial_maintenance",
+        "power_electronics",
+        "industrial_automation",
+        "instrumentation"
+      ],
+      "products_services": [
+        "نصب و نگهداری نیروگاه‌های برق‌آبی",
+        "تعمیرات ترانس و تجهیزات نیروگاهی"
+      ],
+      "technical_profile": "پیمانکار تخصصی خدمات نصب، تعمیر و نگهداری نیروگاه‌های برق‌آبی؛ در مسجدسلیمان محل پروژه/سایت کاری دارد، اما دفتر مرکزی آن در اهواز است.",
+      "address": "اهواز، گلستان، بلوار فروردین، خیابان اسفند، کوچه شهریور، پلاک ۱۷۵",
+      "industrial_zone": null,
+      "district": "گلستان",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=شرکت+نصب+تعمیر+نگهداری+نیروگاه+برق+آبی+خوزستان+اهواز"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06133201026",
+          "label": "دایرکتوری ثانویه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "06134441115",
+          "label": "دایرکتوری/نقشهٔ ثانویه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S08",
+          "source_type": "DIRECTORY",
+          "url": "https://kareshoma.com/",
+          "accessed_at": "2026-12-31",
+          "supports": "نشانی دفتر اهواز و تلفن ثانویه",
+          "reliability": "LOW",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S09",
+          "source_type": "DIRECTORY",
+          "url": "https://bilbooard.ir/ahvaz/b/hydro-power-plant-maintenance-company",
+          "accessed_at": "2026-12-31",
+          "supports": "نشانی دفتر اهواز",
+          "reliability": "LOW",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S07",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "حضور پیمانکار در پروژهٔ تعمیرات نیروگاه مسجدسلیمان",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 4,
+        "fit_categories": [
+          "industrial_maintenance",
+          "power_electronics",
+          "instrumentation"
+        ],
+        "fit_rationale": "پیمانکار تعمیرات نیروگاه، با پروژهٔ مستند در مسجدسلیمان؛ دفتر خارج از شهر است.",
+        "entry_roles": [
+          "تکنسین برق نیروگاهی",
+          "دستیار تعمیرات الکترونیک",
+          "تکنسین تست و نگهداری"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "این رکورد در شهر اهواز قرار دارد و فقط به‌عنوان پیمانکار با محل پروژه در مسجدسلیمان به پرونده متصل شده؛ در آمار شرکت‌های مستقر در مسجدسلیمان شمرده نشود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0004",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت صنایع پتروشیمی مسجدسلیمان",
+      "brand_name": "پتروشیمی مسجدسلیمان",
+      "aliases": [
+        "MISIPCC",
+        "Masjed Soleyman Petrochemical Industries"
+      ],
+      "site_type": "FACTORY",
+      "organization_type": "PROCESS_INDUSTRY_MANUFACTURER",
+      "categories": [
+        "instrumentation",
+        "industrial_automation",
+        "industrial_maintenance",
+        "industrial_electronics"
+      ],
+      "products_services": [
+        "آمونیاک",
+        "اوره گرانوله"
+      ],
+      "technical_profile": "مجتمع تولید آمونیاک و اوره؛ نیاز فنی بالقوه به DCS/PLC، آنالایزرها، ابزار دقیق فشار/دما/دبی، تجهیزات دوار و تعمیرات برق/کنترل.",
+      "address": "دشت زیلایی، حدود ۳۰ کیلومتر شمال‌غرب مسجدسلیمان؛ محل کارخانه در محدوده Konjed Kar/Plus Code 5393+Q5F",
+      "industrial_zone": "شهرک/محدوده صنعتی زیلایی",
+      "district": "زیلایی",
+      "geo": {
+        "lat": 32.16484,
+        "lon": 49.06525,
+        "crs": "EPSG:4326"
+      },
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=Masjed+Soleyman+Petrochemical+Industries"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "+982128147000",
+          "label": "دفتر مرکزی تهران",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "email",
+          "value": "info@misipcc.com",
+          "label": "ایمیل عمومی",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "MEDIUM"
+        }
+      ],
+      "website": "https://misipcc.com/",
+      "email": "info@misipcc.com",
+      "social_links": [],
+      "operating_status": "OPERATING_CONFIRMED",
+      "location_confidence": "LOCATION_CONFLICT",
+      "contact_confidence": "CONTACT_OFFICIAL",
+      "evidence": [
+        {
+          "source_id": "MSL-S10",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://misipcc.com/",
+          "accessed_at": "2026-12-31",
+          "supports": "وب‌سایت و راه تماس دفتر مرکزی",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S11",
+          "source_type": "NEWS",
+          "url": "https://didgahnews.ir/masjed-soleyman-petrochemical-urea-production-record/",
+          "accessed_at": "2026-12-31",
+          "supports": "گزارش تولید بیش از ۸۰۰ هزار تن اوره در ۸ دی ۱۴۰۵",
+          "reliability": "MEDIUM",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S12",
+          "source_type": "DIRECTORY",
+          "url": "https://mapcarta.com/",
+          "accessed_at": "2026-12-31",
+          "supports": "موقعیت تقریبی زیلایی/مختصات سایت",
+          "reliability": "MEDIUM",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S13",
+          "source_type": "NEWS",
+          "url": "https://asremasjedsoleyman.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "خبرها و اطلاعیه‌های محلی دربارهٔ کارخانه",
+          "reliability": "MEDIUM",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 5,
+        "fit_categories": [
+          "instrumentation",
+          "industrial_automation",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "مجتمع فرایندی پیوسته با نیاز بالقوه قوی به ابزار دقیق، کنترل، DCS/PLC، آنالایزر و نگهداری برق.",
+        "entry_roles": [
+          "تکنسین ابزار دقیق",
+          "دستیار تعمیرات برق/کنترل",
+          "تکنسین تست تجهیزات",
+          "اپراتور فنی آموزش‌پذیر"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "کارخانه در زیلایی و بیرون از بافت مرکزی شهر است؛ دفتر مرکزی در تهران است.",
+        "تلفن مستقیم سایت در منابع این راند پیدا نشد."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0005",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت سیمان کارون",
+      "brand_name": "سیمان کارون",
+      "aliases": [
+        "Karoon Cement"
+      ],
+      "site_type": "FACTORY",
+      "organization_type": "PROCESS_INDUSTRY_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation",
+        "instrumentation",
+        "electrical_panels"
+      ],
+      "products_services": [
+        "سیمان خاکستری/پرتلند",
+        "کلینکر"
+      ],
+      "technical_profile": "کارخانهٔ سیمان با خط تولید کلینکر؛ تجهیزات خردایش، انتقال مواد، کوره، فن، موتور و درایو، تابلو MCC و کنترل فرایند.",
+      "address": "استان خوزستان، گلگیر، حدود ۴۲ تا ۴۵ کیلومتر از مسجدسلیمان",
+      "industrial_zone": null,
+      "district": "گلگیر",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=Karoon+Cement+Gol-Gir"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143220900",
+          "label": "کارخانه",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        },
+        {
+          "type": "phone",
+          "value": "06143233122",
+          "label": "کارخانه",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        },
+        {
+          "type": "phone",
+          "value": "02122220314",
+          "label": "دفتر مرکزی تهران",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        },
+        {
+          "type": "email",
+          "value": "info@karooncement.ir",
+          "label": "ایمیل عمومی",
+          "status": "CONTACT_OFFICIAL",
+          "confidence": "HIGH"
+        }
+      ],
+      "website": "https://karooncement.ir/",
+      "email": "info@karooncement.ir",
+      "social_links": [],
+      "operating_status": "OPERATING_CONFIRMED",
+      "location_confidence": "ADDRESS_OFFICIAL",
+      "contact_confidence": "CONTACT_OFFICIAL",
+      "evidence": [
+        {
+          "source_id": "MSL-S14",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://karooncement.ir/contact-us/",
+          "accessed_at": "2026-12-31",
+          "supports": "آدرس کارخانه و تلفن‌های رسمی کارخانه و دفتر",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S15",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://karooncement.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "معرفی ظرفیت و فرآیند کارخانه",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S16",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://karooncement.ir/مزایده-فروش-انواع-کابل-برق-مستعمل4054/",
+          "accessed_at": "2026-12-31",
+          "supports": "اطلاعیه رسمی آذر ۱۴۰۵ در محل کارخانه",
+          "reliability": "HIGH",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 4,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation",
+          "instrumentation",
+          "electrical_panels"
+        ],
+        "fit_rationale": "خط سیمان از نظر تجهیزات قدرت، درایو، موتور، کنترل کوره و ابزار دقیق مرتبط است؛ تناسب کمتر با طراحی برد دیجیتال.",
+        "entry_roles": [
+          "تکنسین برق صنعتی",
+          "دستیار ابزار دقیق",
+          "تکنسین تعمیر و نگهداری"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "این کارخانه در گلگیر و بیرون از محدودهٔ شهری مسجدسلیمان است؛ در لایهٔ شهرستان/حومه نگهداری شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0006",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت آلومینیوم کاوه خوزستان",
+      "brand_name": "آلومینیوم کاوه خوزستان",
+      "aliases": [
+        "Aluminium Kaveh Khuzestan"
+      ],
+      "site_type": "FACTORY",
+      "organization_type": "MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation",
+        "instrumentation",
+        "power_electronics"
+      ],
+      "products_services": [
+        "بیلت آلومینیوم",
+        "پروفیل آلومینیوم"
+      ],
+      "technical_profile": "کارخانه تولید بیلت و پروفیل آلومینیوم؛ فرایندهای ذوب/گرمایش و خطوط اکستروژن، موتور و درایو، کنترل دما، PLC/HMI و تابلو برق.",
+      "address": "مسجدسلیمان، دشت زیلایی، شهرک صنعتی شماره ۲؛ دایرکتوری نشانی را در محدودهٔ دومده/بردمار/سربلوک نیز ذکر می‌کند",
+      "industrial_zone": "شهرک صنعتی شماره ۲",
+      "district": "دشت زیلایی",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=آلومینیوم+کاوه+خوزستان+مسجدسلیمان"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "02188881694",
+          "label": "دایرکتوری ثانویه/احتمالاً دفتر",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "02188735470",
+          "label": "دایرکتوری ثانویه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "02188881695",
+          "label": "آگهی مناقصهٔ تاریخی کارخانه",
+          "status": "CONTACT_HISTORICAL",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "09928881694",
+          "label": "آگهی مناقصهٔ تاریخی کارخانه",
+          "status": "CONTACT_HISTORICAL",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S17",
+          "source_type": "NEWS",
+          "url": "https://asremasjedsoleyman.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "راه‌اندازی کارخانه در شهرک صنعتی شماره ۲ و تولید بیلت/پروفیل؛ خبر محلی ۱۱ اردیبهشت ۱۴۰۴",
+          "reliability": "MEDIUM",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S18",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/alominiom-kao-khozesetan",
+          "accessed_at": "2026-12-31",
+          "supports": "نشانی تولیدی و تلفن‌های منتشرشده",
+          "reliability": "LOW",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S19",
+          "source_type": "NEWS",
+          "url": "https://didgahnews.ir/آگهی-مزایده-عمومی-شرکت-آلومینیوم-کاوه/",
+          "accessed_at": "2026-12-31",
+          "supports": "شماره‌های تماس در آگهی قدیمی ۱۴۰۳",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 4,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation",
+          "power_electronics",
+          "instrumentation"
+        ],
+        "fit_rationale": "خط تولید فلزات غیرآهنی و اکستروژن به تعمیرات موتور/درایو، کنترل حرارت، PLC، تابلو و سنسور نیاز بالقوه دارد.",
+        "entry_roles": [
+          "تکنسین برق خط تولید",
+          "دستیار تعمیرات و نگهداری",
+          "تکنسین کنترل/PLC",
+          "تکنسین تست تجهیزات"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره مستقیم کارخانه و وضعیت فعالیت در ۱۴۰۵ باید با بنیاد/هلدینگ یا کارخانه تأیید شود.",
+        "کارخانه در شهرک صنعتی ۲/زیلایی است، نه مرکز شهر."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0007",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تولیدی نیروی پرتوان مسجدسلیمان",
+      "brand_name": "نیروی پرتوان مسجدسلیمان",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "ELECTRICAL_EQUIPMENT_MANUFACTURER",
+      "categories": [
+        "power_electronics",
+        "industrial_electronics",
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "الکتروموتور",
+        "ژنراتور",
+        "ترانسفورماتور",
+        "بازسازی و تعمیر ترانس فشارقوی و ضعیف"
+      ],
+      "technical_profile": "واحد تولیدی/تعمیراتی در حوزه ماشین‌های الکتریکی و ترانسفورماتور.",
+      "address": "شهرک صنعتی مسجدسلیمان؛ شماره قطعه/فاز نامشخص",
+      "industrial_zone": "شهرک صنعتی مسجدسلیمان",
+      "district": null,
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=نیروی+پرتوان+مسجدسلیمان"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0613336191",
+          "label": "دایرکتوری تولیدی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S20",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/niroy-peretoan-mesejedeseliman",
+          "accessed_at": "2026-12-31",
+          "supports": "فعالیت، نشانی شهرک صنعتی و شماره تماس",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 4,
+        "fit_categories": [
+          "power_electronics",
+          "industrial_electronics",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "تست و تعمیر ترانس و ماشین‌های الکتریکی؛ برای مسیر الکترونیک دیجیتال کمتر، برای برق قدرت و تست مناسب.",
+        "entry_roles": [
+          "دستیار تعمیرات ترانس",
+          "تکنسین تست الکتریکی",
+          "تکنسین تعمیرات"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره و فعالیت جاری نیازمند تماس است."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0008",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": null,
+      "brand_name": "واحد گازرسانی/فرآورش منتسب به پتروشیمی رازی",
+      "aliases": [
+        "واحد گاز مسجدسلیمان پتروشیمی رازی"
+      ],
+      "site_type": "GAS_PROCESSING_SITE",
+      "organization_type": "INDUSTRIAL_SITE_OPERATOR_UNVERIFIED",
+      "categories": [
+        "instrumentation",
+        "industrial_automation",
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "تأمین/فرآورش گاز",
+        "خطوط انتقال و تجهیزات ایمنی — بر اساس منابع تاریخی"
+      ],
+      "technical_profile": "منابع قدیمی از نم‌زدایی/شیرین‌سازی گاز، خطوط انتقال، ایستگاه‌های حفاظت کاتدی و شیرهای ایمنی خودکار در این محدوده یاد می‌کنند. هویت حقوقی و اپراتور جاری نامعلوم است.",
+      "address": "مسیر مسجدسلیمان–اندیکا، محدودهٔ Plus Code W8VV+7HW",
+      "industrial_zone": null,
+      "district": "جاده مسجدسلیمان–اندیکا",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=W8VV%2B7HW"
+      ],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "STATUS_CONFLICT",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S21",
+          "source_type": "MAP",
+          "url": "https://www.google.com/maps/search/?api=1&query=W8VV%2B7HW",
+          "accessed_at": "2026-12-31",
+          "supports": "نقطهٔ تأسیسات گاز در نقشه",
+          "reliability": "LOW",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S22",
+          "source_type": "REFERENCE",
+          "url": "https://",
+          "accessed_at": "2026-12-31",
+          "supports": "شرح فنی تاریخی تأسیسات و تجهیزات گاز",
+          "reliability": "LOW",
+          "notes": "منبع ثانویه قدیمی؛ اپراتور/وضعیت جاری تأیید نشده."
+        }
+      ],
+      "fit": {
+        "fit_score": 4,
+        "fit_categories": [
+          "instrumentation",
+          "industrial_automation",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "اگر تأسیسات فعال باشد، ابزار دقیق گاز، فشار/دبی، شیر ایمنی و کنترل فرایند با مهارت‌ها مرتبط است.",
+        "entry_roles": [
+          "تکنسین ابزار دقیق",
+          "دستیار تعمیرات برق/کنترل"
+        ]
+      },
+      "hiring_status": "UNKNOWN",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "هویت اپراتور، نام حقوقی و وضعیت بهره‌برداری نیازمند تأیید است؛ سرنخ را کارفرمای قطعی نشمار."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0009",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": null,
+      "brand_name": "پالایشگاه/واحد پالایش گاز مسجدسلیمان",
+      "aliases": [
+        "Masjed Soleyman Gas Refinery"
+      ],
+      "site_type": "GAS_PROCESSING_SITE",
+      "organization_type": "INDUSTRIAL_SITE_OPERATOR_UNVERIFIED",
+      "categories": [
+        "instrumentation",
+        "industrial_automation",
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "پالایش/فرآورش گاز — عنوان نقشه"
+      ],
+      "technical_profile": "نقطهٔ پالایش گاز در نقشه ثبت شده؛ برخی منابع ثانویه از پیوند عملیاتی با پالایش گاز بیدبلند یاد می‌کنند، اما اپراتور و وضعیت جاری روشن نیست.",
+      "address": "Plus Code نقشه W748+FWJ، مسجدسلیمان",
+      "industrial_zone": null,
+      "district": null,
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=W748%2BFWJ"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143249642",
+          "label": "شماره روی نقشه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S23",
+          "source_type": "MAP",
+          "url": "https://www.google.com/maps/search/?api=1&query=W748%2BFWJ",
+          "accessed_at": "2026-12-31",
+          "supports": "نام، محل و تلفن ثبت‌شده در نقشه",
+          "reliability": "LOW",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S24",
+          "source_type": "NEWS",
+          "url": "https://",
+          "accessed_at": "2026-12-31",
+          "supports": "خبر/مناقصه ثانویه دربارهٔ مترینگ گاز و پالایش گاز بیدبلند",
+          "reliability": "LOW",
+          "notes": "مکان و اپراتور سایت مسجدسلیمان نیازمند تطبیق است."
+        }
+      ],
+      "fit": {
+        "fit_score": 4,
+        "fit_categories": [
+          "instrumentation",
+          "industrial_automation",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "در صورت تأیید فعالیت پالایش، تجهیزات مترینگ، آنالایزر، فشار/دبی و سیستم کنترل مرتبط‌اند.",
+        "entry_roles": [
+          "تکنسین ابزار دقیق",
+          "تکنسین اندازه‌گیری و کنترل"
+        ]
+      },
+      "hiring_status": "UNKNOWN",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره نقشه را قبل از اتکا به تماس تأیید کن؛ اپراتور حقوقی مشخص نیست."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0010",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت تولید و انتقال آب جنوب شرق خوزستان",
+      "brand_name": "آب جنوب شرق خوزستان",
+      "aliases": [
+        "شرکت آب جنوب شرق"
+      ],
+      "site_type": "WATER_INFRASTRUCTURE_SITE",
+      "organization_type": "PUBLIC_UTILITY_OPERATOR",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation",
+        "instrumentation",
+        "power_electronics"
+      ],
+      "products_services": [
+        "تولید و انتقال آب",
+        "ایستگاه‌های پمپاژ"
+      ],
+      "technical_profile": "گزارش رسمی از تعمیر مدارهای قدرت و کنترل الکتروموتور ایستگاه آب ۱۶ اینچ شهید بهنام محمدی در محدوده مسجدسلیمان وجود دارد؛ نقطه تصفیه‌خانه نقشه باید با آن ایستگاه تطبیق داده شود.",
+      "address": "تأسیسات محلی گزارش‌شده در محدوده مسجدسلیمان؛ رکورد تصفیه‌خانه کنار سد، Plus Code 29FQ+98P (وابستگی دقیق نیازمند تأیید)",
+      "industrial_zone": null,
+      "district": null,
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=29FQ%2B98P+Masjed+Soleyman"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06133210150",
+          "label": "دفتر شرکت مادر در اهواز",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "phone",
+          "value": "06133210151",
+          "label": "دفتر شرکت مادر در اهواز",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "MEDIUM"
+        },
+        {
+          "type": "phone",
+          "value": "+989166132182",
+          "label": "شماره روی رکورد نقشه محلی",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "LOCATION_CONFLICT",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S25",
+          "source_type": "OFFICIAL_WEBSITE",
+          "url": "https://news.kwpa.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "گزارش تعمیر مدار قدرت/کنترل الکتروموتور ایستگاه آب ۱۶ اینچ شهید بهنام محمدی",
+          "reliability": "HIGH",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S26",
+          "source_type": "DIRECTORY",
+          "url": "https://",
+          "accessed_at": "2026-12-31",
+          "supports": "نشانی/تلفن شرکت مادر در اهواز و تأسیسات محلی",
+          "reliability": "LOW",
+          "notes": "آدرس دفتر مرکزی را با محل ایستگاه محلی یکی نکن."
+        },
+        {
+          "source_id": "MSL-S27",
+          "source_type": "MAP",
+          "url": "https://www.google.com/maps/search/?api=1&query=29FQ%2B98P",
+          "accessed_at": "2026-12-31",
+          "supports": "نقطه تصفیه‌خانه کنار سد و تلفن نقشه",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "industrial_maintenance",
+          "power_electronics",
+          "instrumentation"
+        ],
+        "fit_rationale": "تعمیر مدار موتور و پمپ، تابلو و تجهیزات کنترلی؛ کارفرمای مستقیم محل باید تأیید شود.",
+        "entry_roles": [
+          "تکنسین تعمیرات برق",
+          "تکنسین پمپ و موتور",
+          "دستیار ابزار دقیق"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "دفتر شرکت مادر در اهواز است؛ این رکورد به دلیل تأسیسات و کار تعمیراتی محلی در پرونده مسجدسلیمان آمده است."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0011",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": null,
+      "brand_name": "مدیریت شهرک‌های صنعتی مسجدسلیمان",
+      "aliases": [
+        "شهرک صنعتی شماره ۱ مسجدسلیمان",
+        "شرکت شهرک‌های صنعتی خوزستان - مدیریت ناحیه مسجدسلیمان"
+      ],
+      "site_type": "INDUSTRIAL_ESTATE_ADMIN",
+      "organization_type": "INDUSTRIAL_ESTATE_INFRASTRUCTURE",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "مدیریت/خدمات زیرساخت شهرک صنعتی"
+      ],
+      "technical_profile": "نقطهٔ کلیدی برای دریافت فهرست رسمی واحدهای مستقر و فعال، قطعات صنعتی، وضعیت بهره‌برداری و راه‌های تماس شرکت‌های شهرک.",
+      "address": "شهرک صنعتی مسجدسلیمان؛ نقطه دفتر مدیریت در نقشه Plus Code 26C8+6HG",
+      "industrial_zone": "شهرک صنعتی شماره ۱",
+      "district": null,
+      "geo": {
+        "lat": 32.02176,
+        "lon": 49.21395,
+        "crs": "EPSG:4326"
+      },
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=26C8%2B6HG+Masjed+Soleyman"
+      ],
+      "contacts": [],
+      "website": "https://mapcarta.com/",
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S28",
+          "source_type": "MAP",
+          "url": "https://mapcarta.com/",
+          "accessed_at": "2026-12-31",
+          "supports": "مختصات/محدوده شهرک صنعتی شماره ۱",
+          "reliability": "MEDIUM",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S29",
+          "source_type": "NEWS",
+          "url": "https://",
+          "accessed_at": "2026-12-31",
+          "supports": "وجود/مساحت شهرک‌های صنعتی و طرح شهرک سوم",
+          "reliability": "LOW",
+          "notes": "آمار مساحت و تعداد شهرک‌ها از منبع ثانویه؛ باید از شرکت شهرک‌های صنعتی استان تأیید شود."
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "خود مدیریت شهرک کارفرمای تخصصی الکترونیک نیست؛ دروازهٔ اطلاعات برای شناسایی tenantها و پیمانکاران است.",
+        "entry_roles": [
+          "مسیر ارجاع به واحدهای صنعتی مستقر"
+        ]
+      },
+      "hiring_status": "NO_CURRENT_POSTING_FOUND",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره تماس مدیریت پیدا نشد؛ از شرکت شهرک‌های صنعتی خوزستان فهرست واحدها درخواست شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0012",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": null,
+      "brand_name": "شهرک صنعتی شماره ۲ مسجدسلیمان",
+      "aliases": [
+        "شهرک صنعتی ۲ دشت زیلایی"
+      ],
+      "site_type": "INDUSTRIAL_ESTATE",
+      "organization_type": "INDUSTRIAL_ESTATE_INFRASTRUCTURE",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "زیرساخت شهرک صنعتی و محل استقرار واحدهای تولیدی"
+      ],
+      "technical_profile": "خوشهٔ صنعتی در دشت زیلایی؛ آلومینیوم کاوه خوزستان به‌عنوان واحد تولیدی مهم در این محدوده ثبت شده است.",
+      "address": "دشت زیلایی، محدوده Konjed Kar، Plus Code 53G3+MW",
+      "industrial_zone": "شهرک صنعتی شماره ۲",
+      "district": "زیلایی",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=53G3%2BMW+Masjed+Soleyman"
+      ],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S17",
+          "source_type": "NEWS",
+          "url": "https://asremasjedsoleyman.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "استقرار کارخانه آلومینیوم کاوه در شهرک صنعتی شماره ۲",
+          "reliability": "MEDIUM",
+          "notes": null
+        },
+        {
+          "source_id": "MSL-S30",
+          "source_type": "MAP",
+          "url": "https://www.google.com/maps/search/?api=1&query=53G3%2BMW",
+          "accessed_at": "2026-12-31",
+          "supports": "نقطه نقشه شهرک شماره ۲",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [],
+        "fit_rationale": "زیرساخت جغرافیایی و نقطهٔ استخراج شرکت‌های مستقر است؛ خود شهرک کارفرمای مستقیم محسوب نمی‌شود.",
+        "entry_roles": [
+          "شناسایی واحدهای تولیدی و خدماتی شهرک"
+        ]
+      },
+      "hiring_status": "NO_CURRENT_POSTING_FOUND",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "با شهرک صنعتی شماره ۱ یکی نیست؛ فهرست tenantهای رسمی هنوز دریافت نشده."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0013",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "رهوار پلاستیک مسجدسلیمان",
+      "brand_name": "رهوار پلاستیک مسجدسلیمان",
+      "aliases": [
+        "رهوارپلاستیک"
+      ],
+      "site_type": "FACTORY",
+      "organization_type": "MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "محصولات پلاستیکی",
+        "بسته‌بندی"
+      ],
+      "technical_profile": "واحد تولید پلاستیک؛ نوع دقیق خطوط و ماشین‌آلات در منبع درج نشده؛ نیازهای بالقوه اکسترودر/هیتر/موتور/درایو باید در تماس پرسیده شود.",
+      "address": "شهرک صنعتی مسجدسلیمان؛ قطعه/فاز نامشخص",
+      "industrial_zone": "شهرک صنعتی مسجدسلیمان",
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06812223676",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "06133545144",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "0612221858",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S31",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/rehoarepelasetik-mesejedeseliman",
+          "accessed_at": "2026-12-31",
+          "supports": "نام، فعالیت، نشانی و تلفن‌ها",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "خطوط تولید پلاستیک معمولاً تجهیزات حرارتی، موتوری و کنترل دارند؛ نوع دقیق خط هنوز معلوم نیست.",
+        "entry_roles": [
+          "دستیار تعمیرات برق خط",
+          "تکنسین نگهداری ماشین‌آلات"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره‌ها و فعالیت جاری باید تأیید شوند."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0014",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "مهرشاد کیمیای مسجدسلیمان",
+      "brand_name": "مهرشاد کیمیا",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "CHEMICAL_MANUFACTURER",
+      "categories": [
+        "instrumentation",
+        "industrial_automation",
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "کودهای ازته",
+        "ماکروگرانوله",
+        "سوپرفسفات ساده",
+        "سولفات روی"
+      ],
+      "technical_profile": "واحد تولید محصولات شیمیایی/کود در شهرک صنعتی؛ تناسب بالقوه با پمپ، موتور، دوزینگ، کنترل فرایند و ابزار دقیق.",
+      "address": "شهرک صنعتی مسجدسلیمان؛ قطعه/فاز دقیق نامشخص",
+      "industrial_zone": "شهرک صنعتی مسجدسلیمان",
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06812228748",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "06813336061",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "0613336090",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S32",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/mehereshad-kimiay-mesejedeseliman",
+          "accessed_at": "2026-12-31",
+          "supports": "محصولات، نشانی و تلفن‌های ثبت‌شده",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "instrumentation",
+          "industrial_automation",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "تولید کود و مواد شیمیایی به کنترل فرایند و تجهیزات برقی مرتبط است؛ فعالیت فعلی نیازمند تأیید.",
+        "entry_roles": [
+          "دستیار تعمیرات برق و ابزار دقیق",
+          "تکنسین نگهداری خط"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره‌ها و وضعیت تولید باید بررسی شوند."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0015",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تعاونی صدف فوم خاورمیانه",
+      "brand_name": "صدف فوم خاورمیانه",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "محصولات پلاستیکی/فومی"
+      ],
+      "technical_profile": "واحد فومی/پلاستیکی روبه‌روی شهرک صنعتی؛ تجهیزات خط تولید و کنترل حرارت/موتور به‌صورت بالقوه مرتبط.",
+      "address": "مقابل شهرک صنعتی مسجدسلیمان؛ نشانی دقیق نامشخص",
+      "industrial_zone": null,
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06413330330",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "06863330330",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S33",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "فهرست واحد تولیدی و شماره‌های دایرکتوری",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "نیاز فنی خط تولید محتمل است، اما جزئیات ماشین‌آلات نامشخص است.",
+        "entry_roles": [
+          "دستیار تعمیرات و نگهداری"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "نام و نشانی حقوقی و فعالیت جاری باید تأیید شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0016",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "علی بلدی",
+      "brand_name": "واحد تولیدی علی بلدی",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "CHEMICAL_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "instrumentation"
+      ],
+      "products_services": [
+        "شیشه‌شوی",
+        "آب مقطر صنعتی",
+        "آب اسید باتری",
+        "آب رادیاتور"
+      ],
+      "technical_profile": "تولید محصولات شیمیایی/مصرفی؛ کنترل پمپ، پرکنی، سطح و فرایند می‌تواند مرتبط باشد.",
+      "address": "شهرک صنعتی مسجدسلیمان",
+      "industrial_zone": "شهرک صنعتی مسجدسلیمان",
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143263091",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "06813333091",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S34",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/ali-beledi",
+          "accessed_at": "2026-12-31",
+          "supports": "فعالیت، محصولات، آدرس و تماس دایرکتوری",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance",
+          "instrumentation"
+        ],
+        "fit_rationale": "تناسب محدود به تجهیزات تولید و بسته‌بندی است؛ مسیر طراحی الکترونیک مستقیم ندارد.",
+        "entry_roles": [
+          "دستیار تعمیرات تجهیزات تولید"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "فعالیت جاری و مقیاس تولید نامعلوم است."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0017",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "ابوالفتح بهرامی",
+      "brand_name": "واحد پرکنی گاز ابوالفتح بهرامی",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "PACKAGING_AND_GAS_SERVICE",
+      "categories": [
+        "instrumentation",
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "پرکردن کپسول انواع گاز",
+        "بسته‌بندی سوخت مایع"
+      ],
+      "technical_profile": "واحد پرکنی/بسته‌بندی گاز؛ در صورت بهره‌برداری، تجهیزات ایمنی گاز، فشار، توزین، شیر و پمپ موضوعات فنی مرتبط هستند.",
+      "address": "شهرک صنعتی مسجدسلیمان",
+      "industrial_zone": "شهرک صنعتی مسجدسلیمان",
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143265561",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        },
+        {
+          "type": "phone",
+          "value": "06143265560",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S35",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/factory/aboalefeteh-beherami",
+          "accessed_at": "2026-12-31",
+          "supports": "فعالیت و شماره‌های تماس دایرکتوری",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "instrumentation",
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "تجهیزات ایمنی و کنترل گاز/فشار مرتبط‌اند؛ فرصت تخصصی الکترونیک مستقیم روشن نیست.",
+        "entry_roles": [
+          "دستیار تعمیرات و ایمنی تجهیزات"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "وضعیت مجوز و فعالیت جاری باید تأیید شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0018",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "کارخانه آرد مسجدسلیمان",
+      "brand_name": "آرد مسجدسلیمان",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "FOOD_PROCESSING_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "آرد و محصولات آسیابانی"
+      ],
+      "technical_profile": "واحد آسیابانی؛ موتورهای آسیاب، نوار نقاله، الک، درایو و کنترل خط تولید به‌صورت بالقوه نیازهای فنی هستند.",
+      "address": "شهرک صنعتی مسجدسلیمان",
+      "industrial_zone": "شهرک صنعتی مسجدسلیمان",
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06143265057",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S36",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "نام کارخانه، شماره و محل صنعتی در دایرکتوری",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "مناسب‌تر برای برق و نگهداری خطوط؛ ارتباط مستقیم با R&D الکترونیک ندارد.",
+        "entry_roles": [
+          "تکنسین برق صنعتی",
+          "دستیار نگهداری خط"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "شماره و فعال بودن کارخانه نیازمند تماس است."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0019",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "تعاونی ۱۱۴ مسجدسلیمان",
+      "brand_name": "تعاونی ۱۱۴",
+      "aliases": [],
+      "site_type": "FACTORY",
+      "organization_type": "CONCRETE_PRODUCTS_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "محصولات بتنی",
+        "بلوک و قطعات ساختمانی"
+      ],
+      "technical_profile": "تولید محصولات بتنی؛ میکسر، الکتروموتور، پمپ و تابلو ممکن است نیاز تعمیرات برق داشته باشند.",
+      "address": "مقابل شهرک صنعتی مسجدسلیمان؛ نشانی دقیق نامشخص",
+      "industrial_zone": null,
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0612225653",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S37",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "نام/فعالیت/شماره دایرکتوری",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 1,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "ارتباط محدود به تعمیرات تجهیزات تولیدی و برق صنعتی است.",
+        "entry_roles": [
+          "تکنسین برق نگهداری"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "تطابق تخصصی پایین؛ فقط پس از تکمیل گزینه‌های بالاتر پیگیری شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0020",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "ماه سلطان زیلایی",
+      "brand_name": "ماه سلطان زیلایی",
+      "aliases": [],
+      "site_type": "RECYCLING_WORKSHOP",
+      "organization_type": "PLASTICS_RECYCLING",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "آسیاب و بسته‌بندی ضایعات پلاستیکی"
+      ],
+      "technical_profile": "واحد بازیافت/آسیاب ضایعات پلاستیکی؛ موتور، خردکن، نوار انتقال و تابلو/درایو می‌تواند نیاز تعمیراتی داشته باشد.",
+      "address": "حدود ۸۰۰ متر از شهرک صنعتی در مسیر مسجدسلیمان–اهواز؛ محدوده زیلایی",
+      "industrial_zone": null,
+      "district": "زیلایی",
+      "geo": null,
+      "map_urls": [],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "06813699150",
+          "label": "دایرکتوری",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S38",
+          "source_type": "DIRECTORY",
+          "url": "https://irangaah.ir/",
+          "accessed_at": "2026-12-31",
+          "supports": "نام/فعالیت/شماره دایرکتوری",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "تطابق با نگهداری تجهیزات خردایش و انتقال مواد است، نه طراحی الکترونیک.",
+        "entry_roles": [
+          "دستیار تعمیرات خط"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "نشانی و شماره باید پیش از مراجعه تأیید شوند."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0021",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": null,
+      "brand_name": "تعمیرات تخصصی انواع برد الکترونیکی امیدی",
+      "aliases": [
+        "تعمیرات برد امیدی",
+        "Omidi Electronics Repair"
+      ],
+      "site_type": "REPAIR_WORKSHOP",
+      "organization_type": "ELECTRONICS_REPAIR",
+      "categories": [
+        "pcb_repair",
+        "industrial_electronics"
+      ],
+      "products_services": [
+        "تعمیر برد الکترونیکی؛ نوع بردها نامشخص"
+      ],
+      "technical_profile": "کارگاه تعمیر برد ثبت‌شده روی نقشه؛ باید روشن شود برد صنعتی، درایو، PLC یا فقط لوازم خانگی تعمیر می‌کند.",
+      "address": "سرکوره‌ها، مسجدسلیمان، Plus Code X78Q+F4R",
+      "industrial_zone": null,
+      "district": "سرکوره‌ها",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=X78Q%2BF4R+Masjed+Soleyman"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "09304108216",
+          "label": "رکورد نقشه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S39",
+          "source_type": "MAP",
+          "url": "https://www.google.com/maps/search/?api=1&query=X78Q%2BF4R",
+          "accessed_at": "2026-12-31",
+          "supports": "نام، محدوده، نوع خدمت و تلفن ثبت‌شده",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 3,
+        "fit_categories": [
+          "pcb_repair",
+          "industrial_electronics"
+        ],
+        "fit_rationale": "مستقیماً تعمیر برد انجام می‌دهد؛ تخصص صنعتی/قدرت هنوز مشخص نیست.",
+        "entry_roles": [
+          "دستیار تعمیر برد",
+          "تکنسین تست و عیب‌یابی"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "قبل از اولویت‌دهی نهایی نوع بردهای تعمیرشده و امکان همکاری باید تماس گرفته شود."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0022",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": null,
+      "brand_name": "تعمیرات برد الکترونیک — محدوده میدان شهید بهنام محمدی",
+      "aliases": [
+        "مغازه تعمیرات برد کنار راهداری"
+      ],
+      "site_type": "REPAIR_WORKSHOP",
+      "organization_type": "ELECTRONICS_REPAIR_UNVERIFIED",
+      "categories": [
+        "pcb_repair"
+      ],
+      "products_services": [
+        "تعمیر برد الکترونیکی — نوع نامشخص"
+      ],
+      "technical_profile": "نقطهٔ تعمیر برد روی نقشه دیده شده، اما نام کسب‌وکار/مالک و شماره تماس عمومی در دادهٔ بازشده وجود ندارد.",
+      "address": "حوالی میدان شهید بهنام محمدی، مجاور محدودهٔ راهداری/حمل‌ونقل، مسجدسلیمان",
+      "industrial_zone": null,
+      "district": "میدان شهید بهنام محمدی",
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=تعمیرات+برد+الکترونیک+میدان+شهید+بهنام+محمدی+مسجدسلیمان"
+      ],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S40",
+          "source_type": "MAP",
+          "url": "https://www.google.com/maps/search/?api=1&query=تعمیرات+برد+الکترونیک+مسجدسلیمان",
+          "accessed_at": "2026-12-31",
+          "supports": "سرنخ مکان/دسته کسب‌وکار روی نقشه",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "pcb_repair"
+        ],
+        "fit_rationale": "تعمیر برد ثبت شده اما نام، فعالیت واقعی و نوع برد نامعلوم است.",
+        "entry_roles": [
+          "استعلام کارگاه تعمیر برد"
+        ]
+      },
+      "hiring_status": "UNKNOWN",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "تا پیش از بازدید یا یافتن منبع مستقل، آن را رکورد تأییدشده کسب‌وکار تلقی نکن."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0023",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": null,
+      "brand_name": "خدمات برقی بنام",
+      "aliases": [
+        "Benam Electrical Service"
+      ],
+      "site_type": "ELECTRICAL_SERVICE_SHOP",
+      "organization_type": "ELECTRICAL_REPAIR_SERVICE",
+      "categories": [
+        "industrial_maintenance"
+      ],
+      "products_services": [
+        "خدمات برقی؛ دامنه تخصص دقیق نامشخص"
+      ],
+      "technical_profile": "نقطه خدمات برقی روی نقشه؛ باید مشخص شود خدمات برق صنعتی/تابلو و موتور انجام می‌دهد یا برق ساختمان/خودرو.",
+      "address": "مسجدسلیمان، Plus Code X75Q+5M8",
+      "industrial_zone": null,
+      "district": null,
+      "geo": null,
+      "map_urls": [
+        "https://www.google.com/maps/search/?api=1&query=X75Q%2B5M8+Masjed+Soleyman"
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "09390780521",
+          "label": "رکورد نقشه",
+          "status": "CONTACT_DIRECTORY_ONLY",
+          "confidence": "LOW"
+        }
+      ],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "OPERATING_UNVERIFIED",
+      "location_confidence": "ADDRESS_DIRECTORY_ONLY",
+      "contact_confidence": "CONTACT_DIRECTORY_ONLY",
+      "evidence": [
+        {
+          "source_id": "MSL-S41",
+          "source_type": "MAP",
+          "url": "https://www.google.com/maps/search/?api=1&query=X75Q%2B5M8",
+          "accessed_at": "2026-12-31",
+          "supports": "نام/نقطه/تلفن ثبت‌شده روی نقشه",
+          "reliability": "LOW",
+          "notes": null
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance"
+        ],
+        "fit_rationale": "تا زمان روشن شدن نوع خدمات، تطابق فقط بالقوه است.",
+        "entry_roles": [
+          "استعلام تعمیرات برق صنعتی"
+        ]
+      },
+      "hiring_status": "DIRECT_CONTACT_REQUIRED",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "تماس باید نوع کار را مشخص کند؛ برق صنعتی/تابلو/موتور یا برق عمومی."
+      ]
+    },
+    {
+      "employer_id": "IR-KHZ-MSL-0024",
+      "province": "خوزستان",
+      "province_code": "KHZ",
+      "city": "مسجدسلیمان",
+      "city_code": "MSL",
+      "official_name": "شرکت خوراک دام کارون‌دانه",
+      "brand_name": "کارون‌دانه",
+      "aliases": [
+        "Karoon Daneh"
+      ],
+      "site_type": "PLANNED_FACTORY",
+      "organization_type": "PLANNED_MANUFACTURER",
+      "categories": [
+        "industrial_maintenance",
+        "industrial_automation"
+      ],
+      "products_services": [
+        "خوراک دام — ظرفیت طرح ۲۰ هزار تن در سال"
+      ],
+      "technical_profile": "پروژهٔ کارخانه خوراک دام؛ در صورت تکمیل و راه‌اندازی، آسیاب، میکسر، نوار انتقال، موتور/درایو و کنترل خط نیاز فنی خواهند داشت.",
+      "address": "محدودهٔ صنعتی مسجدسلیمان؛ محل دقیق سایت نیازمند تأیید",
+      "industrial_zone": null,
+      "district": null,
+      "geo": null,
+      "map_urls": [],
+      "contacts": [],
+      "website": null,
+      "email": null,
+      "social_links": [],
+      "operating_status": "STATUS_CONFLICT",
+      "location_confidence": "UNKNOWN",
+      "contact_confidence": "UNKNOWN",
+      "evidence": [
+        {
+          "source_id": "MSL-S42",
+          "source_type": "NEWS",
+          "url": "https://",
+          "accessed_at": "2026-12-31",
+          "supports": "خبر محلی مرداد ۱۴۰۳ دربارهٔ کلنگ‌زنی/طرح کارخانه و ظرفیت برنامه‌ریزی‌شده",
+          "reliability": "LOW",
+          "notes": "منبع و وضعیت تکمیل پروژه باید دوباره تأیید شوند."
+        }
+      ],
+      "fit": {
+        "fit_score": 2,
+        "fit_categories": [
+          "industrial_maintenance",
+          "industrial_automation"
+        ],
+        "fit_rationale": "در صورت راه‌اندازی، نیازهای برق و کنترل خط تولید محتمل است.",
+        "entry_roles": [
+          "تکنسین برق خط تولید",
+          "دستیار تعمیرات"
+        ]
+      },
+      "hiring_status": "UNKNOWN",
+      "vacancies": [],
+      "contact_history": [],
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "notes": [
+        "پروژهٔ برنامه‌ریزی‌شده را کارخانه فعال یا کارفرمای در حال جذب محسوب نکن."
+      ]
+    }
+  ]
+}
