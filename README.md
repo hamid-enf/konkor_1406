@@ -193,3 +193,8 @@
 فایل‌های جزئی: [نگاشت دکتری ۱۳۹۵ و ۱۴۰۴](subjects/circuits/question_mapping_phd_1395_1404.md)، [دکتری ۱۴۰۳](subjects/circuits/question_mapping_phd_1403_partial.md).
 
 **بانک اولیه همچنان کامل نیست.** وضعیت هر سال در [ماتریس پوشش](subjects/circuits/BANK_COVERAGE_MATRIX.md) مرجع است.
+
+
+## زیرپروژهٔ فرصت‌های شغلی صنعتی خوزستان
+
+در کنار پژوهش کنکور، یک بانک مستقل و شهر‌به‌شهر برای فرصت‌های برق، الکترونیک، PLC، ابزار دقیق و تعمیرات صنعتی خوزستان نگهداری می‌شود. محدوده و روش کار در [پروتکل جست‌وجوی استخدام](career/khuzestan/SEARCH_PROTOCOL.md)، وضعیت ادامه در [STATUS](career/khuzestan/STATUS.md) و داده‌های فعلی در [گتوند](career/khuzestan/cities/GOTVAND.md) و [شوشتر](career/khuzestan/cities/SHUSHTAR.md) ثبت شده‌اند. این زیرپروژه نباید با پژوهش سؤال‌های کنکور مخلوط شود.
